@@ -48,8 +48,8 @@ Got a question, an idea, found a bug — or want to use Nabra in something bigge
 
 Full third-party notices are in [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
-### Code signing
-Code signing for Nabra's installer is provided free by [SignPath.io](https://signpath.io), with a certificate issued by the [SignPath Foundation](https://signpath.org). See the [code signing policy](CODE_SIGNING_POLICY.md).
+### Code signing policy
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org). See the full [code signing policy](CODE_SIGNING_POLICY.md).
 
 ---
 
