@@ -1,0 +1,28 @@
+NABRA 0.4.1
+
+The only official download is https://nabra-audio.pages.dev/
+Got this file from somewhere else? Delete it, or let the website check it first.
+
+1. Put this whole folder somewhere it can stay (not inside the zip), then open Nabra.exe.
+   If Windows says "unknown publisher": More info > Run anyway.
+2. In Nabra, press "Install Nabra's devices" and say yes to Windows.
+   Your keyboard, mouse and other USB devices stop for a few seconds, so not in the middle of a game.
+3. In Discord > Voice settings: input "Nabra Mic", output "Nabra Chat".
+4. In Nabra, turn the mic on and pick a preset.
+
+To remove it: right-click the Nabra icon next to the clock > Quit, delete this folder, and uninstall "USBip" in Windows Settings > Apps.
+
+
+نبرة 0.4
+
+التحميل الرسمي الوحيد: https://nabra-audio.pages.dev/
+وصلك الملف من مكان ثاني؟ امسحه، أو خلي الموقع يفحصه أول.
+
+1. حط هذا المجلد كله بمكان ثابت (مو داخل ملف zip)، ثم افتح Nabra.exe.
+   إذا كتب ويندوز «ناشر غير معروف»: مزيد من المعلومات ثم تشغيل على أي حال.
+2. اضغط «تثبيت أجهزة نبرة» داخل البرنامج ووافق على سؤال ويندوز.
+   الكيبورد والماوس وأجهزة USB توقف كم ثانية، فلا تسويها وأنت تلعب.
+3. بديسكورد، إعدادات الصوت: المدخل Nabra Mic، والمخرج Nabra Chat.
+4. شغّل المايك من نبرة واختر نمط.
+
+للحذف: سد نبرة، امسح هذا المجلد، واحذف USBip من إعدادات ويندوز > التطبيقات.

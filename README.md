@@ -2,10 +2,10 @@
 
 <img src="https://nabra-audio.pages.dev/img/word.png" width="320" alt="Nabra نبرة">
 
-### A free, private voice & audio studio for Windows
+### A free, private, open-source voice & audio studio for Windows
 **A free alternative to SteelSeries Sonar and Elgato Wave Link — made by one person.**
 
-[**⬇ Download for Windows**](https://nabra-audio.pages.dev/) · [Website](https://nabra-audio.pages.dev/) · [Buy me a chai ☕](https://store.steampowered.com/digitalgiftcards/selectgiftcard?giftto=1207366155)
+[**⬇ Download for Windows**](https://nabra-audio.pages.dev/) · [Website](https://nabra-audio.pages.dev/) · [Buy me a chai ☕](https://steamcommunity.com/profiles/76561199167631883)
 
 </div>
 
@@ -24,13 +24,33 @@
 No account, no sign-in, no telemetry. Works on 64-bit Windows 10 (2004+) and Windows 11.
 
 ### Why I made it
-This is one of the first real things I've built on my own — written from scratch, by one person, because the apps that do this cost money and send your voice to the cloud. If it helps you, the kindest way to support it is a small [chai ☕](https://store.steampowered.com/digitalgiftcards/selectgiftcard?giftto=1207366155), so I can keep making things like this.
+This is one of the first real things I've built on my own — written from scratch, by one person, because the apps that do this cost money and send your voice to the cloud. If it helps you, the kindest way to support it is a small [chai ☕](https://steamcommunity.com/profiles/76561199167631883), so I can keep making things like this.
 
-### About this repository
-This page hosts the **installer and releases** only. Nabra is free to download and use, but it is not open source — the code stays with me. Please download it only from here or from [the website](https://nabra-audio.pages.dev/), so you always get a clean, un-tampered copy.
+### Open source
+Nabra is **open source** under the [MIT licence](LICENSE) — free to use, study, change and share. Please still download ready-made builds only from [the website](https://nabra-audio.pages.dev/) or this repository's Releases, so you always get a clean, un-tampered copy.
+
+### Build it yourself
+Nabra is a single C# / WPF app built with the .NET Framework 4.8 compiler (no external build tools).
+
+```cmd
+build.cmd   :: compiles src\*.cs  ->  Nabra.exe
+setup.cmd   :: wraps it (+ driver) ->  NabraSetup.exe
+```
+
+The same build runs automatically on every push via [GitHub Actions](.github/workflows/build.yml), so the released installer comes straight from the source in this repo.
+
+### Talk to me
+Got a question, an idea, found a bug — or want to use Nabra in something bigger? Open a thread in **[Discussions](../../discussions)** or an **[Issue](../../issues)**. I read them, and I like hearing from people who use it.
 
 ### Credits
-- [USBip-win2](https://github.com/vadimgrn/usbip-win2) by Vadym Hrynchyshyn (GPL-3.0) — the signed driver behind Nabra's devices.
-- The Silero voice detector — the AI that tells a human voice from noise.
+- [USBip-win2](https://github.com/vadimgrn/usbip-win2) by Vadym Hrynchyshyn (BSD-2-Clause) — the signed driver behind Nabra's devices.
+- The [Silero](https://github.com/snakers4/silero-vad) voice detector (MIT) — the AI that tells a human voice from noise.
 
-© 2026 Nabra. Free to use; see [LICENSE](LICENSE).
+Full third-party notices are in [THIRD-PARTY.txt](THIRD-PARTY.txt).
+
+### Code signing
+Code signing for Nabra's installer is provided free by [SignPath.io](https://signpath.io), with a certificate issued by the [SignPath Foundation](https://signpath.org). See the [code signing policy](CODE_SIGNING_POLICY.md).
+
+---
+
+© 2026 Nabra. MIT licensed — see [LICENSE](LICENSE).

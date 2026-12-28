@@ -1,0 +1,441 @@
+Mixer	الصوت	Mixer	Микшер	混音器	ミキサー
+Mic	المايك	Mikro	Микрофон	麦克风	マイク
+Settings	الإعدادات	Einstellungen	Настройки	设置	設定
+Mic on	المايك شغّال	Mikro an	Микрофон вкл.	麦克风已开	マイク オン
+Mic off	المايك مطفي	Mikro aus	Микрофон выкл.	麦克风已关	マイク オフ
+Sends your cleaned-up voice to Discord	يدز صوتك المرتب لديسكورد	Sendet deine bereinigte Stimme an Discord	Отправляет твой очищенный голос в Discord	把处理后的干净人声发送到 Discord	ノイズを取り除いた声を Discord に送ります
+Games	الألعاب	Spiele	Игры	游戏	ゲーム
+Chat	السوالف	Chat	Чат	聊天	チャット
+Music	الأغاني	Musik	Музыка	音乐	音楽
+PC	الحاسبة	PC	ПК	电脑	PC
+Separate volume for my stream	صوت منفصل للبث	Eigene Lautstärke für meinen Stream	Отдельная громкость для стрима	为直播单独设置音量	配信用に別の音量を使う
+Adds a second slider to each group: what your viewers hear	يضيف شريطاً ثانياً لكل مجموعة: ما يسمعه المشاهدون	Fügt jeder Gruppe einen zweiten Regler hinzu: was deine Zuschauer hören	Добавляет каждой группе второй ползунок: то, что слышат зрители	为每个分组增加第二个滑块:观众听到的音量	各グループに2本目のスライダーを追加します。視聴者に聞こえる音量です
+Drag an app to another group to move it.	اسحب أي برنامج لغير مجموعة حتى تنقله.	Zieh eine App in eine andere Gruppe, um sie zu verschieben.	Перетащи приложение в другую группу, чтобы переместить его.	把应用拖到其他分组即可移动。	アプリを別のグループにドラッグすると移動できます。
+Discord never shares its own sound. Split apps play slightly late for you.	ديسكورد ما يشارك صوته أبد. والبرامج المفصولة توصلك متأخرة شوية.	Discord teilt nie seinen eigenen Ton. Getrennte Apps hörst du leicht verzögert.	Discord никогда не передаёт свой собственный звук. Отдельные приложения звучат у тебя с небольшой задержкой.	Discord 从不分享自己的声音。单独控制的应用你听到时会稍有延迟。	Discord は自分の音声を共有しません。分けたアプリの音は少し遅れて聞こえます。
+You	إنت	Du	Ты	你	自分
+Stream	البث	Stream	Стрим	直播	配信
+Mute	كتم	Stumm	Без звука	静音	ミュート
+Mute for you only	كتم عندك بس	Nur für dich stumm	Без звука только у тебя	仅对你静音	自分だけミュート
+No apps yet	ماكو برامج بعد	Noch keine Apps	Приложений пока нет	还没有应用	アプリはまだありません
+Change how you sound	غيّر صوتك	Ändere, wie du klingst	Измени свой голос	改变你的声音	声の雰囲気を変える
+{0}: drag it to another group	{0}: اسحبه لغير مجموعة	{0}: in eine andere Gruppe ziehen	{0}: перетащи в другую группу	{0}:拖到其他分组	{0}: 別のグループにドラッグ
+{0}: restart it to give it a stream volume	{0}: أعد تشغيله ليأخذ صوت بث خاص	{0}: neu starten, um eine Stream-Lautstärke zu bekommen	{0}: перезапусти, чтобы появилась громкость стрима	{0}:重启后才能单独设置直播音量	{0}: 再起動すると配信音量を使えます
+Restart {0} so it can have its own stream volume.	أعد تشغيل {0} ليأخذ صوت بث خاص.	Starte {0} neu, damit es eine eigene Stream-Lautstärke bekommt.	Перезапусти {0}, чтобы у него была своя громкость на стриме.	重启 {0},它才能有单独的直播音量。	{0} を再起動すると、配信用の音量を設定できます。
+Move {0} to {1}	انقل {0} إلى {1}	{0} zu {1} verschieben	Переместить {0} в «{1}»	把 {0} 移到{1}	{0} を{1}に移動
+{0} volume for you	صوت {0} عندك	{0}-Lautstärke für dich	Громкость «{0}» для тебя	{0}:你听到的音量	{0}: 自分の音量
+{0} volume for your stream	صوت {0} في البث	{0}-Lautstärke für deinen Stream	Громкость «{0}» для стрима	{0}:直播音量	{0}: 配信の音量
+Mute {0}	كتم {0}	{0} stummschalten	Отключить звук: {0}	静音:{0}	{0} をミュート
+Mic volume	صوت المايك	Mikro-Lautstärke	Громкость микрофона	麦克风音量	マイク音量
+Test what friends hear	جرّب شنو يسمعون ربعك	Testen, was Freunde hören	Проверить, что слышат друзья	测试朋友听到的声音	友達に聞こえる音をテスト
+Your mic is off. Turn it on at the top.	المايك مطفي. شغّله من فوگ.	Dein Mikro ist aus. Schalte es oben ein.	Микрофон выключен. Включи его вверху.	麦克风已关闭。请在顶部打开。	マイクはオフです。上のスイッチでオンにしてください。
+Your mic is on. In Discord, use “{0}”.	المايك شغّال. بديسكورد اختار “{0}”.	Dein Mikro ist an. Nutze in Discord „{0}“.	Микрофон включён. В Discord выбери «{0}».	麦克风已打开。在 Discord 中使用“{0}”。	マイクはオンです。Discord では「{0}」を使ってください。
+In Discord, choose “{0}” as your input device.	بديسكورد، اختار “{0}” كجهاز إدخال.	Wähle in Discord „{0}“ als Eingabegerät.	В Discord выбери «{0}» как устройство ввода.	在 Discord 中,把“{0}”选为输入设备。	Discord の入力デバイスで「{0}」を選んでください。
+the virtual mic	المايك الافتراضي	das virtuelle Mikro	виртуальный микрофон	虚拟麦克风	仮想マイク
+No microphone found. Plug one in and reopen Nabra.	ما لگيت مايك. شبّك واحد وافتح نبرة من جديد.	Kein Mikrofon gefunden. Schließ eins an und öffne Nabra neu.	Микрофон не найден. Подключи его и снова открой Nabra.	找不到麦克风。请插上麦克风后重新打开 Nabra。	マイクが見つかりません。接続してから Nabra を開き直してください。
+Sonar is also sending your mic. Mute the mic inside Sonar, or friends will hear you twice.	سونار هم دا يدز صوتك. اكتم المايك من سونار، وإلا ربعك يسمعوك مرتين.	Sonar sendet dein Mikro auch. Schalte es in Sonar stumm, sonst hören dich Freunde doppelt.	Sonar тоже отправляет твой микрофон. Отключи его в Sonar, иначе друзья услышат тебя дважды.	Sonar 也在发送你的麦克风。请在 Sonar 中静音,否则朋友会听到两遍。	Sonar もマイクを送っています。Sonar 側でミュートしないと、声が二重に聞こえます。
+Turn your mic on first, then test.	شغّل المايك أول، وبعدين جرّب.	Schalte zuerst dein Mikro ein, dann teste.	Сначала включи микрофон, потом проверяй.	请先打开麦克风,再测试。	先にマイクをオンにしてからテストしてください。
+Listening…	دا أسمع…	Ich höre zu…	Слушаю…	正在聆听…	確認中…
+Friends hear you once.	ربعك يسمعوك مرة وحدة. تمام.	Freunde hören dich einmal.	Друзья слышат тебя один раз.	朋友只会听到你一遍。	友達には声が一度だけ聞こえます。
+Your voice isn't reaching “{0}”. Pick another device under Settings, Mic for Discord.	صوتك ما دا يوصل لـ“{0}”. اختار غير جهاز من الإعدادات، مايك ديسكورد.	Deine Stimme kommt nicht bei „{0}“ an. Wähle unter Einstellungen, Mikrofon für Discord, ein anderes Gerät.	Твой голос не доходит до «{0}». Выбери другое устройство: Настройки, Микрофон для Discord.	你的声音没有到达“{0}”。请在设置的“Discord 麦克风”中换一个设备。	声が「{0}」に届いていません。設定の「Discord 用マイク」で別のデバイスを選んでください。
+Friends may hear you twice: {0} is also using this virtual mic. Close it or mute your mic there.	يمكن ربعك يسمعوك مرتين: {0} هم دا يستخدم نفس المايك. سدّه أو اكتم المايك بيه.	Freunde hören dich vielleicht doppelt: {0} nutzt dieses virtuelle Mikro auch. Schließ es oder schalte dein Mikro dort stumm.	Друзья могут слышать тебя дважды: {0} тоже использует этот виртуальный микрофон. Закрой его или отключи там микрофон.	朋友可能会听到两遍:{0} 也在使用这个虚拟麦克风。请关闭它,或在其中静音麦克风。	声が二重に聞こえるかもしれません。{0} も同じ仮想マイクを使っています。閉じるか、そちらでマイクをミュートしてください。
+Friends would hear you twice. Restart Nabra and test again.	ربعك راح يسمعوك مرتين. سد نبرة وافتحه وجرّب مرة ثانية.	Freunde würden dich doppelt hören. Starte Nabra neu und teste noch einmal.	Друзья услышали бы тебя дважды. Перезапусти Nabra и проверь снова.	朋友会听到两遍。请重启 Nabra 后再测试。	声が二重に聞こえます。Nabra を再起動してもう一度テストしてください。
+The test didn't work: {0}	التجربة ما ضبطت: {0}	Der Test hat nicht geklappt: {0}	Проверка не удалась: {0}	测试失败:{0}	テストに失敗しました: {0}
+Lost a sound device. Trying again…	انفصل جهاز صوت. دا أحاول مرة ثانية…	Ein Audiogerät ist weg. Neuer Versuch…	Звуковое устройство пропало. Пробую снова…	有音频设备断开了。正在重试…	音声デバイスが切断されました。再試行中…
+Separate stream volume needs a spare sound output, like a monitor's speakers, and Nabra can't find one.	الصوت المنفصل للبث يحتاج مخرج صوت زايد، مثل سماعات الشاشة، وما لگيت واحد.	Für eine eigene Stream-Lautstärke braucht Nabra einen freien Audioausgang, zum Beispiel Monitorlautsprecher, und findet keinen.	Для отдельной громкости стрима нужен свободный звуковой выход, например колонки монитора, а Nabra его не находит.	单独的直播音量需要一个空闲的音频输出,例如显示器扬声器,但 Nabra 找不到。	配信用の音量には、モニターのスピーカーなど空いている音声出力が必要ですが、見つかりません。
+Mic for Discord	مايك ديسكورد	Mikrofon für Discord	Микрофон для Discord	Discord 麦克风	Discord 用マイク
+Microphone	المايك	Mikrofon	Микрофон	麦克风	マイク
+Preset	الصوت	Preset	Пресет	预设	プリセット
+Add effect	ضيف مؤثر	Effekt hinzufügen	Добавить эффект	添加效果	エフェクトを追加
+Remove	شيل	Entfernen	Убрать	移除	削除
+Remove {0}	شيل {0}	{0} entfernen	Убрать: {0}	移除{0}	{0} を外す
+Adjust	عدّل	Anpassen	Настроить	调整	調整
+Done	خلص	Fertig	Готово	完成	完了
+Save as new	احفظه كجديد	Als neu speichern	Сохранить как новый	另存为新预设	新規保存
+Everyday	لكل يوم	Für jeden Tag	На каждый день	日常	普段使い
+Voice changer	تغيير الصوت	Stimmverzerrer	Изменение голоса	变声器	ボイスチェンジャー
+Equalizer	معادل الصوت	Equalizer	Эквалайзер	均衡器	イコライザー
+Shapes the tone of your voice	يضبط نغمة صوتك	Formt den Klang deiner Stimme	Формирует тембр голоса	塑造你的音色	声の音色を整えます
+Warmth	الدفا	Wärme	Теплота	温暖	ウォーム
+Makes a thin mic sound richer	يخلي المايك الضعيف أفخم	Lässt ein dünnes Mikro voller klingen	Делает слабый микрофон насыщеннее	让单薄的麦克风更饱满	細い音のマイクを豊かにします
+Adds soft overtones, the way old studio gear does. A little makes a cheap mic sound fuller. A lot sounds gritty.	يضيف دفا مثل أجهزة الاستوديو القديمة. شوية منه يخلي المايك الرخيص أفخم، وهواي منه يخلي الصوت خشن.	Fügt weiche Obertöne hinzu, wie alte Studiogeräte. Ein wenig macht ein günstiges Mikro voller. Viel klingt rau.	Добавляет мягкие обертоны, как старая студийная техника. Немного — и дешёвый микрофон звучит полнее. Много — звук становится грубым.	像老式录音棚设备一样加入柔和的泛音。少量能让便宜的麦克风更饱满,过多会显得粗糙。	昔のスタジオ機材のような柔らかい倍音を加えます。少しなら安いマイクも厚みが出ます。強くすると荒い音になります。
+Pitch	طبقة الصوت	Tonhöhe	Высота голоса	音高	ピッチ
+Makes your voice deeper or higher	يخلي صوتك أثخن أو أنعم	Macht deine Stimme tiefer oder höher	Делает голос ниже или выше	让声音更低沉或更尖细	声を低く、または高くします
+Moves your whole voice up or down. Left of the middle is deeper, right is higher. Small steps sound natural, big ones sound like a cartoon or a monster.	يصعّد صوتك كله أو ينزّله. الناقص أثخن والزايد أنعم. التغيير القليل ينسمع طبيعي، والچبير يصير مثل كارتون أو وحش.	Verschiebt deine ganze Stimme nach oben oder unten. Links von der Mitte ist tiefer, rechts höher. Kleine Schritte klingen natürlich, große wie eine Zeichentrickfigur oder ein Monster.	Сдвигает весь голос вверх или вниз. Левее середины — ниже, правее — выше. Маленькие шаги звучат естественно, большие — как мультяшка или монстр.	整体升高或降低你的声音。中间往左更低沉,往右更尖细。小幅调整很自然,大幅调整像卡通人物或怪物。	声全体を上げ下げします。中央より左で低く、右で高くなります。少しなら自然で、大きく動かすとアニメや怪物のような声になります。
+Echo	الصدى	Echo	Эхо	回声	エコー
+Repeats your words after you	يعيد كلامك وراك	Wiederholt deine Worte nach dir	Повторяет слова за тобой	在你说完后重复你的话	話した言葉を後から繰り返します
+Your voice comes back about a quarter of a second later and fades away. Fun for jokes, hard to follow in a normal talk.	صوتك يرجع بعد ربع ثانية ويختفي. حلو للتحشيش، بس يتعب بالسوالف العادية.	Deine Stimme kommt nach etwa einer Viertelsekunde zurück und klingt aus. Lustig für Späße, anstrengend im normalen Gespräch.	Голос возвращается примерно через четверть секунды и затихает. Весело для шуток, тяжело в обычном разговоре.	大约四分之一秒后声音会返回并逐渐消失。开玩笑很有趣,正常聊天会很累。	約0.25秒後に声が返ってきて消えていきます。冗談には楽しいですが、普通の会話には向きません。
+Reverb	صدى القاعة	Hall	Реверберация	混响	リバーブ
+Puts you in a bigger room	كأنك بمكان أچبر	Versetzt dich in einen größeren Raum	Переносит в большую комнату	把你放进更大的空间	広い部屋にいるような響き
+Makes it sound like you are in a hall instead of at your desk. Keep it low for singing or stories, high for drama.	يخليك كأنك بقاعة مو گاعد على ميزك. قلّله للغناء والقصص، وزيده للدراما.	Klingt, als wärst du in einer Halle statt am Schreibtisch. Wenig für Gesang oder Geschichten, viel für Drama.	Звучит, будто ты в зале, а не за столом. Немного — для пения и историй, много — для драмы.	听起来像在大厅里,而不是在书桌前。唱歌或讲故事用少量,想要戏剧感就多加一些。	机の前ではなくホールにいるように聞こえます。歌や朗読には弱め、劇的にしたいときは強めに。
+Chipmunk	السنجاب	Streifenhörnchen	Бурундук	花栗鼠	シマリス
+Tiny and high	زغيّر ورفيع	Winzig und hoch	Крошечный и высокий	又小又尖	小さくて高い声
+Big hall	قاعة چبيرة	Große Halle	Большой зал	大礼堂	大ホール
+Speaking to a crowd	كأنك تحچي ويا جمهور	Rede vor einer Menge	Речь перед толпой	对着人群讲话	大勢に話しかける響き
+Privacy	الخصوصية	Datenschutz	Приватность	隐私	プライバシー
+Nabra never goes online. Your voice, the AI and your settings stay on this PC.	نبرة ما يدخل للنت أبد. صوتك والذكاء الاصطناعي وإعداداتك كلها تبقى بحاسبتك.	Nabra geht nie online. Deine Stimme, die KI und deine Einstellungen bleiben auf diesem PC.	Nabra никогда не выходит в интернет. Твой голос, ИИ и настройки остаются на этом ПК.	Nabra 从不联网。你的声音、AI 和设置都只保存在这台电脑上。	Nabra はネットに接続しません。声も AI も設定も、この PC の中だけです。
+Effects	المؤثرات	Effekte	Эффекты	效果	エフェクト
+Hear myself	اسمع نفسي	Mich selbst hören	Слышать себя	听到自己	自分の声を聞く
+My presets	أصواتي	Meine Presets	Мои пресеты	我的预设	マイプリセット
+Save changes	احفظ التغييرات	Änderungen speichern	Сохранить	保存更改	変更を保存
+Rename	غيّر الاسم	Umbenennen	Переименовать	重命名	名前を変更
+Delete	امسح	Löschen	Удалить	删除	削除
+Sure? Click again	متأكد؟ اضغط مرة ثانية	Sicher? Nochmal klicken	Точно? Нажми ещё раз	确定吗?再点一次	本当に?もう一度クリック
+Save	احفظ	Speichern	Сохранить	保存	保存
+Cancel	عوفها	Abbrechen	Отмена	取消	キャンセル
+Preset name	اسم الصوت	Name des Presets	Название пресета	预设名称	プリセット名
+That name is taken.	هذا الاسم مأخوذ.	Der Name ist vergeben.	Это имя уже занято.	这个名称已被使用。	その名前は使われています。
+My voice {0}	صوتي {0}	Meine Stimme {0}	Мой голос {0}	我的声音 {0}	マイボイス {0}
+Custom	كاستم	Eigenes	Свой	自定义	カスタム
+Saved by you	إنت حفظته	Von dir gespeichert	Сохранён тобой	由你保存	自分で保存
+Natural	على طبيعتك	Natürlich	Естественный	自然	ナチュラル
+Just you, tidied up	صوتك نفسه، بس مرتّب	Einfach du, aufgeräumt	Просто ты, но чище	还是你,只是更干净	いつもの声をすっきりと
+Clear	واضح	Klar	Чёткий	清晰	クリア
+Easy to understand	ينفهم بسهولة	Leicht zu verstehen	Легко понять	容易听懂	聞き取りやすい
+Full and close	مليان وقريب	Voll und nah	Полный и близкий	饱满贴近	厚みがあって近い
+Deep	ثخين	Tief	Глубокий	低沉	ディープ
+Warmer and lower	أدفى وأثخن	Wärmer und tiefer	Теплее и ниже	更温暖更低沉	温かく低め
+Bright	ساطع	Hell	Яркий	明亮	ブライト
+Crisp and airy	حاد ونقي	Frisch und luftig	Чёткий и воздушный	清脆通透	くっきり軽やか
+Noisy room	غرفة بيها هوسة	Lauter Raum	Шумная комната	嘈杂房间	うるさい部屋
+Fans, keyboard, people	پنكات وكيبورد وناس	Lüfter, Tastatur, Leute	Вентиляторы, клавиатура, люди	风扇、键盘、人声	ファン、キーボード、人の声
+Late night	تالي الليل	Spät nachts	Поздняя ночь	深夜	深夜
+Quiet talking, still clear	حچي ناصي بس واضح	Leise sprechen, trotzdem klar	Тихая речь, но понятная	小声说话也清楚	小声でもはっきり
+Old radio effect	مثل راديو قديم	Alter Radio-Effekt	Эффект старого радио	老式收音机效果	昔のラジオ風
+Gaming	گيمنگ	Gaming	Игровой	游戏	ゲーミング
+Cuts through game sound	ينسمع فوگ صوت اللعبة	Setzt sich gegen Spielsound durch	Слышно поверх звуков игры	盖过游戏声音	ゲーム音に埋もれない
+Phone call	مكالمة تلفون	Telefonat	Телефонный звонок	电话	電話
+Sounds like a phone	كأنك تحچي بالتلفون	Klingt wie ein Telefon	Звучит как телефон	听起来像打电话	電話のような声
+What does this do?	شنو يسوي هذا؟	Was macht das?	Что это делает?	这是做什么的?	これは何?
+Noise cancellation	يشيل الضوضاء	Rauschunterdrückung	Шумоподавление	降噪	ノイズキャンセル
+Removes steady sounds like fans and hiss	يشيل الأصوات الثابتة مثل الپنكة والوشّة	Entfernt gleichmäßige Geräusche wie Lüfter und Rauschen	Убирает ровный шум: вентиляторы, шипение	去除风扇、嘶声等持续噪音	ファンやサーッという音を消します
+Learns the constant sound of your room and takes it out, even while you talk. Best for fans, AC and hiss. Too much can make your voice a little watery, so start around 50%.	يتعلّم الصوت الثابت بغرفتك ويشيله حتى وإنت تحچي. أحسن شي للپنكة والسپلت والوشّة. إذا زوّدته ممكن صوتك يصير كأنه جوّه الماي، فابدي من 50% تقريباً.	Lernt das Dauergeräusch deines Raums und entfernt es, auch während du sprichst. Am besten für Lüfter, Klimaanlage und Rauschen. Zu viel kann deine Stimme etwas wässrig machen, beginne bei etwa 50 %.	Запоминает постоянный шум комнаты и убирает его, даже когда ты говоришь. Лучше всего для вентиляторов, кондиционера и шипения. Если переборщить, голос станет «водянистым», начни примерно с 50 %.	学习你房间里的持续噪音并将其去除,说话时也有效。最适合风扇、空调和嘶声。过强会让声音有点发闷发飘,建议从 50% 左右开始。	部屋で鳴り続ける音を覚えて、話している間も取り除きます。ファン、エアコン、サーッという音に最適です。強すぎると声が水っぽくなるので、50% くらいから始めてください。
+AI noise cancellation	عزل الضوضاء بالذكاء الاصطناعي	KI-Rauschunterdrückung	ИИ-шумоподавление	AI 降噪	AI ノイズキャンセル
+Lets only a human voice through	يمرّر صوت البشر بس	Lässt nur menschliche Stimmen durch	Пропускает только человеческий голос	只让人声通过	人の声だけを通します
+A small AI on your PC listens for a human voice and blocks the rest: keyboard, mouse, doors, pets. It can't remove a sound that happens at the same moment you speak, and it lets other people's voices through. Adds about 0.05 seconds of delay.	ذكاء اصطناعي زغيّر بحاسبتك يدوّر على صوت البشر ويوگف الباقي: الكيبورد والماوس والبيبان والحيوانات. ما يگدر يشيل صوت يطلع بنفس لحظة حچيك، وأصوات الناس اللي يمّك تبقى تنسمع. يأخّر الصوت حوالي 0.05 ثانية.	Eine kleine KI auf deinem PC achtet auf menschliche Stimmen und blockiert den Rest: Tastatur, Maus, Türen, Haustiere. Geräusche genau während du sprichst kann sie nicht entfernen, und Stimmen anderer Leute lässt sie durch. Verzögert um etwa 0,05 Sekunden.	Маленький ИИ на твоём ПК ищет человеческий голос и блокирует остальное: клавиатуру, мышь, двери, животных. Он не может убрать звук, который раздаётся одновременно с речью, и пропускает голоса других людей. Добавляет около 0,05 секунды задержки.	电脑上的小型 AI 会识别人声并屏蔽其他声音:键盘、鼠标、关门声、宠物。它无法去除与你说话同时发出的声音,也会放行其他人的声音。会增加约 0.05 秒延迟。	PC 内の小さな AI が人の声を聞き分け、キーボード、マウス、ドア、ペットなどの音を遮ります。話すのと同時に鳴った音は消せず、ほかの人の声は通ります。約0.05秒遅れます。
+Noise gate	بوابة الصمت	Noise Gate	Гейт	噪声门	ノイズゲート
+Silent until you're loud enough	ساكت لحد ما تعلّي صوتك	Stumm, bis du laut genug bist	Тишина, пока не заговоришь громче	声音够大才会打开	一定の声量まで無音にします
+Shuts your mic when the sound is quieter than this level. Further right means you must speak louder to open it. If the start of your words gets cut, move it left.	يسد المايك من يصير الصوت أنصى من هذا الحد. كل ما تزيده لازم تعلّي صوتك أكثر حتى يفتح. إذا دا تنگص بداية حچيك، قلّله.	Schließt dein Mikro, wenn der Ton leiser als dieser Wert ist. Weiter rechts musst du lauter sprechen. Wenn der Anfang deiner Wörter fehlt, geh nach links.	Закрывает микрофон, когда звук тише этого уровня. Чем правее, тем громче нужно говорить. Если обрезается начало слов, сдвинь влево.	声音低于这个级别时关闭麦克风。越往右,需要说得越大声。如果字头被切掉,请往左移。	音がこのレベルより小さいとマイクを閉じます。右にするほど大きな声が必要です。言葉の頭が切れるときは左に動かしてください。
+Volume leveler	موازن الصوت	Lautstärke-Ausgleich	Выравнивание громкости	音量平衡	音量の均一化
+Whispers louder, shouts softer	يعلّي الهمس وينصّي الصياح	Flüstern lauter, Schreien leiser	Шёпот громче, крик тише	提高耳语,压低喊叫	小声は大きく、大声は小さく
+Keeps your voice at one steady level, so friends don't have to touch their volume. Known as a compressor. Higher sounds fuller, but also brings up room noise.	يخلي صوتك بنفس المستوى، فربعك ما يحتاجون يغيرون الصوت. من تزيده يصير صوتك مليان أكثر، بس هم يعلّي ضوضاء الغرفة.	Hält deine Stimme auf gleicher Lautstärke, damit Freunde nichts nachregeln müssen. Auch Kompressor genannt. Mehr klingt voller, hebt aber auch Raumgeräusche an.	Держит голос на одном уровне, чтобы друзья не трогали громкость. Также называется компрессором. Выше — звук полнее, но и шум комнаты громче.	让你的声音保持稳定,朋友不用反复调音量。也叫压缩器。越高越饱满,但房间噪音也会变大。	声の大きさを一定に保つので、友達が音量を直す必要がありません。コンプレッサーとも呼ばれます。強くすると厚みが出ますが、部屋の雑音も大きくなります。
+Gain	قوة الصوت	Verstärkung	Усиление	增益	ゲイン
+How loud you are to everyone	شكد صوتك عالي عند الناس	Wie laut dich alle hören	Насколько громко тебя слышат	别人听到你的音量	相手に聞こえる声の大きさ
+Makes your whole voice louder or quieter. Raise it if friends say you're quiet. Nabra stops it from distorting, but if the level says too loud, bring it down.	يعلّي صوتك كله أو ينصّيه. علّيه إذا گالوا ربعك صوتك ناصي. نبرة ما يخليه يتشوّش، بس إذا طلعلك إن الصوت عالي كلش، نزّله.	Macht deine ganze Stimme lauter oder leiser. Erhöhe sie, wenn Freunde dich zu leise finden. Nabra verhindert Verzerrung, aber wenn der Pegel „zu laut“ zeigt, geh runter.	Делает весь голос громче или тише. Прибавь, если друзья говорят, что тебя плохо слышно. Nabra не допускает искажений, но если уровень «слишком громко», убавь.	整体提高或降低你的声音。朋友说你声音小就调高。Nabra 会防止失真,但如果显示音量过大,请调低。	声全体の大きさを変えます。声が小さいと言われたら上げてください。音割れは防ぎますが、「大きすぎ」と出たら下げてください。
+S softener	ينعّم حرف السين	S-Dämpfer	Смягчение «С»	齿音柔化	サ行をやわらげる
+Tames sharp S and SH sounds	يهدّي السين والشين الحادة	Zähmt scharfe S- und Sch-Laute	Смягчает резкие «С» и «Ш»	减弱刺耳的齿音	鋭いサ行やシの音を抑えます
+Turns down only the sharp hiss in S, SH and T sounds, and leaves the rest alone. Known as a de-esser. Too much sounds like a lisp.	ينزّل الصفير الحاد بالسين والشين والتاء بس، ويعوف الباقي. إذا زوّدته هواي، السين تصير مثل الثاء.	Senkt nur das scharfe Zischen in S-, Sch- und T-Lauten. Auch De-Esser genannt. Zu viel klingt nach Lispeln.	Приглушает только резкое шипение в звуках «С», «Ш» и «Т», остальное не трогает. Также называется деэссером. Если переборщить, получится шепелявость.	只降低 S、SH、T 这类音的刺耳嘶声,其他不变。也叫齿音消除器。过强会像大舌头。	サ行、シ、ツなどの鋭い音だけを下げ、ほかはそのままです。ディエッサーとも呼ばれます。強すぎると舌足らずに聞こえます。
+Left is deep sound, right is sharp sound. Pull a point up for more of it, down for less. Low adds depth, Body can sound muddy, Presence makes words clear, Air adds sparkle. Double-click a point to reset it.	اليسار للأصوات الثخينة واليمين للحادة. صعّد النقطة حتى يزيد الصوت ونزّلها حتى يقل. اضغط مرتين على النقطة حتى ترجع لمكانها.	Links sind tiefe Töne, rechts scharfe. Zieh einen Punkt hoch für mehr, runter für weniger. Tiefe gibt Fülle, Körper kann dumpf klingen, Präsenz macht Wörter klar, Luft gibt Glanz. Doppelklick setzt einen Punkt zurück.	Слева низкие звуки, справа резкие. Тяни точку вверх, чтобы добавить, вниз — чтобы убавить. Низ даёт глубину, Тело может звучать глухо, Чёткость делает слова яснее, Воздух добавляет блеск. Двойной щелчок сбрасывает точку.	左边是低音,右边是高音。把点往上拉增加,往下拉减少。低频增加厚度,厚度过多会浑浊,临场让字句清楚,空气感增加光泽。双击可重置一个点。	左が低い音、右が高い音です。点を上げると強く、下げると弱くなります。低音は深み、胴は上げすぎるとこもり、明瞭は言葉をはっきりさせ、空気感は輝きを加えます。点をダブルクリックすると戻ります。
+Drag a point to shape your voice. Double-click to reset it.	اسحب نقطة حتى تضبط صوتك. اضغط مرتين حتى ترجع.	Zieh einen Punkt, um deine Stimme zu formen. Doppelklick setzt ihn zurück.	Тяни точку, чтобы изменить голос. Двойной щелчок сбрасывает её.	拖动圆点来塑造声音。双击可重置。	点をドラッグして声を整えます。ダブルクリックで戻ります。
+Cut low rumble	قطع الأصوات المنخفضة	Tiefes Grollen entfernen	Срез низкого гула	切除低频隆隆声	低いゴロゴロ音をカット
+Off	مطفي	Aus	Выкл.	关	オフ
+Low	العمق	Tiefe	Низ	低频	低音
+Body	الجسم	Körper	Тело	厚度	胴
+Mid	الوسط	Mitte	Середина	中频	中音
+Presence	الوضوح	Präsenz	Чёткость	临场	明瞭
+Air	اللمعان	Luft	Воздух	空气感	空気感
+Removing {0} dB	دا يشيل {0} dB	Entfernt {0} dB	Убирает {0} дБ	正在去除 {0} dB	{0} dB 除去中
+Nothing to remove	ماكو شي يشيله	Nichts zu entfernen	Убирать нечего	没有需要去除的噪音	除去する音はありません
+Hearing your voice	دا أسمع صوتك	Hört deine Stimme	Слышу твой голос	听到你的声音	声を検出中
+Blocking everything	دا يوگف كل شي	Blockiert alles	Блокирую всё	正在屏蔽所有声音	すべて遮断中
+Open	مفتوحة	Offen	Открыт	已打开	開いています
+Closed, you're silent	مسدودة، محد يسمعك	Zu, du bist stumm	Закрыт, тебя не слышно	已关闭,你处于静音	閉じています(無音)
+Lowering loud parts by {0} dB	دا ينزّل العالي {0} dB	Senkt laute Stellen um {0} dB	Снижает громкое на {0} дБ	正在压低响亮部分 {0} dB	大きな音を {0} dB 下げています
+Not needed right now	ما يحتاج هسه	Gerade nicht nötig	Сейчас не требуется	目前不需要	今は必要ありません
+Good level	المستوى زين	Guter Pegel	Хороший уровень	音量合适	ちょうどよい音量
+Too loud	عالي كلش	Zu laut	Слишком громко	音量过大	大きすぎ
+Quiet	ناصي	Leise	Тихо	音量偏小	小さめ
+Softening by {0} dB	دا ينعّم {0} dB	Mildert um {0} dB	Смягчает на {0} дБ	正在柔化 {0} dB	{0} dB やわらげています
+No sharp sounds right now	ماكو أصوات حادة هسه	Gerade keine scharfen Laute	Резких звуков нет	现在没有刺耳的声音	今は鋭い音なし
+Nabra is already open.	نبرة مفتوح أصلاً.	Nabra ist schon offen.	Nabra уже открыта.	Nabra 已经打开。	Nabra はすでに開いています。
+Input device	جهاز الإدخال	Eingabegerät	Устройство ввода	输入设备	入力デバイス
+Output device	جهاز الإخراج	Ausgabegerät	Устройство вывода	输出设备	出力デバイス
+Language	اللغة	Sprache	Язык	语言	言語
+This input is the virtual mic Nabra sends your voice to, so it would loop. Pick your real mic.	هذا المايك هو نفسه اللي نبرة يدز صوتك عليه، فراح يدور الصوت على نفسه. اختار مايكك الحقيقي.	Dieser Eingang ist das virtuelle Mikro, an das Nabra deine Stimme sendet. Das gäbe eine Schleife. Wähle dein echtes Mikro.	Этот вход — виртуальный микрофон, куда Nabra отправляет твой голос, получится петля. Выбери настоящий микрофон.	这个输入就是 Nabra 发送声音的虚拟麦克风,会形成循环。请选择你真正的麦克风。	この入力は Nabra が声を送る仮想マイクなので、音がループします。実際のマイクを選んでください。
+Your output device and “Mic for Discord” are the same. Pick two different ones.	جهاز الإخراج و“مايك ديسكورد” نفس الشي. اختار اثنين مختلفين.	Ausgabegerät und „Mikrofon für Discord“ sind dasselbe Gerät. Wähle zwei verschiedene.	Устройство вывода и «Микрофон для Discord» совпадают. Выбери разные.	输出设备和“Discord 麦克风”是同一个设备。请选择两个不同的设备。	出力デバイスと「Discord 用マイク」が同じです。別々のデバイスを選んでください。
+“{0}” isn't a virtual mic, so Discord can't pick up your voice from it.	“{0}” مو مايك افتراضي، فديسكورد ما يگدر ياخذ صوتك منه.	„{0}“ ist kein virtuelles Mikro, daher kann Discord deine Stimme dort nicht abgreifen.	«{0}» — не виртуальный микрофон, поэтому Discord не сможет взять оттуда твой голос.	“{0}”不是虚拟麦克风,Discord 无法从中获取你的声音。	「{0}」は仮想マイクではないため、Discord はそこから声を受け取れません。
+Nabra	نبرة	Nabra	Nabra	Nabra	Nabra
+Audio flow	مسار الصوت	Audiofluss	Схема звука	音频流向	オーディオの流れ
+You hear	إنت تسمع	Du hörst	Слышите вы	你听到的	自分に聞こえる音
+Stream hears	البث يسمع	Stream hört	Слышит стрим	直播听到的	配信に流れる音
+Mute {0} on stream	كتم {0} في البث	{0} im Stream stummschalten	Выключить «{0}» на стриме	在直播中静音“{0}”	配信で{0}をミュート
+Separate stream volume for {0}	صوت بث منفصل لـ {0}	Eigene Stream-Lautstärke für {0}	Отдельная громкость стрима для «{0}»	为“{0}”单独设置直播音量	{0}の配信音量を分ける
+Customize {0}	عدّل {0}	{0} anpassen	Настроить «{0}»	自定义“{0}”	{0}をカスタマイズ
+Linked. Click for a separate stream volume	مربوطين. اضغط حتى يصير للبث صوت منفصل	Verknüpft. Klicke für eine eigene Stream-Lautstärke	Связано. Нажмите, чтобы разделить громкость	已关联。点击可单独设置直播音量	連動中。クリックで配信音量を分けます
+Separate volumes. Click to link them	صوتين منفصلين. اضغط حتى تربطهم	Getrennte Lautstärken. Klicke zum Verknüpfen	Громкость раздельная. Нажмите, чтобы связать	音量已分开。点击可关联	音量は別々です。クリックで連動します
+Add channel	ضيف قناة	Kanal hinzufügen	Добавить канал	添加通道	チャンネルを追加
+Apps without a channel	برامج بلا قناة	Apps ohne Kanal	Приложения без канала	未分配通道的应用	チャンネルなしのアプリ
+Sound comes from	الصوت منين يجي	Quellen	Источники	声音来源	音の入力元
+Channels	القنوات	Kanäle	Каналы	通道	チャンネル
+Mixes	المزيج	Mixe	Миксы	混音	ミックス
+Goes to	وين يروح	Ziele	Куда идёт	输出到	出力先
+Drag from one box to another to connect them. Click a thread to cut it.	اسحب من مربع لمربع حتى توصلهم. اضغط على الخيط حتى تگصه.	Ziehe von einem Feld zum anderen, um sie zu verbinden. Klicke auf einen Faden, um ihn zu trennen.	Перетащите от одного блока к другому, чтобы соединить их. Нажмите на нить, чтобы разорвать её.	从一个方块拖到另一个方块即可连接。点击连线可断开。	ボックスから別のボックスへドラッグすると接続します。線をクリックすると切断します。
+Mic level	مستوى المايك	Mikrofonpegel	Уровень микрофона	麦克风电平	マイクのレベル
+Earlier presets	أصوات قبل	Vorherige Presets	Предыдущие пресеты	上一组预设	前のプリセット
+More presets	أصوات أكثر	Weitere Presets	Ещё пресеты	更多预设	ほかのプリセット
+Theme: {0}	الثيم: {0}	Design: {0}	Тема: {0}	主题：{0}	テーマ：{0}
+Dusk	غسق	Dämmerung	Сумерки	黄昏	夕暮れ
+Night	ليل	Nacht	Ночь	夜晚	夜
+Obsidian	أوبسيديان	Obsidian	Обсидиан	黑曜石	黒曜石
+Translucent	شفاف	Transparent	Прозрачная	半透明	半透明
+Dark	داكن	Dunkel	Тёмная	深色	ダーク
+Forest	غابة	Wald	Лес	森林	森
+Ocean	محيط	Ozean	Океан	海洋	海
+Sakura	ساكورا	Sakura	Сакура	樱花	桜
+Latte	لاتيه	Latte	Латте	拿铁	ラテ
+Motion	الحركة	Animationen	Анимация	动画	アニメーション
+Moving threads and soft transitions. Turn it off to save power.	خيوط تتحرك وانتقالات ناعمة. طفّيها إذا تريد الحاسبة أخف.	Bewegte Fäden und weiche Übergänge. Ausschalten spart Strom.	Движущиеся нити и плавные переходы. Отключите, чтобы экономить энергию.	流动的连线与柔和过渡。关闭可省电。	動く線となめらかな切り替え。オフにすると節電になります。
+Theme	الثيم	Design	Тема	主题	テーマ
+Sound devices	أجهزة الصوت	Audiogeräte	Аудиоустройства	音频设备	サウンドデバイス
+Start with Windows	يشتغل ويا ويندوز	Mit Windows starten	Запускать вместе с Windows	随 Windows 启动	Windows と同時に起動
+Nabra opens quietly when you turn your PC on.	نبرة يفتح وحده من تشغّل الحاسبة.	Nabra öffnet sich unauffällig, wenn du den PC einschaltest.	Nabra тихо запускается при включении ПК.	开机时 Nabra 会在后台启动。	PC の起動時に Nabra が静かに立ち上がります。
+Keep running when closed	يبقى شغّال من تسدّه	Beim Schließen weiterlaufen	Работать после закрытия окна	关闭后继续运行	閉じても動作を続ける
+The X button hides Nabra next to the clock, and your mic keeps working.	زر X يضم نبرة يم الساعة، والمايك يبقى شغّال.	Das X versteckt Nabra neben der Uhr, dein Mikrofon läuft weiter.	Крестик прячет Nabra рядом с часами, микрофон продолжает работать.	点击关闭按钮会将 Nabra 隐藏到时钟旁，麦克风继续工作。	×ボタンで Nabra は時計の横に隠れ、マイクは動き続けます。
+Always on top	دايماً فوگ	Immer im Vordergrund	Поверх всех окон	始终置顶	常に手前に表示
+Keeps this window above your other windows.	يخلي هذا الشباك فوگ كل الشبابيك.	Hält dieses Fenster über allen anderen.	Держит это окно поверх остальных.	让此窗口保持在其他窗口之上。	このウィンドウをほかのウィンドウより手前に保ちます。
+App	البرنامج	App	Приложение	应用	アプリ
+No account and no sign-in. Nabra never goes online. Your voice, the AI and your settings stay on this PC.	لا حساب ولا تسجيل دخول. نبرة ما يدخل للنت أبد. صوتك والذكاء الاصطناعي وإعداداتك كلها تبقى بحاسبتك.	Kein Konto, keine Anmeldung. Nabra geht nie online. Deine Stimme, die KI und deine Einstellungen bleiben auf diesem PC.	Без аккаунта и входа. Nabra никогда не выходит в интернет. Ваш голос, ИИ и настройки остаются на этом ПК.	无需账号，无需登录。Nabra 从不联网。你的声音、AI 和设置都只留在这台电脑上。	アカウントもサインインも不要です。Nabra がネットに接続することはありません。声も AI も設定もこの PC の中だけです。
+Drag an app to another channel to move it.	اسحب البرنامج لغير قناة حتى تنقله.	Ziehe eine App auf einen anderen Kanal, um sie zu verschieben.	Перетащите приложение на другой канал, чтобы переместить его.	将应用拖到其他通道即可移动。	アプリを別のチャンネルへドラッグすると移動します。
+Discord and screen share	ديسكورد ومشاركة الشاشة	Discord und Bildschirmfreigabe	Discord и показ экрана	Discord 和屏幕共享	Discord と画面共有
+{0}: drag it to another channel	{0}: اسحبه لغير قناة	{0}: auf einen anderen Kanal ziehen	{0}: перетащите на другой канал	{0}：拖到其他通道	{0}：別のチャンネルへドラッグ
+Your mic	مايكك	Dein Mikrofon	Ваш микрофон	你的麦克风	あなたのマイク
+Screen share	مشاركة الشاشة	Bildschirmfreigabe	Показ экрана	屏幕共享	画面共有
+Your apps, never your mic	برامجك بس، بدون المايك	Deine Apps, nie dein Mikrofon	Только приложения, без микрофона	只有应用声音，没有麦克风	アプリの音だけ、マイクは入りません
+Click to take {0} out of its channel	اضغط حتى تطلّع {0} من قناته	Klicke, um {0} aus dem Kanal zu nehmen	Нажмите, чтобы убрать {0} из канала	点击将 {0} 移出通道	クリックで{0}をチャンネルから外します
+Take {0} out of its channel	طلّع {0} من قناته	{0} aus dem Kanal nehmen	Убрать {0} из канала	将 {0} 移出通道	{0}をチャンネルから外す
+Click to disconnect	اضغط حتى تفصله	Klicke zum Trennen	Нажмите, чтобы отключить	点击断开	クリックで切断
+Remove effect	شيل المؤثر	Effekt entfernen	Убрать эффект	移除效果	エフェクトを外す
+edited	متغيّر	bearbeitet	изменено	已修改	変更あり
+Channel {0}	قناة {0}	Kanal {0}	Канал {0}	通道 {0}	チャンネル {0}
+Channel name	اسم القناة	Kanalname	Название канала	通道名称	チャンネル名
+Color {0}	اللون {0}	Farbe {0}	Цвет {0}	颜色 {0}	色 {0}
+Icon {0}	الأيقونة {0}	Symbol {0}	Значок {0}	图标 {0}	アイコン {0}
+Move up	صعّد	Nach oben	Выше	上移	上へ
+Move down	نزّل	Nach unten	Ниже	下移	下へ
+Remove channel	شيل القناة	Kanal entfernen	Удалить канал	移除通道	チャンネルを削除
+Open Nabra	افتح نبرة	Nabra öffnen	Открыть Nabra	打开 Nabra	Nabra を開く
+Quit	سد البرنامج	Beenden	Выйти	退出	終了
+Presets	الأصوات	Presets	Пресеты	预设	プリセット
+Fine-tune	ضبط أدق	Feinschliff	Тонкая настройка	细调	細かく調整
+Room echo remover	يشيل صدى الغرفة	Raumhall-Entferner	Удаление эха комнаты	房间回声消除	部屋の反響カット
+Sparkle	اللمعة	Brillanz	Блеск	亮泽	きらめき
+Studio tone	نبرة الاستوديو	Studioklang	Студийный тон	录音室音色	スタジオトーン
+Auto volume	الصوت التلقائي	Auto-Lautstärke	Автогромкость	自动音量	自動音量
+Rage bait	نرفز ربعك	Rage-Bait	Доведи друзей	气朋友专用	煽りボイス
+Drive your friends crazy	خلّيهم يعصبون	Treib Freunde in den Wahnsinn	Сведи друзей с ума	让朋友抓狂	友だちをイライラさせよう
+Someone else	شخص ثاني	Jemand anderes	Кто-то другой	换个人	別の人
+Works from any voice	يشتغل ويا أي صوت	Klappt mit jeder Stimme	Работает с любым голосом	任何嗓音都行	どんな声からでも
+Man	رجل	Mann	Мужчина	男声	男性
+Woman	مرأة	Frau	Женщина	女声	女性
+Child	طفل	Kind	Ребёнок	童声	子ども
+Low and calm	ثخين وهادي	Tief und ruhig	Низкий и спокойный	低沉平稳	低く落ち着いた声
+Higher and lighter	أنعم وأخف	Höher und heller	Выше и легче	更高更轻	高く軽やか
+Small and high	زغيّر ورفيع	Klein und hoch	Маленький и высокий	又小又高	小さくて高い
+Another person	شخص ثاني	Andere Person	Другой человек	变成别人	別の人の声
+Man, woman or child	رجل أو مرأة أو طفل	Mann, Frau oder Kind	Мужчина, женщина или ребёнок	男声、女声或童声	男性・女性・子ども
+Finds the note you speak at and moves it to this one, then changes the size of the mouth and throat too, so it sounds like a person and not a cartoon. Around 100 is a man, 210 a woman, 300 a child. Adds about 0.04 seconds of delay.	يعرف طبقة صوتك وينقلها لهذي الطبقة، ويغيّر شكل الفم والحنجرة هم، فينسمع كشخص حقيقي مو كرتون. حوالي 100 رجل، 210 مرأة، 300 طفل. يضيف تأخيرًا بحوالي 0.04 ثانية.	Findet deine Tonhöhe und verschiebt sie hierher, dazu die Größe von Mund und Rachen, damit es wie ein Mensch klingt und nicht wie ein Cartoon. Etwa 100 Mann, 210 Frau, 300 Kind. Etwa 0,04 Sekunden Verzögerung.	Находит высоту твоего голоса и переносит её сюда, меняя и размер рта и горла, чтобы звучал человек, а не мультик. Около 100 мужчина, 210 женщина, 300 ребёнок. Добавляет около 0,04 секунды задержки.	先找到你说话的音高，再移到这里，同时改变口腔和喉咙的大小，听起来像真人而不是卡通。约100是男声，210女声，300童声。增加约0.04秒延迟。	話す声の高さを見つけてここへ移し、口とのどの大きさも変えるので、アニメ声ではなく人の声に聞こえます。約100が男性、210が女性、300が子ども。約0.04秒遅れます。
+You speak at about {0} Hz	صوتك حوالي {0} Hz	Du sprichst bei etwa {0} Hz	Ты говоришь около {0} Гц	你的音高约 {0} Hz	あなたの声は約{0} Hz
+{0} (custom)	{0} (كاستم)	{0} (eigenes)	{0} (своё)	{0}（自定义）	{0}（カスタム）
+{0} of {1}. Change any preset and it is kept here.	{0} من {1}. غيّر أي صوت وينحفظ هنا.	{0} von {1}. Ändere ein Preset und es landet hier.	{0} из {1}. Измени любой пресет, и он сохранится здесь.	{0} / {1}。修改任何预设都会保存在这里。	{0} / {1}。プリセットを変えるとここに保存されます。
+Made from {0}	من {0}	Aus {0}	На основе «{0}»	基于{0}	{0}がもと
+Not saved: all {0} are used	ما انحفظ: الـ{0} كلها مستخدمة	Nicht gespeichert: alle {0} belegt	Не сохранено: все {0} заняты	未保存：{0} 个已满	未保存：{0}個すべて使用中
+Replace one	بدّل واحد	Eins ersetzen	Заменить один	替换一个	1つ置き換える
+Replace	بدّل	Ersetzen	Заменить	替换	置き換える
+Reset	رجوع للأصل	Zurücksetzen	Сбросить	重置	元に戻す
+Back to how {0} sounds	يرجع مثل صوت {0} الأصلي	Zurück zum Klang von {0}	Вернуть звук пресета «{0}»	恢复为{0}的原声	{0}の元の音に戻す
+Studio	استوديو	Studio	Студия	录音室	スタジオ
+Rich	فخم	Satt	Насыщенный	饱满	リッチ
+Big low end, bright on top	ثخين من جوّه ويلمع من فوگ	Satter Bass, helle Höhen	Плотный низ, яркий верх	低音饱满，高音明亮	豊かな低音と明るい高音
+Low podcast	بودكاست ثخين	Tiefer Podcast	Низкий подкаст	低沉播客	低音ポッドキャスト
+Like late-night radio	مثل راديو تالي الليل	Wie Radio bei Nacht	Как ночное радио	深夜电台，贴近麦克风	深夜ラジオのように
+Low and crisp	ثخين وواضح	Tief und klar	Низкий и чёткий	低沉清晰	低くくっきり
+Low voice, sharp words	صوت ثخين وحچي واضح	Tief, klare Worte	Низкий голос, чёткие слова	低音嗓，字字清楚	低い声でも一語ずつ鮮明
+Boom arm	مايك على ذراع	Mikroarm	На пантографе	悬臂麦克风	マイクアーム
+Mic close to your mouth	المايك قريب من حلگك	Mikro nah am Mund	Микрофон у рта	麦克风靠近嘴边	アームに付けて口元で
+Desk mic	مايك الميز	Tischmikro	На столе	桌面麦克风	卓上マイク
+Mic further away	المايك بعيد عنك شوية	Mikro weiter weg	Микрофон подальше	麦克风离得较远	机の上で少し離れて
+Streamer	ستريمر	Streamer	Стример	主播	配信者
+Loud and clear for viewers	عالي وواضح للمشاهدين	Laut und klar im Stream	Громче и чётче для зрителей	让观众听得更响更清楚	視聴者に大きくはっきり
+Vintage	أيام زمان	Vintage	Винтаж	复古	ヴィンテージ
+Old mic, warm and grainy	مايك قديم، دافي وخشن	Altes Mikro, warm, rau	Старый тёплый звук	老式麦克风，温暖有颗粒感	古いマイクの温かい音
+Smooth	ناعم	Sanft	Гладкий	柔滑	スムーズ
+No sharp S sounds	بدون سين حادة، يريّح الأذن	Kein scharfes S, angenehm	Без резких «С», приятно уху	没有刺耳的齿音	耳に刺さるサ行なし
+Keyboard, fans, street	كيبورد وپنكات وشارع	Tastatur, Lüfter, Straße	Клавиши, шум, улица	键盘、风扇、街道	キーボード、扇風機、道路
+Makes any mic sound better	يخلي صوت أي مايك أحلى	Lässt jedes Mikro besser klingen	С ним любой микрофон звучит лучше	让任何麦克风都更好听	どのマイクもより良い音に
+Any mic, better sound	أي مايك، صوت أحلى	Jedes Mikro, besserer Klang	Любой микрофон, лучший звук	任何麦克风，更好的声音	どのマイクも、より良い音
+Cozy	دافي	Gemütlich	Уют	温馨	くつろぎ
+Like a fireside talk	سوالف يم الصوبة	Wie am Kamin	Как у камина	如炉边闲谈	暖炉のそばの会話
+Headset rescue	إنقاذ السماعة	Headset-Rettung	Спасение гарнитуры	耳机麦克风救星	ヘッドセット救済
+For headset mics	لمايك سماعات الألعاب	Für Headset-Mikros	Для гарнитур	适合耳机麦克风	ヘッドセットのマイク用
+Every word easy to catch	كل كلمة تنفهم	Jedes Wort verständlich	Каждое слово разборчиво	字字清晰	一語一語はっきり
+Bigger, lower voice	صوت أچبر وأثخن	Größer und tiefer	Крупнее и ниже	更厚更低沉	太く低い声
+Whisper, still heard	اهمس وهم يسمعوك	Flüstern, trotzdem hörbar	Шёпот, но слышно	轻声也听得见	ささやきでも届く
+Demon	شيطان	Dämon	Демон	恶魔	悪魔
+Something is in the call	أكو شي دخل للمكالمة	Etwas ist im Anruf	В звонке кто-то есть	有东西混进了通话	通話に何かいる
+Robot	روبوت	Roboter	Робот	机器人	ロボット
+Ghost	شبح	Geist	Призрак	幽灵	幽霊
+Clones	نسخ	Klone	Клоны	分身	分身
+Broken mic	مايك خربان	Kaputtes Mikro	Сломанный микрофон	坏掉的麦克风	壊れたマイク
+Bad internet	إنترنتك خربان	Schlechtes Internet	Плохой интернет	网络很差	回線が最悪
+Freezes, repeats, vanishes	يعلّگ ويعيد ويختفي	Hängt, stottert, weg	Виснет, повторяет, пропадает	卡顿、重复、消失	固まる、繰り返す、消える
+Backwards	بالمگلوب	Rückwärts	Задом наперёд	倒放	逆再生
+Every word reversed	كل كلمة مگلوبة	Jedes Wort verkehrt	Каждое слово наоборот	每个字都反着说	言葉がぜんぶ逆
+Nabra's own devices	أجهزة نبرة	Nabras eigene Geräte	Устройства Nabra	Nabra 自带设备	Nabra のデバイス
+Pick these as the speaker in Discord or any app. Nabra plays them on your headphones with their own volume.	اختارها كسماعة بديسكورد أو بأي برنامج. نبرة يشغّلها بسماعتك، وكل وحدة إلها صوتها.	Wähle sie in Discord oder einer anderen App als Lautsprecher. Nabra gibt sie mit eigener Lautstärke über deine Kopfhörer aus.	Выбери их как динамик в Discord или любой программе. Nabra выведет их в наушники, у каждого своя громкость.	在 Discord 或任何应用中把它们选为扬声器。Nabra 会在你的耳机中播放，并各有独立音量。	Discord などのアプリでスピーカーとして選べます。Nabra がそれぞれの音量でヘッドホンに流します。
+Nabra Gaming	Nabra Gaming	Nabra Gaming	Nabra Gaming	Nabra Gaming	Nabra Gaming
+Follows the Games channel.	تمشي ويا قناة الألعاب.	Folgt dem Kanal Spiele.	Следует каналу «Игры».	跟随“游戏”通道。	「ゲーム」チャンネルに連動します。
+Nabra Chat	Nabra Chat	Nabra Chat	Nabra Chat	Nabra Chat	Nabra Chat
+Follows the Chat channel. Best for Discord.	تمشي ويا قناة السوالف. أحسن شي لديسكورد.	Folgt dem Kanal Chat. Ideal für Discord.	Следует каналу «Чат». Лучше всего для Discord.	跟随“聊天”通道，最适合 Discord。	「チャット」チャンネルに連動。Discord に最適です。
+Nabra Mix	Nabra Mix	Nabra Mix	Nabra Mix	Nabra Mix	Nabra Mix
+For everything else. Each app keeps its own channel.	لكل شي ثاني. كل برنامج يبقى بقناته.	Für alles andere. Jede App behält ihren Kanal.	Для всего остального. Каждая программа остаётся в своём канале.	用于其他一切，每个应用保留自己的通道。	その他すべてに。各アプリは自分のチャンネルのままです。
+They are there while Nabra is running. Turn on “Keep running when closed” so they stay.	تبقى موجودة طول ما نبرة شغّال. فعّل «يبقى شغّال من تسدّه» حتى ما تروح.	Sie sind da, solange Nabra läuft. Schalte „Beim Schließen weiterlaufen“ ein, damit sie bleiben.	Они доступны, пока Nabra работает. Включи «Работать после закрытия окна», чтобы они оставались.	仅在 Nabra 运行时存在。开启“关闭后继续运行”即可保留。	Nabra の実行中だけ表示されます。「閉じても動作を続ける」をオンにすると残ります。
+Yours	أصواتك	Deine	Твои	你的	自分用
+The ones you saved	اللي حفظتها إنت	Von dir gespeichert	Сохранённые тобой	你保存的预设	保存したもの
+Better voice	لصوت أحلى	Bessere Stimme	Лучше голос	更好的声音	声をよくする
+Makes an empty room sound smaller	يخفف صدى الغرفة الفارغة	Lässt leere Räume kleiner klingen	Пустая комната звучит меньше	让空房间听起来更小	がらんとした部屋の響きを抑える
+Turns your voice into one metal note	يخلي صوتك نغمة حديد وحدة	Macht aus deiner Stimme einen Metallton	Превращает голос в одну металлическую ноту	把声音变成单一金属音	声をひとつの金属音に変える
+Takes the voice out, leaves the breath	يشيل الصوت ويخلي النفَس	Nimmt die Stimme, lässt den Atem	Убирает голос, оставляет дыхание	去掉嗓音，只留气息	声を消して息だけ残す
+Adds more copies of you	يضيف نسخ ثانية منك	Fügt Kopien von dir hinzu	Добавляет твои копии	增加更多个你	あなたのコピーを増やす
+Wobble	تمايل	Schwanken	Качка	摇晃	ゆらぎ
+Your voice sways up and down	صوتك يتموّج يصعد وينزل	Deine Stimme schwankt auf und ab	Голос качается вверх и вниз	声音忽高忽低	声が上下に揺れる
+Plays your words in reverse	يشغّل حچيك بالمگلوب	Spielt deine Worte rückwärts	Произносит слова задом наперёд	把你的话倒着播放	言葉を逆再生する
+Crackles like a loose cable	يطگطگ مثل سلك مرخي	Knistert wie ein loses Kabel	Трещит, как плохой кабель	像接触不良一样噼啪响	接触不良のようにバリバリ鳴る
+Freezes and repeats your words	يعلّگ حچيك ويعيده	Friert ein und wiederholt Wörter	Замораживает и повторяет слова	卡住并重复你的话	言葉が固まって繰り返す
+Turns down the sound that bounces off your walls after each word, so you seem closer to the mic. Too much can make words sound clipped.	ينزّل الصوت اللي يرجع من الحيطان بعد كل كلمة، فتنسمع أقرب للمايك. إذا زوّدته ممكن تنگص تالي الكلمات.	Senkt den Schall, der nach jedem Wort von den Wänden zurückkommt, sodass du näher klingst. Zu viel schneidet Wörter ab.	Приглушает звук, отражённый от стен после каждого слова, и ты кажешься ближе к микрофону. Если переборщить, слова будут обрезаться.	压低每个字之后从墙面反弹的声音，让你听起来更贴近麦克风。过强会让字尾被截断。	言葉のあとに壁から跳ね返る音を下げ、マイクに近い声にします。強すぎると語尾が切れることがあります。
+Brings back the detail cheap mics lose	يرجّع التفاصيل اللي تضيع بالمايك الرخيص	Holt Details zurück, die billige Mikros verlieren	Возвращает детали, которые теряет дешёвый микрофон	找回便宜麦克风丢失的细节	安いマイクが失う細部を取り戻す
+Cheap and headset mics cut off the highest sounds. This rebuilds them from the detail just below. If S sounds get sharp, lower it.	المايكات الرخيصة ومايكات السماعات تگص أعلى الأصوات. هذا يرجّعها. إذا صارت السين حادة، نزّله.	Billige Mikros und Headsets schneiden die höchsten Töne ab. Das baut sie aus den Details darunter neu auf. Werden S-Laute scharf, dreh es herunter.	Дешёвые микрофоны и гарнитуры срезают самые высокие звуки. Эффект восстанавливает их по соседним деталям. Если «С» режет слух, убавь.	便宜麦克风和耳机麦会切掉最高频。此效果用下方的细节重建高频。如果齿音刺耳，请调低。	安いマイクやヘッドセットは一番高い音を切り捨てます。すぐ下の細部から作り直します。サ行が刺さるなら下げてください。
+Fixes the sound of a cheap mic	يصلّح صوت المايك الرخيص	Repariert den Klang billiger Mikros	Исправляет звук дешёвого микрофона	修正便宜麦克风的音色	安いマイクの音を直す
+Listens to how your mic colours your voice and bends it towards a well recorded studio voice: less boxy, fuller, clearer. It needs a few seconds of talking to learn your mic, then keeps adjusting gently.	يسمع شلون المايك يغيّر صوتك ويقرّبه من صوت الاستوديو: أوضح ومليان أكثر. يحتاج كم ثانية حچي حتى يتعرّف على مايكك، وبعدها يبقى يضبط على كيفه.	Hört, wie dein Mikro deine Stimme färbt, und rückt sie in Richtung Studioaufnahme: weniger dumpf, voller, klarer. Es braucht ein paar Sekunden Sprache zum Lernen und passt dann sanft weiter an.	Слушает, как микрофон окрашивает голос, и приближает его к студийной записи: меньше «коробки», больше полноты и ясности. Нужно несколько секунд речи, дальше подстройка идёт плавно.	聆听麦克风如何改变你的声音，并将其调向录音室水准：更少闷响，更饱满、更清晰。需要你说几秒钟来学习，之后持续轻微调整。	マイクが声に付けるクセを聴き取り、スタジオ録音の声に近づけます。こもりが減り、豊かでクリアに。数秒話すとマイクを学習し、その後もゆるやかに調整します。
+Keeps you equally loud all the time	يخلي صوتك بنفس العلو دايماً	Hält dich immer gleich laut	Держит громкость ровной	让你的音量始终一致	いつも同じ音量に保つ
+Slowly turns you up when you lean back or talk quietly, and down when you get close, like a sound engineer would. It only listens while you talk, so silence stays silent.	يعلّي صوتك شوية شوية من تبعد أو تحچي ناصي، وينزّله من تقرب، مثل مهندس الصوت. يشتغل وإنت تحچي بس، فالسكوت يبقى سكوت.	Macht dich langsam lauter, wenn du dich zurücklehnst oder leise sprichst, und leiser, wenn du nah dran bist, wie ein Tontechniker. Es hört nur zu, während du sprichst, Stille bleibt still.	Плавно прибавляет, когда ты отодвигаешься или говоришь тихо, и убавляет, когда ты близко, как звукорежиссёр. Работает только во время речи, тишина остаётся тишиной.	当你后仰或小声说话时慢慢调高，靠近时调低，就像调音师一样。只在你说话时工作，安静时保持安静。	離れたり小声になったりするとゆっくり上げ、近づくと下げます。音響さんのように働き、話している間だけ動くので無音は無音のままです。
+Flattens every tone you speak into the same note, so you sound like a machine reading a text.	يخلي كل نبراتك نغمة وحدة، فتصير مثل مكينة تقرا نص.	Zieht jeden Ton auf dieselbe Note, sodass du wie eine vorlesende Maschine klingst.	Сводит все интонации к одной ноте, и ты звучишь как машина, читающая текст.	把所有语调压成同一个音，听起来像机器在念稿。	話す音程をすべて同じ高さにそろえ、機械が読み上げているような声になります。
+Keeps your words but removes the note of your voice, so only a windy whisper is left.	يخلي حچيك ويشيل نغمة صوتك، فما يبقى إلا همس مثل الهوا.	Behält deine Worte, entfernt aber den Ton, sodass nur ein windiges Flüstern bleibt.	Оставляет слова, но убирает тон голоса: остаётся только шёпот ветра.	保留你的话，但去掉嗓音，只剩风一样的低语。	言葉は残して声の音程を消し、風のようなささやきだけにします。
+Three more versions of you say everything a moment later, some lower and some higher.	ثلاث نسخ ثانية منك تعيد كل اللي تگوله بعد لحظة، بيها الأثخن وبيها الأنعم.	Drei weitere Versionen von dir sagen alles kurz danach, manche tiefer, manche höher.	Ещё три версии тебя повторяют всё чуть позже: одни ниже, другие выше.	另外三个你稍后重复每句话，有的更低，有的更高。	あと3人のあなたが少し遅れて同じことを言います。低い声も高い声もいます。
+Speeds your voice up and slows it down in waves. A little sounds seasick, a lot sounds drunk or underwater.	يسرّع صوتك ويبطّئه مثل الموج. القليل كأنك دايخ، والهواي كأنك جوّه الماي.	Macht deine Stimme in Wellen schneller und langsamer. Wenig klingt seekrank, viel betrunken oder wie unter Wasser.	Волнами ускоряет и замедляет голос. Немного похоже на морскую болезнь, много: пьяный или под водой.	让声音像波浪一样忽快忽慢。少量像晕船，大量像喝醉或在水下。	声を波のように速めたり遅くしたりします。少しなら船酔い、多いと酔っぱらいや水中のように聞こえます。
+Every short piece of what you say comes out backwards. Further right makes the pieces longer. Your voice arrives late, so nobody can answer you in time.	كل مقطع قصير من حچيك يطلع بالمگلوب. كل ما تزيده تصير المقاطع أطول. صوتك يوصل متأخر، فمحد يلحگ يجاوبك.	Jedes kurze Stück kommt rückwärts heraus. Weiter rechts werden die Stücke länger. Deine Stimme kommt verspätet an, also kann niemand rechtzeitig antworten.	Каждый короткий кусок речи звучит наоборот. Правее: куски длиннее. Голос приходит с опозданием, и никто не успеет ответить.	你说的每一小段都会倒着播出，越往右段落越长。声音会延迟到达，所以没人来得及回应。	話した内容を短く区切って逆再生します。右ほど区切りが長くなります。声が遅れて届くので、誰も返事が間に合いません。
+Throws away most of the sound quality and adds crackles now and then. Friends will tell you to buy a new mic.	يخرّب جودة الصوت ويضيف طگطگة بين فترة وفترة. ربعك راح يگولولك اشتري مايك جديد.	Wirft den Großteil der Klangqualität weg und knistert ab und zu. Freunde werden dir ein neues Mikro empfehlen.	Выбрасывает почти всё качество и время от времени трещит. Друзья скажут купить новый микрофон.	丢掉大部分音质，还不时噼啪作响。朋友会劝你买个新麦克风。	音質をほとんど捨て、ときどきバリバリ鳴らします。新しいマイクを買えと言われるでしょう。
+Repeats bits of words, freezes and drops out at random, like a terrible connection. Further right means it happens more often.	يعيد أجزاء من الكلمات ويعلّگ ويگطع على كيفه، مثل نت خربان. كل ما تزيده يصير أكثر.	Wiederholt Wortfetzen, friert ein und setzt zufällig aus, wie bei einer furchtbaren Verbindung. Weiter rechts passiert es öfter.	Случайно повторяет куски слов, зависает и пропадает, как при ужасной связи. Правее: чаще.	随机重复字词、卡住和中断，像极差的网络。越往右越频繁。	言葉の一部を繰り返し、固まり、途切れます。ひどい回線のようです。右ほど頻繁に起きます。
+Talk for a few seconds so it can learn your mic	احچي كم ثانية حتى يتعرّف على مايكك	Sprich ein paar Sekunden, damit es dein Mikro kennenlernt	Поговори несколько секунд, чтобы он изучил микрофон	说几秒钟话，让它了解你的麦克风	数秒話すとマイクを学習します
+Correcting your mic by up to {0} dB	دا يصلّح مايكك لحد {0} dB	Korrigiert dein Mikro um bis zu {0} dB	Исправляет микрофон до {0} дБ	正在修正麦克风，最多 {0} dB	マイクを最大 {0} dB 補正中
+Turning you up by {0} dB	دا يعلّي صوتك {0} dB	Macht dich um {0} dB lauter	Прибавляет {0} дБ	正在调高 {0} dB	{0} dB 上げています
+Turning you down by {0} dB	دا ينزّل صوتك {0} dB	Macht dich um {0} dB leiser	Убавляет {0} дБ	正在调低 {0} dB	{0} dB 下げています
+Nabra needs one free driver to add its mic and speakers to Windows. It comes with Nabra, and Windows will ask you once. Your keyboard, mouse and other USB devices stop for a few seconds, so don't do it in the middle of a game.	نبرة يحتاج درايفر مجاني واحد حتى يضيف المايك والسماعات لويندوز. يجي وياه، وويندوز يسألك مرة وحدة. الكيبورد والماوس وأجهزة USB توگف كم ثانية، فلا تسويها وإنت بنص اللعبة.	Nabra braucht einen kostenlosen Treiber, um sein Mikro und seine Lautsprecher in Windows einzurichten. Er liegt bei, und Windows fragt dich einmal. Tastatur, Maus und andere USB-Geräte setzen ein paar Sekunden aus, also nicht mitten im Spiel.	Nabra нужен один бесплатный драйвер, чтобы добавить микрофон и динамики в Windows. Он идёт в комплекте, Windows спросит один раз. Клавиатура, мышь и другие USB-устройства отключатся на несколько секунд, не делай этого посреди игры.	Nabra 需要一个免费驱动，才能把麦克风和扬声器添加到 Windows。驱动已随附，Windows 只会询问一次。键盘、鼠标等 USB 设备会停几秒，请不要在游戏途中安装。	Nabra のマイクとスピーカーを Windows に追加するには無料ドライバーが1つ必要です。同梱されており、Windows の確認は1回だけです。キーボードやマウスなどの USB 機器が数秒止まるので、ゲーム中は避けてください。
+USBip by Vadym Hrynchyshyn, free and open source.	‏USBip من Vadym Hrynchyshyn، مجاني ومفتوح المصدر.	USBip von Vadym Hrynchyshyn, kostenlos und quelloffen.	USBip, автор Vadym Hrynchyshyn, бесплатный и открытый.	USBip，作者 Vadym Hrynchyshyn，免费开源。	USBip（作者 Vadym Hrynchyshyn）、無料のオープンソースです。
+Install Nabra's devices	نصّب أجهزة نبرة	Nabras Geräte installieren	Установить устройства Nabra	安装 Nabra 设备	Nabra のデバイスをインストール
+Installing. This takes about a minute…	دا ينصّب. ياخذ حوالي دقيقة…	Wird installiert. Dauert etwa eine Minute…	Установка. Это займёт около минуты…	正在安装，大约需要一分钟…	インストール中。1分ほどかかります…
+The driver file is missing. Download Nabra again and keep the “driver” folder next to it.	ملف الدرايفر مو موجود. نزّل نبرة من جديد وخلي مجلد «driver» يمّه.	Die Treiberdatei fehlt. Lade Nabra erneut herunter und lass den Ordner „driver“ daneben.	Файл драйвера не найден. Скачай Nabra ещё раз и оставь папку «driver» рядом.	找不到驱动文件。请重新下载 Nabra，并把“driver”文件夹放在它旁边。	ドライバーファイルがありません。Nabra をもう一度ダウンロードし、「driver」フォルダーを隣に置いてください。
+The driver file is damaged. Download Nabra again.	ملف الدرايفر خربان. نزّل نبرة من جديد.	Die Treiberdatei ist beschädigt. Lade Nabra erneut herunter.	Файл драйвера повреждён. Скачай Nabra ещё раз.	驱动文件已损坏，请重新下载 Nabra。	ドライバーファイルが壊れています。Nabra をもう一度ダウンロードしてください。
+You said no to the Windows question, so nothing was installed.	گلت لا لسؤال ويندوز، فما تنصّب شي.	Du hast die Windows-Frage abgelehnt, also wurde nichts installiert.	Ты отказался в запросе Windows, ничего не установлено.	你拒绝了 Windows 的询问，因此未安装任何内容。	Windows の確認で「いいえ」が選ばれたため、何もインストールされていません。
+The driver didn't install. Restart Windows and try again.	الدرايفر ما تنصّب. سوّي ريستارت لويندوز وجرّب مرة ثانية.	Der Treiber wurde nicht installiert. Starte Windows neu und versuche es erneut.	Драйвер не установился. Перезагрузи Windows и попробуй снова.	驱动未能安装。请重启 Windows 后再试。	ドライバーをインストールできませんでした。Windows を再起動してもう一度お試しください。
+Nabra's devices are ready.	أجهزة نبرة جاهزة.	Nabras Geräte sind bereit.	Устройства Nabra готовы.	Nabra 设备已就绪。	Nabra のデバイスの準備ができました。
+Nabra's sound devices aren't installed yet. Install them under Settings to use your mic in Discord.	أجهزة نبرة بعدها ما منصّبة. نصّبها من الإعدادات حتى تستخدم مايكك بديسكورد.	Nabras Audiogeräte sind noch nicht installiert. Installiere sie in den Einstellungen, um dein Mikro in Discord zu nutzen.	Звуковые устройства Nabra ещё не установлены. Установи их в настройках, чтобы использовать микрофон в Discord.	Nabra 的声音设备尚未安装。请在设置中安装，以便在 Discord 中使用麦克风。	Nabra のサウンドデバイスはまだインストールされていません。Discord でマイクを使うには設定からインストールしてください。
+Ember	جمر	Glut	Угли	余烬	残り火
+Wine	نبيذي	Weinrot	Винный	酒红	ワイン
+Rose gold	ذهبي وردي	Roségold	Розовое золото	玫瑰金	ローズゴールド
+Espresso	إسبريسو	Espresso	Эспрессо	浓缩咖啡	エスプレッソ
+Sunset	غروب	Sonnenuntergang	Закат	日落	サンセット
+Grape	عنبي	Traube	Виноград	葡萄	グレープ
+Neon	نيون	Neon	Неон	霓虹	ネオン
+Arctic	قطبي	Arktis	Арктика	极地	アークティック
+Emerald	زمردي	Smaragd	Изумруд	祖母绿	エメラルド
+Mono	أحادي	Mono	Моно	黑白	モノ
+Lavender	خزامى	Lavendel	Лаванда	薰衣草	ラベンダー
+Your colours	ألوانك	Deine Farben	Свои цвета	自定义颜色	自分の色
+Background	الخلفية	Hintergrund	Фон	背景	背景
+Main colour	اللون الأساسي	Hauptfarbe	Основной цвет	主色	メインカラー
+Second colour	اللون الثاني	Zweite Farbe	Второй цвет	辅色	サブカラー
+Colour code	رمز اللون	Farbcode	Код цвета	颜色代码	カラーコード
+Surprise me	فاجئني	Überrasch mich	Удиви меня	随机搭配	おまかせ
+Any mix stays readable: Nabra adjusts the text and buttons to your colours.	أي خلطة ألوان تبقى تنقري: نبرة يضبط الكتابة والأزرار على ألوانك.	Jede Mischung bleibt lesbar: Nabra passt Text und Tasten an deine Farben an.	Любое сочетание остаётся читаемым: Nabra подстраивает текст и кнопки под твои цвета.	任何搭配都清晰可读：Nabra 会按你的颜色调整文字和按钮。	どんな配色でも読めるように、Nabra が文字とボタンを調整します。
+Buy me a chai	اشتري لي چاي	Gib mir einen Tee aus	Угости меня чаем	请我喝杯茶	お茶をおごる
+Steam gift card	بطاقة هدية من Steam	Steam-Geschenkkarte	Подарочная карта Steam	Steam 礼品卡	Steam ギフトカード
+Opens Steam, where you can send a gift card	يفتح Steam حتى تدز بطاقة هدية	Öffnet Steam, wo du eine Geschenkkarte senden kannst	Открывает Steam, где можно отправить подарочную карту	打开 Steam，你可以在那里赠送礼品卡	Steam を開きます。ギフトカードを送れます
+Couldn't open the browser.	ما گدرت أفتح المتصفح.	Der Browser ließ sich nicht öffnen.	Не удалось открыть браузер.	无法打开浏览器。	ブラウザーを開けませんでした。
+Nabra Stream	Nabra Stream	Nabra Stream	Nabra Stream	Nabra Stream	Nabra Stream
+Your voice and all your sound in one, for OBS, Streamlabs and other streaming apps.	صوتك وكل أصواتك سوا، لبرامج البث مثل OBS وStreamlabs.	Deine Stimme und dein ganzer Ton in einem, für OBS, Streamlabs und andere Streaming-Apps.	Голос и весь звук вместе: для OBS, Streamlabs и других программ для стримов.	你的声音和所有声音合而为一，适用于 OBS、Streamlabs 等直播软件。	声とすべての音をひとつに。OBS や Streamlabs などの配信アプリ用です。
+Streaming with OBS or Streamlabs	البث بـOBS أو Streamlabs	Streamen mit OBS oder Streamlabs	Стрим через OBS или Streamlabs	使用 OBS 或 Streamlabs 直播	OBS や Streamlabs で配信
+In OBS, Streamlabs or any streaming app, open the audio settings.	افتح إعدادات الصوت بـOBS أو Streamlabs أو أي برنامج بث.	Öffne in OBS, Streamlabs oder einer anderen Streaming-App die Audioeinstellungen.	Открой настройки звука в OBS, Streamlabs или другой программе для стримов.	在 OBS、Streamlabs 或任意直播软件中打开音频设置。	OBS や Streamlabs などの配信アプリで音声設定を開きます。
+Set the microphone to “Nabra Stream”. Viewers get your finished voice, your games, chat and music at the volumes under “Stream hears”.	خلي المايك «Nabra Stream». المشاهدين يسمعون صوتك وألعابك وسوالفك وأغانيك بنفس مستويات «البث يسمع».	Stelle das Mikrofon auf „Nabra Stream“. Zuschauer hören deine fertige Stimme, Spiele, Chat und Musik mit den Lautstärken unter „Stream hört“.	Выбери микрофон «Nabra Stream». Зрители услышат готовый голос, игры, чат и музыку с громкостью из столбца «Слышит стрим».	将麦克风设为“Nabra Stream”。观众会按“直播听到的”音量听到你的声音、游戏、聊天和音乐。	マイクを「Nabra Stream」にします。視聴者には加工済みの声、ゲーム、チャット、音楽が「配信に流れる音」の音量で届きます。
+Turn Desktop audio off in that app, or viewers hear everything twice.	طفّي صوت سطح المكتب بذاك البرنامج، وإلا المشاهدين يسمعون كل شي مرتين.	Schalte dort den Desktop-Ton aus, sonst hören Zuschauer alles doppelt.	Отключи там звук рабочего стола, иначе зрители услышат всё дважды.	在该软件中关闭桌面音频，否则观众会听到两遍。	そのアプリのデスクトップ音声はオフに。オンのままだと二重に聞こえます。
+Want a separate track for each? Add “Audio Output Capture” in OBS for Nabra Gaming and Nabra Chat, and use Nabra Mic for your voice.	تريد مسار لكل صوت؟ ضيف «Audio Output Capture» بـOBS لـNabra Gaming وNabra Chat، واستخدم Nabra Mic لصوتك.	Du willst getrennte Spuren? Füge in OBS „Audioausgabeaufnahme“ für Nabra Gaming und Nabra Chat hinzu und nimm Nabra Mic für deine Stimme.	Нужны отдельные дорожки? Добавь в OBS «Захват выходного аудиопотока» для Nabra Gaming и Nabra Chat, а для голоса используй Nabra Mic.	想要分开的音轨？在 OBS 中为 Nabra Gaming 和 Nabra Chat 添加“音频输出采集”，人声使用 Nabra Mic。	トラックを分けたい場合は、OBS で Nabra Gaming と Nabra Chat に「音声出力キャプチャ」を追加し、声には Nabra Mic を使います。
+Nabra Stream is switched off.	‏Nabra Stream مطفي.	Nabra Stream ist ausgeschaltet.	Nabra Stream выключен.	Nabra Stream 已关闭。	Nabra Stream はオフです。
+A streaming app is listening right now.	أكو برنامج بث دا يسمع هسه.	Eine Streaming-App hört gerade zu.	Программа для стрима сейчас слушает.	直播软件正在接收声音。	配信アプリが今聞いています。
+No app is listening yet.	ماكو برنامج دا يسمع بعد.	Noch hört keine App zu.	Пока никто не слушает.	还没有应用在接收。	まだどのアプリも聞いていません。
+Keys	الأزرار	Tasten	Клавиши	按键	キー
+Hold a key, talk, and your voice changes until you let go. It works inside games too.	دوس زر واحچي، وصوتك يتغير لحد ما تعوفه. يشتغل حتى داخل الألعاب.	Halte eine Taste, sprich, und deine Stimme ändert sich, bis du loslässt. Geht auch in Spielen.	Зажми клавишу и говори: голос изменится, пока не отпустишь. Работает и в играх.	按住按键说话，声音就会改变，松开即恢复。在游戏中也有效。	キーを押しながら話すと、離すまで声が変わります。ゲーム中も使えます。
+Press a key…	دوس زر…	Taste drücken…	Нажми клавишу…	请按键…	キーを押してください…
+Choose a key	اختار زر	Taste wählen	Выбрать клавишу	选择按键	キーを選ぶ
+Key: {0}	الزر: {0}	Taste: {0}	Клавиша: {0}	按键：{0}	キー: {0}
+none	ماكو	keine	нет	无	なし
+While held	وإنت دايس عليه	Solange gedrückt	Пока зажата	按住时	押している間
+Press on, press off	دوسة يشتغل ودوسة ينطفي	Drücken an, drücken aus	Нажал: вкл, ещё раз: выкл	按一下开，再按关	押すたびに切り替え
+How the key works	شلون يشتغل الزر	Wie die Taste funktioniert	Как работает клавиша	按键方式	キーの動作
+Add a key	ضيف زر	Taste hinzufügen	Добавить клавишу	添加按键	キーを追加
+Pick a key you don't type with, like F8 or a side button on your mouse. The key still does its normal job in your game. Two or three keys together also work.	اختار زر ما تكتب بيه، مثل F8 أو زر جانبي بالماوس. الزر يبقى يسوي شغله العادي باللعبة. وتگدر تجمع زرين أو ثلاثة سوا.	Nimm eine Taste, die du nicht zum Tippen brauchst, etwa F8 oder eine Seitentaste der Maus. Im Spiel behält sie ihre Funktion. Zwei oder drei Tasten zusammen gehen auch.	Выбери клавишу, которой не печатаешь: F8 или боковую кнопку мыши. В игре она продолжит работать как обычно. Можно сочетать две или три клавиши.	选择不用来打字的按键，例如 F8 或鼠标侧键。该键在游戏中仍保留原有功能。也可以两三个键组合。	F8 やマウスのサイドボタンなど、入力に使わないキーを選んでください。ゲームでの元の働きはそのままです。2～3個の同時押しもできます。
+key held	دايس على الزر	Taste aktiv	по клавише	按键生效中	キー使用中
+Aurora	شفق	Polarlicht	Северное сияние	极光	オーロラ
+Vaporwave	فيبرويف	Vaporwave	Вейпорвейв	蒸汽波	ヴェイパーウェイヴ
+Blood moon	قمر دموي	Blutmond	Кровавая луна	血月	ブラッドムーン
+Volt	فولت	Volt	Вольт	电光	ボルト
+Movie trailer	إعلان فيلم	Filmtrailer	Трейлер	电影预告	映画の予告編
+In a world...	في عالمٍ ما...	In einer Welt...	В мире, где...	在一个世界里……	世界は今…
+ASMR	ASMR	ASMR	ASMR	ASMR	ASMR
+Close, soft, every breath	قريب وناعم بكل نفَس	Nah, sanft, jeder Atemzug	Близко, мягко, каждый вдох	贴近、轻柔、呼吸可闻	近く、やさしく、息づかいまで
+Singer	مطرب	Gesang	Певец	歌手	シンガー
+Polished, with a little room	مرتّب ويا شوية صدى	Poliert, mit etwas Raum	Отточенно, с лёгким эхом	精致，带点空间感	つややかで少し響く
+The real Nabra	نبرة الأصلي	Das echte Nabra	Настоящая Nabra	正版 Nabra	本物の Nabra
+Nabra {0}. Its only official home is the website below. Don't open a copy from anywhere else: someone could have hidden a virus in it. The website can also check a file for you.	نبرة {0}. مكانه الرسمي الوحيد هو الموقع اللي جوّه. لا تفتح نسخة من غير مكان، يمكن واحد ضام بيها فيروس.	Nabra {0}. Offiziell gibt es Nabra nur auf der Website unten. Öffne keine Kopie von woanders, darin könnte ein Virus stecken. Die Website kann eine Datei auch für dich prüfen.	Nabra {0}. Единственный официальный сайт указан ниже. Не открывай копии из других мест: в них могли спрятать вирус. Сайт может и проверить файл.	Nabra {0}。唯一官方来源是下面的网站。不要打开其他来源的副本，里面可能藏有病毒。网站也可以帮你检查文件。	Nabra {0}。公式の配布元は下のサイトだけです。ほかの場所で入手したものはウイルスが仕込まれている恐れがあるため開かないでください。サイトでファイルの確認もできます。
+Nabra is still running here. To close it fully, right-click this icon and choose Quit.	نبرة بعده شغّال هنا. حتى تسدّه نهائي، اضغط يمين على الأيقونة واختار «سد البرنامج».	Nabra läuft hier weiter. Zum Beenden Rechtsklick auf dieses Symbol und „Beenden“ wählen.	Nabra продолжает работать здесь. Чтобы закрыть полностью, нажми правой кнопкой на значок и выбери «Выход».	Nabra 仍在这里运行。要完全关闭，请右键点击此图标并选择“退出”。	Nabra はここで動作中です。完全に終了するには、このアイコンを右クリックして「終了」を選んでください。
+Baghdad	بغداد	Bagdad	Багдад	巴格达	バグダッド
+Shanasheel	شناشيل	Schanaschil	Шанашиль	巴格达木窗	シャナシール
+Fig	تين	Feige	Инжир	无花果	イチジク
+Night carpet	سجادة الليل	Nachtteppich	Ночной ковёр	夜色地毯	夜の絨毯
+Equalizer and volume	المعادل ومستوى الصوت	Equalizer und Lautstärke	Эквалайзер и громкость	均衡器和音量	イコライザーと音量
+Your tone, and how loud you are	نغمة صوتك وشكد عالي	Dein Klang und wie laut du bist	Твой тембр и громкость	你的音色和音量大小	声の質と大きさ
+Noise	الضوضاء	Rauschen	Шум	噪音	ノイズ
+Keyboard, fans and room echo	الكيبورد والپنكات وصدى الغرفة	Tastatur, Lüfter und Raumhall	Клавиатура, вентиляторы и эхо комнаты	键盘、风扇和房间回声	キーボード、ファン、部屋の反響
+Studio polish	لمسات الاستوديو	Studio-Feinschliff	Студийная обработка	录音室润色	スタジオ仕上げ
+Extra help for a cheap mic	مساعدة زيادة للمايك الرخيص	Extra Hilfe für ein günstiges Mikro	Помощь недорогому микрофону	为便宜麦克风加分	安いマイクをさらに補助
+Sound like someone else	صوتك يصير صوت واحد ثاني	Kling wie jemand anderes	Звучи как другой человек	听起来像另一个人	別人のような声に
+Echo and pranks	الصدى والتحشيش	Echo und Streiche	Эхо и приколы	回声与恶作剧	エコーといたずら
+Big rooms, bad lines and jokes	قاعات چبيرة ونت خربان وتحشيش	Große Räume, schlechte Leitungen und Späße	Большие залы, плохая связь и шутки	大房间、差信号和玩笑	広い部屋、悪い回線、おふざけ
+{0} on	{0} شغّال	{0} an	Вкл.: {0}	已开 {0}	{0} 個オン
+All	الكل	Alle	Все	全部	すべて
+Favorites	المفضلة	Favoriten	Избранное	收藏	お気に入り
+Search	دوّر	Suchen	Поиск	搜索	検索
+Add new	ضيف جديد	Neu hinzufügen	Добавить	新建	新規追加
+Close	سد	Schließen	Закрыть	关闭	閉じる
+More	أكثر	Mehr	Ещё	更多	その他
+Add to favorites	حطه بالمفضلة	Zu Favoriten hinzufügen	Добавить в избранное	添加到收藏	お気に入りに追加
+Remove from favorites	شيله من المفضلة	Aus Favoriten entfernen	Убрать из избранного	从收藏中移除	お気に入りから削除
+Nothing found.	ما لگيت شي.	Nichts gefunden.	Ничего не найдено.	未找到结果。	見つかりませんでした。
+Nothing here yet. Press the star on any preset.	ماكو شي هنا بعد. اضغط النجمة على أي صوت.	Noch leer. Tippe bei einem Preset auf den Stern.	Пока пусто. Нажми звёздочку на любом пресете.	这里还是空的。点一下任意预设上的星标。	まだ何もありません。プリセットの星を押してください。
+Nothing here yet. Change any preset and it is kept here.	ماكو شي هنا بعد. غيّر أي صوت وينحفظ هنا.	Noch leer. Ändere ein Preset und es wird hier gespeichert.	Пока пусто. Измени любой пресет, и он сохранится здесь.	这里还是空的。修改任意预设后会保存在这里。	まだ何もありません。プリセットを変更するとここに保存されます。
+Keeps the sound you have now under a new name	يحفظ صوتك اللي هسه باسم جديد	Speichert deinen jetzigen Klang unter neuem Namen	Сохраняет текущее звучание под новым именем	用新名称保存当前的声音	今の音を新しい名前で保存します
+{0} of {1}. Delete one to make room.	{0} من {1}. امسح واحد حتى يصير مكان.	{0} von {1}. Lösche eins, um Platz zu schaffen.	{0} из {1}. Удали один, чтобы освободить место.	{0}/{1}。删除一个以腾出位置。	{0} / {1}。1つ削除すると空きができます。
+Pick one and its settings open below.	اختار واحد وتطلع إعداداته جوّه.	Wähle eins, dann öffnen sich unten seine Einstellungen.	Выбери пресет, и ниже откроются его настройки.	选择一个，下方会显示它的设置。	選ぶと下に設定が開きます。
+Your own preset. Changes are kept by themselves.	هذا صوتك الخاص. التغييرات تنحفظ وحدها.	Dein eigenes Preset. Änderungen werden automatisch gespeichert.	Твой пресет. Изменения сохраняются сами.	你自己的预设，更改会自动保存。	自分のプリセットです。変更は自動で保存されます。
+Switch on whatever you like. Your changes become a preset of your own.	شغّل اللي يعجبك، وتغييراتك تصير صوت خاص بيك.	Schalte ein, was dir gefällt. Deine Änderungen werden ein eigenes Preset.	Включай что нравится. Изменения станут твоим пресетом.	随意开启你喜欢的效果，更改会存为你自己的预设。	好きなものをオンにしてください。変更は自分のプリセットになります。
+Test	تجربة	Test	Проверка	测试	テスト
+Browse	كل الأصوات	Durchsuchen	Обзор	浏览	一覧
+Amount	المقدار	Stärke	Сила	强度	強さ
+Threshold	حد الفتح	Schwelle	Порог	阈值	しきい値
+Volume	مستوى الصوت	Lautstärke	Громкость	音量	音量
+Min	أقل	Min	Мин	最小	最小
+Max	أكثر	Max	Макс	最大	最大
+Voice	الصوت	Stimme	Голос	变声	声
+Pranks	التحشيش	Streiche	Приколы	恶作剧	いたずら
+Stop	وگّف	Stopp	Стоп	停止	停止
+Record your voice	سجّل صوتك	Nimm deine Stimme auf	Записать голос	录下你的声音	声を録音
+Hear it with this preset	اسمعه بهذا الصوت	Mit diesem Preset anhören	Послушать с этим пресетом	用此预设试听	このプリセットで聞く
+Say something. Press again to stop.	احچي هسه. اضغط مرة ثانية حتى يوگف.	Sag etwas. Drücke noch mal zum Stoppen.	Скажи что-нибудь. Нажми ещё раз, чтобы остановить.	说点什么。再按一次停止。	何か話してください。もう一度押すと止まります。
+Pick your headphones under Settings first.	اختار سماعتك من الإعدادات أول.	Wähle zuerst deine Kopfhörer in den Einstellungen.	Сначала выбери наушники в настройках.	请先在设置中选择你的耳机。	先に設定でヘッドホンを選んでください。
+Record something first.	سجّل شي أول.	Nimm zuerst etwas auf.	Сначала запиши что-нибудь.	请先录一段。	先に録音してください。
+Playing in a loop. Try other presets while you listen.	التسجيل دا ينعاد. جرّب غير أصوات وإنت تسمع.	Läuft in Schleife. Probiere beim Hören andere Presets.	Играет по кругу. Пробуй другие пресеты, пока слушаешь.	正在循环播放。边听边试试其他预设。	くり返し再生中。聞きながら他のプリセットを試せます。
+Recorded. Press play to hear it.	انسجّل. اضغط تشغيل حتى تسمعه.	Aufgenommen. Drücke auf Abspielen.	Записано. Нажми воспроизведение.	录好了。按播放键试听。	録音しました。再生を押すと聞けます。
+Delete “{0}”?	تمسح «{0}»؟	„{0}“ löschen?	Удалить «{0}»?	删除“{0}”？	「{0}」を削除しますか？
+Main	الأساسي	Haupt	Основное	主要	メイン
+More effects	مؤثرات أكثر	Mehr Effekte	Ещё эффекты	更多效果	ほかのエフェクト
+Noise reduction	تقليل الضوضاء	Rauschminderung	Снижение шума	噪声抑制	ノイズ低減
+Compressor	الكمبريسور	Kompressor	Компрессор	压缩器	コンプレッサー
+Turn off AI noise cancellation to use this	طفّي عزل الضوضاء بالذكاء الاصطناعي حتى تستخدم هذا	Schalte die KI-Rauschunterdrückung aus, um das zu nutzen	Выключи ИИ-шумоподавление, чтобы включить это	关闭 AI 降噪后才能使用	AIノイズキャンセルをオフにすると使えます
+A separate stream volume for one app needs Windows 11.	الصوت المنفصل للبث لبرنامج واحد يحتاج ويندوز 11.	Eine eigene Stream-Lautstärke für eine App braucht Windows 11.	Для отдельной громкости приложения в стриме нужна Windows 11.	为单个应用单独设置直播音量需要 Windows 11。	アプリごとの配信音量には Windows 11 が必要です。

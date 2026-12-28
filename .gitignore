@@ -1,0 +1,15 @@
+# Build outputs
+Nabra.exe
+NabraSetup.exe
+Uninstall.exe
+*.pdb
+release/
+published.txt
+
+# Generated website download parts
+site/dl/*.bin
+site/dl/info.json
+
+# Cloudflare / wrangler
+.wrangler/
+site/.wrangler/
