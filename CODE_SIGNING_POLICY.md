@@ -10,7 +10,8 @@ Nabra (نبرة) is a free, open-source voice and audio studio for Windows.
 
 Nabra does not collect, transmit or store any personal data. Your voice, your
 settings and your audio never leave your computer — there is no account, no
-sign-in and no telemetry.
+sign-in and no telemetry. Nabra goes online only to look for a new version of itself
+and download it, and you can switch the check off in Settings.
 
 ## Team roles
 

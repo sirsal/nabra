@@ -3,7 +3,7 @@ namespace Nabra{
 public class Theme{
  public string Id,Name,BgA,BgB,Side,Panel,Raised,Pop,Line,Ink,Text,Soft,Voice,Voice2,Good,Glow1,Glow2,OnVoice="#FF1A1210",Knob="#FFFFF8F0";public bool Glass,Light;
  public static readonly Theme[] All={
-  new Theme{Id="carpet",Name="Night carpet",BgA="#FF05161F",BgB="#FF0E3A49",Side="#70030707",Panel="#D20C303C",Raised="#FF14465A",Pop="#FF0F3947",Line="#FF3F7F8C",Ink="#FF041219",Text="#FFF5F3EA",Soft="#FFB5CCCD",Voice="#FFDFA93F",Voice2="#FFF5F3EA",Good="#FF5CC48A",Glow1="#10DFA93F",Glow2="#1C2A9FAE"},
+  new Theme{Id="carpet",Name="Night carpet",BgA="#FF05161F",BgB="#FF0E3A49",Side="#70030707",Panel="#D20C303C",Raised="#FF14465A",Pop="#FF0F3947",Line="#FF3F7F8C",Ink="#FF041219",Text="#FFEEF7F9",Soft="#FFA9C7D0",Voice="#FF8FD9EA",Voice2="#FF7FE0C8",Good="#FF5CC48A",Glow1="#243FA9C8",Glow2="#1C2A9FAE"},
   Make("arctic","Arctic","#123244","#A9E9FF","#86EBCB","#040C18",2),
   Make("aurora","Aurora","#06302F","#7CFFB2","#B58CFF","#2A1250",1.7),
   new Theme{Id="dusk",Name="Dusk",BgA="#FF33203F",BgB="#FF171228",Side="#66130D20",Panel="#B8302347",Raised="#FF42315F",Pop="#FF42315F",Line="#FF5E4B7E",Ink="#FF150F22",Text="#FFF5EDFC",Soft="#FFBDADD4",Voice="#FFFFA283",Voice2="#FFC98AFF",Good="#FF9BD6A2",Glow1="#58FF7A6B",Glow2="#48884DFF"},
@@ -47,20 +47,24 @@ public class Theme{
  static Color Rgb(string c){return (Color)ColorConverter.ConvertFromString(c);}
  public static Theme Get(string id){return id=="own"?Own:All.FirstOrDefault(t=>t.Id==id)??All[0];}
  // Fills the colours into the window file. Every colour there is written as $Name$.
- public string Fill(string x){/* a white knob on a near-white switch can't be seen */x=x.Replace("$KnobOn$",Contrast(Rgb(Voice),Rgb(Knob))<1.35?OnVoice:Knob);foreach(var f in GetType().GetFields().Where(f=>f.FieldType==typeof(string)&&!f.IsStatic))x=x.Replace("$"+f.Name+"$",(string)f.GetValue(this));return x;}
+ // Alexandria, built into the app: one file for Latin letters and one for Arabic. Windows' own font fills in for Russian, Chinese and Japanese.
+ public static readonly Uri Home=new Uri(System.IO.Packaging.PackUriHelper.UriSchemePack+"://application:,,,/"+System.Reflection.Assembly.GetExecutingAssembly().GetName().Name+";component/");
+ public const string Names="./fonts/#Nabra Latin, ./fonts/#Nabra Arabic, Segoe UI Variable Text, Segoe UI";
+ public static readonly FontFamily Face=new FontFamily(Home,Names);
+ public string Fill(string x){x=x.Replace("$Font$",Names);/* a white knob on a near-white switch can't be seen */x=x.Replace("$KnobOn$",Contrast(Rgb(Voice),Rgb(Knob))<1.35?OnVoice:Knob);foreach(var f in GetType().GetFields().Where(f=>f.FieldType==typeof(string)&&!f.IsStatic))x=x.Replace("$"+f.Name+"$",(string)f.GetValue(this));return x;}
 }
 static class Ui{
  public static Brush B(string c){var b=(Brush)new BrushConverter().ConvertFromString(c);b.Freeze();return b;}
  public static Color C(string c){return (Color)ColorConverter.ConvertFromString(c);}
  // Channel colours are picked for dark themes, so the light one uses a deeper shade.
- public static Color Ch(string c){var x=C(c);/* the calm default theme softens channel colours towards its own tan */if(Now.Id=="stone"){Func<byte,double,byte> w=(v,t)=>(byte)(.74*v+.26*t);x=Color.FromRgb(w(x.R,226),w(x.G,160),w(x.B,92));}if(Now.Id=="carpet"){double g=.3*x.R+.59*x.G+.11*x.B;Func<byte,double,byte> f=(v,k)=>(byte)(.7*(g+(v-g)*.6)+.3*k);x=Color.FromRgb(f(x.R,224),f(x.G,210),f(x.B,192));}if(Now.Id=="fig"){double g=.3*x.R+.59*x.G+.11*x.B;Func<byte,double,byte> f=(v,t)=>(byte)(.62*(g+(v-g)*.62)+.38*t);x=Color.FromRgb(f(x.R,198),f(x.G,164),f(x.B,128));}return Now.Light?Color.FromRgb((byte)(x.R*.68),(byte)(x.G*.62),(byte)(x.B*.68)):x;}
+ public static Color Ch(string c){var x=C(c);/* the calm default theme softens channel colours towards its own tan */if(Now.Id=="stone"){Func<byte,double,byte> w=(v,t)=>(byte)(.74*v+.26*t);x=Color.FromRgb(w(x.R,226),w(x.G,160),w(x.B,92));}if(Now.Id=="carpet"){double g=.3*x.R+.59*x.G+.11*x.B;Func<byte,double,byte> f=(v,k)=>(byte)(.7*(g+(v-g)*.6)+.3*k);x=Color.FromRgb(f(x.R,190),f(x.G,214),f(x.B,224));}if(Now.Id=="fig"){double g=.3*x.R+.59*x.G+.11*x.B;Func<byte,double,byte> f=(v,t)=>(byte)(.62*(g+(v-g)*.62)+.38*t);x=Color.FromRgb(f(x.R,198),f(x.G,164),f(x.B,128));}return Now.Light?Color.FromRgb((byte)(x.R*.68),(byte)(x.G*.62),(byte)(x.B*.68)):x;}
  // The equalizer points keep their own colours, only leaned a little towards the theme.
  public static Color Dot(string s){var x=C(s);Func<byte,byte,byte> f=(a,b)=>(byte)(a*.8+b*.2);x=Color.FromRgb(f(x.R,VoiceC.R),f(x.G,VoiceC.G),f(x.B,VoiceC.B));return Now.Light?Color.FromRgb((byte)(x.R*.74),(byte)(x.G*.62),(byte)(x.B*.74)):x;}
  public static Brush A(Color c,double a){var b=new SolidColorBrush(Color.FromArgb((byte)(255*a),c.R,c.G,c.B));b.Freeze();return b;}
- public static Brush Voice,Voice2,Text,Soft,Line,Raised,Pop,Panel,Ink,Good,Knob,OnVoice,Bad=B("#F0C043"),Red=B("#E8604F");public static Color VoiceC,Voice2C,GoodC,SoftC;public static Theme Now;
+ public static Brush Voice,Voice2,Text,Soft,Line,Raised,Pop,Panel,Ink,Good,Knob,OnVoice,Bad=B("#F0C043"),Red=B("#E8604F"),Alarm=B("#C8372D");public static Color VoiceC,Voice2C,GoodC,SoftC;public static Theme Now;
  static Ui(){Use(Theme.All[0]);}
  public static void Use(Theme t){Now=t;Voice=B(t.Voice);Voice2=B(t.Voice2);Text=B(t.Text);Soft=B(t.Soft);Line=B(t.Line);Raised=B(t.Raised);Pop=B(t.Pop);Panel=B(t.Panel);Ink=B(t.Ink);Good=B(t.Good);Knob=B(t.Knob);OnVoice=B(t.OnVoice);Bad=B(t.Light?"#A86A00":"#F0C043");VoiceC=C(t.Voice);Voice2C=C(t.Voice2);GoodC=C(t.Good);SoftC=C(t.Soft);}
- static readonly Typeface tf=new Typeface("Segoe UI"),num=new Typeface("Bahnschrift");
+ static readonly Typeface tf=new Typeface(Theme.Face,FontStyles.Normal,FontWeights.Normal,FontStretches.Normal),num=new Typeface("Bahnschrift");
  public static FormattedText T(string s,double size,Brush b,bool n=false){return new FormattedText(s,CultureInfo.InvariantCulture,FlowDirection.LeftToRight,n?num:tf,size,b,1.0);}
  // How loud something looks on screen, 0 to 1.
  public static double Loud(double peak){return Math.Max(0,Math.Min(1,(20*Math.Log10(peak+1e-6)+50)/50));}

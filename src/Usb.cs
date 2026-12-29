@@ -4,12 +4,29 @@ namespace Nabra{
 // The USBip driver carries the USB traffic to this small server, which only answers this PC.
 [ComImport,Guid("f8679f50-850a-41cf-9c72-430f290290c8"),InterfaceType(1)]interface IPolicyConfig{void a1();void a2();void a3();void a4();void a5();void a6();void a7();void a8();void a9();void a10();[PreserveSig]int SetDefault([MarshalAs(UnmanagedType.LPWStr)]string id,int role);}
 [ComImport,Guid("870af99c-171d-4f9e-af0d-e63df40c2bc9")]class PolicyConfig{}
-// Windows makes a newly plugged sound card the default one. Nabra's devices must never take that place on their own.
-public class Defaults{readonly string[] was=new string[4];static string Now(int i){IMMDevice d;string s=null;if(Wasapi.Enum().GetDefaultAudioEndpoint(i/2,i%2*2,out d)>=0)d.GetId(out s);return s;}
- static bool Ours(string id){IMMDevice d;return id!=null&&Wasapi.Enum().GetDevice(id,out d)>=0&&Wasapi.Describe(d,false).Nabra;}
- public Defaults(){for(int i=0;i<4;i++)was[i]=Now(i);}
+// Which mic and headphones Windows itself uses. Nabra's devices leave with Nabra, so on every update or restart Windows falls back to something else.
+// This remembers what you had and puts it back as soon as the devices return. It never takes a place you did not give it.
+// Four places: sound, call sound, mic, call mic. A choice is a device's id, or "nabra:" and the name for one of Nabra's own.
+public class Follow{
+ public const string Own="nabra:";public volatile bool Auto=true;public string[] Choice=new string[4];public Action Changed;public string Ear,Mic;readonly string[] was=new string[4],seen=new string[4];readonly bool[] due=new bool[4];
+ public Func<int,string> Now=RealNow;public Action<int,string> Put=RealPut;public Func<string,string> Ours=RealOurs;public Func<string,int,string> Live=RealLive;
+ static string RealNow(int i){IMMDevice d;string s=null;if(Wasapi.Enum().GetDefaultAudioEndpoint(i/2,i%2*2,out d)>=0)d.GetId(out s);return s;}
  // Role 0 (console) and 1 (multimedia) move together, 2 is for calls.
- public bool PutBack(){bool moved=false;for(int i=0;i<4;i++){if(was[i]==null||Ours(was[i]))continue;var n=Now(i);if(n==was[i]||!Ours(n))continue;moved=true;var p=(IPolicyConfig)(object)new PolicyConfig();if(i%2==0){p.SetDefault(was[i],0);p.SetDefault(was[i],1);}else p.SetDefault(was[i],2);}return moved;}
+ static void RealPut(int i,string id){var p=(IPolicyConfig)(object)new PolicyConfig();if(i%2==0){p.SetDefault(id,0);p.SetDefault(id,1);}else p.SetDefault(id,2);}
+ static string RealOurs(string id){IMMDevice d;return id!=null&&Wasapi.Enum().GetDevice(id,out d)>=0?Wasapi.Describe(d,false).NabraName:null;}
+ static string RealLive(string c,int i){var d=Wasapi.Devices(i>1).FirstOrDefault(x=>c.StartsWith(Own)?x.NabraName==c.Substring(Own.Length):x.Id==c);return d==null?null:d.Id;}
+ string Goal(int i){var c=Auto?Choice[i]:null;return c==null?null:Live(c,i);}
+ // Remember how things stand just before Nabra's devices are plugged in.
+ public void Before(){lock(this)for(int i=0;i<4;i++){was[i]=Now(i);seen[i]=null;}}
+ // Called while the new devices show up. true = everything is where it belongs.
+ public bool Settle(){lock(this){bool ok=true;for(int i=0;i<4;i++){string n=Now(i),g=Goal(i);if(g==null){/* Windows makes a newly plugged sound card the default one. Nabra's devices must not take that place on their own. */if(Auto&&Choice[i]!=null)ok=false;if(was[i]!=null&&n!=was[i]&&Ours(was[i])==null&&Ours(n)!=null){Put(i,was[i]);ok=false;}}else{due[i]=false;if(n!=g){Put(i,g);ok=false;}}}return ok;}}
+ // Every few seconds while all is calm. What you pick in Windows becomes the choice, but a device Windows only falls back to does not.
+ public void Watch(){if(!Auto)return;bool news=false;lock(this)for(int i=0;i<4;i++){string n=Now(i);if(n==null||n==seen[i]&&!due[i])continue;var c=Choice[i];if(c!=null){string g=Live(c,i);if(g==null){due[i]=true;continue;}if(due[i]){due[i]=false;if(n!=g)Put(i,g);seen[i]=g;continue;}}
+   string o=Ours(n),k=o==null?n:Own+o;seen[i]=n;if(k!=c){Choice[i]=k;news=true;}}if(news&&Changed!=null)Changed();}
+ // You picked a mic or headphones inside Nabra. Sound that already goes to a Nabra device stays there, because that one plays to your headphones.
+ public void Pick(bool mic,string c){if(!Auto||c==null)return;lock(this)for(int i=mic?2:0;i<(mic?4:2);i++){if(!mic&&(Choice[i]??"").StartsWith(Own))continue;Choice[i]=c;due[i]=true;}if(Changed!=null)Changed();}
+ // Nabra closes: hand Windows the real mic and headphones first, so nothing goes silent meanwhile. The choice stays remembered.
+ public void Leave(){lock(this)for(int i=0;i<4;i++){if(Ours(Now(i))==null)continue;string r=i<2?Ear:Mic;if(r!=null&&(r=Live(r,i))!=null)Put(i,r);}}
 }
 public class UsbDev{
  public readonly string Key,Name;public readonly int No,Ch;public readonly bool Mic;public readonly Ring R;public volatile bool Playing,Here;public Action<float[],int> Sink,Pull;public Action Started;internal volatile Socket Link;/* open only while Nabra itself is plugging this device in */internal volatile bool Door;

@@ -5,17 +5,17 @@
 ### A free, private, open-source voice & audio studio for Windows
 **A free alternative to SteelSeries Sonar and Elgato Wave Link — made by one person.**
 
-[**⬇ Download for Windows**](https://nabra-audio.pages.dev/) · [Website](https://nabra-audio.pages.dev/) · [Buy me a chai ☕](https://steamcommunity.com/profiles/76561199167631883)
+[**⬇ Download the beta for Windows**](https://nabra-audio.pages.dev/) · [Website](https://nabra-audio.pages.dev/) · [Buy me a chai ☕](https://steamcommunity.com/profiles/76561199167631883)
 
 </div>
 
 ---
 
-**Nabra (نبرة)** makes any microphone sound better and gives you the same kind of control the big paid apps do — for free, and without ever touching the internet. Your voice, the AI and your settings never leave your PC.
+**Nabra (نبرة)** makes any microphone sound better and gives you the same kind of control the big paid apps do — for free, and all on your own PC. It goes online only to look for a new version, and you can switch that off. Your voice, the AI and your settings never leave your PC.
 
 ### What it does
 - **Clean up any mic** — AI noise removal that lets only a human voice through, plus a full studio EQ, warmth, de-ess and auto-volume.
-- **19 voice presets** that clearly sound different — from a clean studio voice to a demon, a robot, bad internet and an airport announcement with its own chime. Each one is tweakable, and you can save your own.
+- **22 voice presets** that clearly sound different — from a clean studio voice to a demon, a robot, bad internet and an airport announcement with its own chime. Each one is tweakable, and you can save your own.
 - **A real volume mixer** — set a separate level for every app (game, chat, music), the way Sonar and Wave Link do.
 - **Built for streaming** — one "Nabra Stream" device carries your finished voice plus every app into OBS or Streamlabs, with a separate volume for your viewers.
 - **Voice changer on a key** — hold a key and become someone else, even inside a game.

@@ -2,7 +2,7 @@
 Only the "site" folder is uploaded. Nothing is sent when nothing changed since the last upload."""
 import hashlib, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); SITE = os.path.join(HERE, "site"); STATE = os.path.join(HERE, "published.txt")
-CLI = r"C:\Users\boos1\tools\wrangler\node_modules\wrangler\bin\wrangler.js"; PROJECT = "nabra-audio"
+CLI = os.path.expanduser("~") + r"\tools\wrangler\node_modules\wrangler\bin\wrangler.js"; PROJECT = "nabra-audio"
 
 def mark():
     h = hashlib.sha1()

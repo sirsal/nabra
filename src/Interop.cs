@@ -41,7 +41,8 @@ static class Wasapi{
  [DllImport("avrt.dll",CharSet=CharSet.Unicode)]public static extern IntPtr AvSetMmThreadCharacteristicsW(string t,ref int i);
  public static void Ok(int hr){if(hr<0)Marshal.ThrowExceptionForHR(hr);}
  public static IMMDeviceEnumerator Enum(){return (IMMDeviceEnumerator)(object)new MMDeviceEnumerator();}
- static string Prop(IPropertyStore s,string g,int p){var k=new PropKey{F=new Guid(g),P=p};PropVar v;if(s.GetValue(ref k,out v)<0)return "";string r=v.vt==31?Marshal.PtrToStringUni(v.p):"";PropVariantClear(ref v);return r??"";}
+ public static string Prop(IPropertyStore s,string g,int p){var k=new PropKey{F=new Guid(g),P=p};PropVar v;if(s.GetValue(ref k,out v)<0)return "";string r=v.vt==31?Marshal.PtrToStringUni(v.p):"";PropVariantClear(ref v);return r??"";}
+ // The format the device itself runs at, not the one Windows mixes in.
  public static Dev Describe(IMMDevice d,bool cap){var x=new Dev{Capture=cap};d.GetId(out x.Id);IPropertyStore s;if(d.OpenPropertyStore(0,out s)>=0){x.Name=Prop(s,"a45c254e-df1c-4efd-8020-67d146a850e0",14);x.Desc=Prop(s,"a45c254e-df1c-4efd-8020-67d146a850e0",2);x.Adapter=Prop(s,"b3f8fa53-0004-438e-9003-51a46e139bfc",6);}if(Plain&&(x.Adapter==null||x.Adapter.IndexOf("Nabra")<0)){x.Adapter="USB Headset";x.Desc=cap?"Microphone":"Speakers";x.Name=x.Desc+" (USB Headset)";}return x;}
  public static bool Plain;// pictures for the website don't show what this PC really has
  public static List<Dev> Devices(bool capture){var r=new List<Dev>();IMMDeviceCollection c;if(Enum().EnumAudioEndpoints(capture?1:0,1,out c)<0)return r;int n;c.GetCount(out n);for(int i=0;i<n;i++){IMMDevice d;c.Item(i,out d);r.Add(Describe(d,capture));}return r;}

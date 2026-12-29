@@ -17,7 +17,7 @@ for f in os.listdir(dl):
 parts = []
 for i in range(0, len(b), PART):
     n = "part%d-%s.bin" % (i // PART, sha[:8]); open(os.path.join(dl, n), "wb").write(b[i:i + PART]); parts.append(n)
-json.dump({"name": NAME, "size": len(b), "sha256": sha, "exe": hashlib.sha256(open(exe, "rb").read()).hexdigest(), "parts": parts}, open(os.path.join(dl, "info.json"), "w"))
+json.dump({"name": NAME, "size": len(b), "sha256": sha, "version": re.search(r'AssemblyVersion\("(\d+\.\d+\.\d+)', open(os.path.join(H, "src", "UI.cs"), encoding="utf8").read()).group(1), "exe": hashlib.sha256(open(exe, "rb").read()).hexdigest(), "parts": parts}, open(os.path.join(dl, "info.json"), "w"))
 open(os.path.join(H, "site", "LICENSE.txt"), "wb").write(open(os.path.join(H, "LICENSE.txt"), "rb").read())
 mb = str(round(len(b) / 1e6))
 for p in ("index.html", "main.js"):

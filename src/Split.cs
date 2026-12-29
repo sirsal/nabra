@@ -66,8 +66,8 @@ public class Splitter{
   if(wants.Count>0&&!Wasapi.Win11){Problem="A separate stream volume for one app needs Windows 11.";wants.Clear();}
   Dev q=wants.Count==0||ear==null?null:FindQuiet(ear,S);
   if(wants.Count>0&&q==null){Problem="Separate stream volume needs a spare sound output, like a monitor's speakers, and Nabra can't find one.";wants.Clear();}
-  if(q!=null&&S.QuietId!=q.Id){Unquiet();S.QuietWasMuted=Route.Muted(q.Id);S.QuietId=q.Id;S.Save();StartWatch();}
-  if(q!=null){StartWatch();if(!Route.Muted(q.Id))Route.Mute(q.Id,true);}
+  if(q!=null&&S.QuietId!=q.Id){Unquiet();S.QuietWasMuted=Route.Muted(q.Id);S.QuietId=q.Id;S.Save();}
+  if(q!=null){if(!Route.Muted(q.Id))Route.Mute(q.Id,true);}
   var on=new List<KeyValuePair<string,App>>();foreach(var d in Wasapi.Devices(false))foreach(var a in Mixer.Sessions(d.Id))if(a.Pid!=0)on.Add(new KeyValuePair<string,App>(d.Id,a));
   foreach(var name in S.Routed.Keys.Where(k=>!wants.Any(w=>w.Name==k)).ToList()){var pids=on.Where(x=>x.Value.Name==name).Select(x=>x.Value.Pid).Distinct().ToList();if(pids.Count==0)continue;Bus.Keep(new int[0]);var r=S.Routed[name];Mixer.Set(new[]{name},r.Level,false);foreach(int p in pids)Route.Set(p,r.Prev);lock(S)S.Routed.Remove(name);vol.Remove(name);asked.Remove(name);S.Save();}
   if(q==null){Bus.Stop();if(S.QuietId!=null){Unquiet();S.Save();}return;}
@@ -83,8 +83,7 @@ public class Splitter{
   Bus.Keep(live);foreach(var a in plan)a();}
  void Unquiet(){if(S.QuietId!=null)Route.Mute(S.QuietId,S.QuietWasMuted);S.QuietId=null;}
  public void Release(){Bus.Stop();Recover(S);}
+ // Runs when Nabra quits, when it crashes, and through Sync at the next start if it was ended from Task Manager. There is no helper program: only one Nabra is ever running.
  // Puts apps and devices back the way they were. Apps that aren't running are fixed next time they show up.
  public static void Recover(Settings s){var apps=Wasapi.Devices(false).SelectMany(d=>Mixer.Sessions(d.Id)).Where(a=>a.Pid!=0).ToList();foreach(var k in s.Routed.Keys.ToList()){var pids=apps.Where(a=>a.Name==k).Select(a=>a.Pid).Distinct().ToList();if(pids.Count==0)continue;Mixer.Set(new[]{k},s.Routed[k].Level,false);foreach(int p in pids)Route.Set(p,s.Routed[k].Prev);lock(s)s.Routed.Remove(k);}if(s.QuietId!=null){Route.Mute(s.QuietId,s.QuietWasMuted);s.QuietId=null;}s.Save();}
- bool watching;void StartWatch(){if(watching||S.InMemory)return;watching=true;try{Process.Start(new ProcessStartInfo(Process.GetCurrentProcess().MainModule.FileName,"--watch "+Process.GetCurrentProcess().Id){UseShellExecute=false,CreateNoWindow=true});}catch{}}
- public static void Watch(int pid){try{Process.GetProcessById(pid).WaitForExit();}catch{}Thread.Sleep(300);var s=Settings.Load();if(s.Routed.Count>0||s.QuietId!=null)Recover(s);}
 }}

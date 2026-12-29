@@ -88,11 +88,9 @@ My voice {0}	صوتي {0}	Meine Stimme {0}	Мой голос {0}	我的声音 {0
 Custom	كاستم	Eigenes	Свой	自定义	カスタム
 Saved by you	إنت حفظته	Von dir gespeichert	Сохранён тобой	由你保存	自分で保存
 Natural	على طبيعتك	Natürlich	Естественный	自然	ナチュラル
-Just you, tidied up	صوتك نفسه، بس مرتّب	Einfach du, aufgeräumt	Просто ты, но чище	还是你,只是更干净	いつもの声をすっきりと
 Clear	واضح	Klar	Чёткий	清晰	クリア
 Easy to understand	ينفهم بسهولة	Leicht zu verstehen	Легко понять	容易听懂	聞き取りやすい
 Full and close	مليان وقريب	Voll und nah	Полный и близкий	饱满贴近	厚みがあって近い
-Deep	ثخين	Tief	Глубокий	低沉	ディープ
 Warmer and lower	أدفى وأثخن	Wärmer und tiefer	Теплее и ниже	更温暖更低沉	温かく低め
 Bright	ساطع	Hell	Яркий	明亮	ブライト
 Crisp and airy	حاد ونقي	Frisch und luftig	Чёткий и воздушный	清脆通透	くっきり軽やか
@@ -242,17 +240,10 @@ Replace one	بدّل واحد	Eins ersetzen	Заменить один	替换一�
 Replace	بدّل	Ersetzen	Заменить	替换	置き換える
 Reset	رجوع للأصل	Zurücksetzen	Сбросить	重置	元に戻す
 Back to how {0} sounds	يرجع مثل صوت {0} الأصلي	Zurück zum Klang von {0}	Вернуть звук пресета «{0}»	恢复为{0}的原声	{0}の元の音に戻す
-Studio	استوديو	Studio	Студия	录音室	スタジオ
 Rich	فخم	Satt	Насыщенный	饱满	リッチ
 Big low end, bright on top	ثخين من جوّه ويلمع من فوگ	Satter Bass, helle Höhen	Плотный низ, яркий верх	低音饱满，高音明亮	豊かな低音と明るい高音
 Low podcast	بودكاست ثخين	Tiefer Podcast	Низкий подкаст	低沉播客	低音ポッドキャスト
 Like late-night radio	مثل راديو تالي الليل	Wie Radio bei Nacht	Как ночное радио	深夜电台，贴近麦克风	深夜ラジオのように
-Low and crisp	ثخين وواضح	Tief und klar	Низкий и чёткий	低沉清晰	低くくっきり
-Low voice, sharp words	صوت ثخين وحچي واضح	Tief, klare Worte	Низкий голос, чёткие слова	低音嗓，字字清楚	低い声でも一語ずつ鮮明
-Boom arm	مايك على ذراع	Mikroarm	На пантографе	悬臂麦克风	マイクアーム
-Mic close to your mouth	المايك قريب من حلگك	Mikro nah am Mund	Микрофон у рта	麦克风靠近嘴边	アームに付けて口元で
-Desk mic	مايك الميز	Tischmikro	На столе	桌面麦克风	卓上マイク
-Mic further away	المايك بعيد عنك شوية	Mikro weiter weg	Микрофон подальше	麦克风离得较远	机の上で少し離れて
 Streamer	ستريمر	Streamer	Стример	主播	配信者
 Loud and clear for viewers	عالي وواضح للمشاهدين	Laut und klar im Stream	Громче и чётче для зрителей	让观众听得更响更清楚	視聴者に大きくはっきり
 Vintage	أيام زمان	Vintage	Винтаж	复古	ヴィンテージ
@@ -261,13 +252,11 @@ Smooth	ناعم	Sanft	Гладкий	柔滑	スムーズ
 No sharp S sounds	بدون سين حادة، يريّح الأذن	Kein scharfes S, angenehm	Без резких «С», приятно уху	没有刺耳的齿音	耳に刺さるサ行なし
 Keyboard, fans, street	كيبورد وپنكات وشارع	Tastatur, Lüfter, Straße	Клавиши, шум, улица	键盘、风扇、街道	キーボード、扇風機、道路
 Makes any mic sound better	يخلي صوت أي مايك أحلى	Lässt jedes Mikro besser klingen	С ним любой микрофон звучит лучше	让任何麦克风都更好听	どのマイクもより良い音に
-Any mic, better sound	أي مايك، صوت أحلى	Jedes Mikro, besserer Klang	Любой микрофон, лучший звук	任何麦克风，更好的声音	どのマイクも、より良い音
 Cozy	دافي	Gemütlich	Уют	温馨	くつろぎ
 Like a fireside talk	سوالف يم الصوبة	Wie am Kamin	Как у камина	如炉边闲谈	暖炉のそばの会話
 Headset rescue	إنقاذ السماعة	Headset-Rettung	Спасение гарнитуры	耳机麦克风救星	ヘッドセット救済
 For headset mics	لمايك سماعات الألعاب	Für Headset-Mikros	Для гарнитур	适合耳机麦克风	ヘッドセットのマイク用
 Every word easy to catch	كل كلمة تنفهم	Jedes Wort verständlich	Каждое слово разборчиво	字字清晰	一語一語はっきり
-Bigger, lower voice	صوت أچبر وأثخن	Größer und tiefer	Крупнее и ниже	更厚更低沉	太く低い声
 Whisper, still heard	اهمس وهم يسمعوك	Flüstern, trotzdem hörbar	Шёпот, но слышно	轻声也听得见	ささやきでも届く
 Demon	شيطان	Dämon	Демон	恶魔	悪魔
 Something is in the call	أكو شي دخل للمكالمة	Etwas ist im Anruf	В звонке кто-то есть	有东西混进了通话	通話に何かいる
@@ -278,7 +267,6 @@ Broken mic	مايك خربان	Kaputtes Mikro	Сломанный микрофо�
 Bad internet	إنترنتك خربان	Schlechtes Internet	Плохой интернет	网络很差	回線が最悪
 Freezes, repeats, vanishes	يعلّگ ويعيد ويختفي	Hängt, stottert, weg	Виснет, повторяет, пропадает	卡顿、重复、消失	固まる、繰り返す、消える
 Backwards	بالمگلوب	Rückwärts	Задом наперёд	倒放	逆再生
-Every word reversed	كل كلمة مگلوبة	Jedes Wort verkehrt	Каждое слово наоборот	每个字都反着说	言葉がぜんぶ逆
 Nabra's own devices	أجهزة نبرة	Nabras eigene Geräte	Устройства Nabra	Nabra 自带设备	Nabra のデバイス
 Pick these as the speaker in Discord or any app. Nabra plays them on your headphones with their own volume.	اختارها كسماعة بديسكورد أو بأي برنامج. نبرة يشغّلها بسماعتك، وكل وحدة إلها صوتها.	Wähle sie in Discord oder einer anderen App als Lautsprecher. Nabra gibt sie mit eigener Lautstärke über deine Kopfhörer aus.	Выбери их как динамик в Discord или любой программе. Nabra выведет их в наушники, у каждого своя громкость.	在 Discord 或任何应用中把它们选为扬声器。Nabra 会在你的耳机中播放，并各有独立音量。	Discord などのアプリでスピーカーとして選べます。Nabra がそれぞれの音量でヘッドホンに流します。
 Nabra Gaming	Nabra Gaming	Nabra Gaming	Nabra Gaming	Nabra Gaming	Nabra Gaming
@@ -304,14 +292,14 @@ Turns down the sound that bounces off your walls after each word, so you seem cl
 Brings back the detail cheap mics lose	يرجّع التفاصيل اللي تضيع بالمايك الرخيص	Holt Details zurück, die billige Mikros verlieren	Возвращает детали, которые теряет дешёвый микрофон	找回便宜麦克风丢失的细节	安いマイクが失う細部を取り戻す
 Cheap and headset mics cut off the highest sounds. This rebuilds them from the detail just below. If S sounds get sharp, lower it.	المايكات الرخيصة ومايكات السماعات تگص أعلى الأصوات. هذا يرجّعها. إذا صارت السين حادة، نزّله.	Billige Mikros und Headsets schneiden die höchsten Töne ab. Das baut sie aus den Details darunter neu auf. Werden S-Laute scharf, dreh es herunter.	Дешёвые микрофоны и гарнитуры срезают самые высокие звуки. Эффект восстанавливает их по соседним деталям. Если «С» режет слух, убавь.	便宜麦克风和耳机麦会切掉最高频。此效果用下方的细节重建高频。如果齿音刺耳，请调低。	安いマイクやヘッドセットは一番高い音を切り捨てます。すぐ下の細部から作り直します。サ行が刺さるなら下げてください。
 Fixes the sound of a cheap mic	يصلّح صوت المايك الرخيص	Repariert den Klang billiger Mikros	Исправляет звук дешёвого микрофона	修正便宜麦克风的音色	安いマイクの音を直す
-Listens to how your mic colours your voice and bends it towards a well recorded studio voice: less boxy, fuller, clearer. It needs a few seconds of talking to learn your mic, then keeps adjusting gently.	يسمع شلون المايك يغيّر صوتك ويقرّبه من صوت الاستوديو: أوضح ومليان أكثر. يحتاج كم ثانية حچي حتى يتعرّف على مايكك، وبعدها يبقى يضبط على كيفه.	Hört, wie dein Mikro deine Stimme färbt, und rückt sie in Richtung Studioaufnahme: weniger dumpf, voller, klarer. Es braucht ein paar Sekunden Sprache zum Lernen und passt dann sanft weiter an.	Слушает, как микрофон окрашивает голос, и приближает его к студийной записи: меньше «коробки», больше полноты и ясности. Нужно несколько секунд речи, дальше подстройка идёт плавно.	聆听麦克风如何改变你的声音，并将其调向录音室水准：更少闷响，更饱满、更清晰。需要你说几秒钟来学习，之后持续轻微调整。	マイクが声に付けるクセを聴き取り、スタジオ録音の声に近づけます。こもりが減り、豊かでクリアに。数秒話すとマイクを学習し、その後もゆるやかに調整します。
+Listens to how your mic colours your voice and bends it towards a well recorded studio voice: less boxy, fuller, clearer. It needs a few seconds of talking to learn your mic, then keeps adjusting gently. It also sets the strength of your mic, like a gain knob, and rebuilds the lows and highs a cheap mic never picked up.	يسمع شلون المايك يغيّر صوتك ويقرّبه من صوت الاستوديو: أوضح ومليان أكثر. يحتاج كم ثانية حچي حتى يتعرّف على مايكك، وبعدها يبقى يضبط على كيفه. وهم يضبط قوة المايك مثل زر الگين، ويرجّع الغليظ والناعم اللي المايك الرخيص ما يلگطهن.	Hört, wie dein Mikro deine Stimme färbt, und rückt sie in Richtung Studioaufnahme: weniger dumpf, voller, klarer. Es braucht ein paar Sekunden Sprache zum Lernen und passt dann sanft weiter an. Es stellt auch die Stärke deines Mikros ein, wie ein Gain-Regler, und baut Tiefen und Höhen wieder auf, die ein billiges Mikro nie aufgenommen hat.	Слушает, как микрофон окрашивает голос, и приближает его к студийной записи: меньше «коробки», больше полноты и ясности. Нужно несколько секунд речи, дальше подстройка идёт плавно. Он также выставляет уровень микрофона, как ручка усиления, и восстанавливает низкие и высокие частоты, которые дешёвый микрофон не уловил.	聆听麦克风如何改变你的声音，并将其调向录音室水准：更少闷响，更饱满、更清晰。需要你说几秒钟来学习，之后持续轻微调整。它还会像增益旋钮一样调好麦克风的音量，并补回廉价麦克风收不到的低频和高频。	マイクが声に付けるクセを聴き取り、スタジオ録音の声に近づけます。こもりが減り、豊かでクリアに。数秒話すとマイクを学習し、その後もゆるやかに調整します。ゲインつまみのようにマイクの強さも整え、安いマイクが拾えない低音と高音を補います。
 Keeps you equally loud all the time	يخلي صوتك بنفس العلو دايماً	Hält dich immer gleich laut	Держит громкость ровной	让你的音量始终一致	いつも同じ音量に保つ
 Slowly turns you up when you lean back or talk quietly, and down when you get close, like a sound engineer would. It only listens while you talk, so silence stays silent.	يعلّي صوتك شوية شوية من تبعد أو تحچي ناصي، وينزّله من تقرب، مثل مهندس الصوت. يشتغل وإنت تحچي بس، فالسكوت يبقى سكوت.	Macht dich langsam lauter, wenn du dich zurücklehnst oder leise sprichst, und leiser, wenn du nah dran bist, wie ein Tontechniker. Es hört nur zu, während du sprichst, Stille bleibt still.	Плавно прибавляет, когда ты отодвигаешься или говоришь тихо, и убавляет, когда ты близко, как звукорежиссёр. Работает только во время речи, тишина остаётся тишиной.	当你后仰或小声说话时慢慢调高，靠近时调低，就像调音师一样。只在你说话时工作，安静时保持安静。	離れたり小声になったりするとゆっくり上げ、近づくと下げます。音響さんのように働き、話している間だけ動くので無音は無音のままです。
 Flattens every tone you speak into the same note, so you sound like a machine reading a text.	يخلي كل نبراتك نغمة وحدة، فتصير مثل مكينة تقرا نص.	Zieht jeden Ton auf dieselbe Note, sodass du wie eine vorlesende Maschine klingst.	Сводит все интонации к одной ноте, и ты звучишь как машина, читающая текст.	把所有语调压成同一个音，听起来像机器在念稿。	話す音程をすべて同じ高さにそろえ、機械が読み上げているような声になります。
 Keeps your words but removes the note of your voice, so only a windy whisper is left.	يخلي حچيك ويشيل نغمة صوتك، فما يبقى إلا همس مثل الهوا.	Behält deine Worte, entfernt aber den Ton, sodass nur ein windiges Flüstern bleibt.	Оставляет слова, но убирает тон голоса: остаётся только шёпот ветра.	保留你的话，但去掉嗓音，只剩风一样的低语。	言葉は残して声の音程を消し、風のようなささやきだけにします。
 Three more versions of you say everything a moment later, some lower and some higher.	ثلاث نسخ ثانية منك تعيد كل اللي تگوله بعد لحظة، بيها الأثخن وبيها الأنعم.	Drei weitere Versionen von dir sagen alles kurz danach, manche tiefer, manche höher.	Ещё три версии тебя повторяют всё чуть позже: одни ниже, другие выше.	另外三个你稍后重复每句话，有的更低，有的更高。	あと3人のあなたが少し遅れて同じことを言います。低い声も高い声もいます。
 Speeds your voice up and slows it down in waves. A little sounds seasick, a lot sounds drunk or underwater.	يسرّع صوتك ويبطّئه مثل الموج. القليل كأنك دايخ، والهواي كأنك جوّه الماي.	Macht deine Stimme in Wellen schneller und langsamer. Wenig klingt seekrank, viel betrunken oder wie unter Wasser.	Волнами ускоряет и замедляет голос. Немного похоже на морскую болезнь, много: пьяный или под водой.	让声音像波浪一样忽快忽慢。少量像晕船，大量像喝醉或在水下。	声を波のように速めたり遅くしたりします。少しなら船酔い、多いと酔っぱらいや水中のように聞こえます。
-Every short piece of what you say comes out backwards. Further right makes the pieces longer. Your voice arrives late, so nobody can answer you in time.	كل مقطع قصير من حچيك يطلع بالمگلوب. كل ما تزيده تصير المقاطع أطول. صوتك يوصل متأخر، فمحد يلحگ يجاوبك.	Jedes kurze Stück kommt rückwärts heraus. Weiter rechts werden die Stücke länger. Deine Stimme kommt verspätet an, also kann niemand rechtzeitig antworten.	Каждый короткий кусок речи звучит наоборот. Правее: куски длиннее. Голос приходит с опозданием, и никто не успеет ответить.	你说的每一小段都会倒着播出，越往右段落越长。声音会延迟到达，所以没人来得及回应。	話した内容を短く区切って逆再生します。右ほど区切りが長くなります。声が遅れて届くので、誰も返事が間に合いません。
+Say a word or a sentence, then pause: it comes out once, fully reversed. Further right allows longer sentences before it cuts in.	گول كلمة أو جملة واسكت شوية: تطلع مرة وحدة، مگلوبة كلها. كل ما تروح لليمين تگدر تحچي جملة أطول قبل ما يگطعها.	Sag ein Wort oder einen Satz und mach eine Pause: Er kommt einmal, komplett rückwärts. Weiter rechts sind längere Sätze möglich.	Скажи слово или фразу и сделай паузу: она прозвучит один раз, целиком задом наперёд. Чем правее, тем длиннее может быть фраза.	说一个词或一句话，然后停一下：它会完整倒放一次。越往右，允许的句子越长。	単語や文を言って少し止まると、まるごと逆再生で一度だけ流れます。右にするほど長い文を話せます。
 Throws away most of the sound quality and adds crackles now and then. Friends will tell you to buy a new mic.	يخرّب جودة الصوت ويضيف طگطگة بين فترة وفترة. ربعك راح يگولولك اشتري مايك جديد.	Wirft den Großteil der Klangqualität weg und knistert ab und zu. Freunde werden dir ein neues Mikro empfehlen.	Выбрасывает почти всё качество и время от времени трещит. Друзья скажут купить новый микрофон.	丢掉大部分音质，还不时噼啪作响。朋友会劝你买个新麦克风。	音質をほとんど捨て、ときどきバリバリ鳴らします。新しいマイクを買えと言われるでしょう。
 Repeats bits of words, freezes and drops out at random, like a terrible connection. Further right means it happens more often.	يعيد أجزاء من الكلمات ويعلّگ ويگطع على كيفه، مثل نت خربان. كل ما تزيده يصير أكثر.	Wiederholt Wortfetzen, friert ein und setzt zufällig aus, wie bei einer furchtbaren Verbindung. Weiter rechts passiert es öfter.	Случайно повторяет куски слов, зависает и пропадает, как при ужасной связи. Правее: чаще.	随机重复字词、卡住和中断，像极差的网络。越往右越频繁。	言葉の一部を繰り返し、固まり、途切れます。ひどい回線のようです。右ほど頻繁に起きます。
 Talk for a few seconds so it can learn your mic	احچي كم ثانية حتى يتعرّف على مايكك	Sprich ein paar Sekunden, damit es dein Mikro kennenlernt	Поговори несколько секунд, чтобы он изучил микрофон	说几秒钟话，让它了解你的麦克风	数秒話すとマイクを学習します
@@ -437,7 +425,6 @@ Main	الأساسي	Haupt	Основное	主要	メイン
 More effects	مؤثرات أكثر	Mehr Effekte	Ещё эффекты	更多效果	ほかのエフェクト
 Noise reduction	تقليل الضوضاء	Rauschminderung	Снижение шума	噪声抑制	ノイズ低減
 Compressor	الكمبريسور	Kompressor	Компрессор	压缩器	コンプレッサー
-Turn off AI noise cancellation to use this	طفّي عزل الضوضاء بالذكاء الاصطناعي حتى تستخدم هذا	Schalte die KI-Rauschunterdrückung aus, um das zu nutzen	Выключи ИИ-шумоподавление, чтобы включить это	关闭 AI 降噪后才能使用	AIノイズキャンセルをオフにすると使えます
 A separate stream volume for one app needs Windows 11.	الصوت المنفصل للبث لبرنامج واحد يحتاج ويندوز 11.	Eine eigene Stream-Lautstärke für eine App braucht Windows 11.	Для отдельной громкости приложения в стриме нужна Windows 11.	为单个应用单独设置直播音量需要 Windows 11。	アプリごとの配信音量には Windows 11 が必要です。
 Velvet	مخملي	Samt	Бархат	丝绒	ベルベット
 Smooth, warm and rich	ناعم ودافي وفخم	Weich, warm und voll	Мягко, тепло и насыщенно	柔滑、温暖、饱满	なめらかで温かく豊か
@@ -448,7 +435,71 @@ Dense and bright, like FM radio	قوي ولامع مثل راديو FM	Dicht und
 Storytelling	حچاية	Geschichten	Рассказчик	讲故事	語り
 Soft and close, for a long story	هادي وقريب، لسالفة طويلة	Sanft und nah, für lange Geschichten	Мягко и близко, для долгой истории	柔和贴近，适合讲长故事	やわらかく近い、長い話に
 Airport	المطار	Flughafen	Аэропорт	机场	空港
-A chime, then your announcement	جرس، وبعده إعلانك	Ein Gong, dann deine Durchsage	Сигнал, затем твоё объявление	先响提示音，再播你的广播	チャイムのあとにアナウンス
 One flat metal note	صوت معدني على نغمة وحدة	Ein flacher Metallton	Одна ровная металлическая нота	单一平直的金属音	平らな金属の一音
 On stage in a big hall	على مسرح بقاعة چبيرة	Auf der Bühne in einem großen Saal	На сцене большого зала	站在大厅的舞台上	大ホールのステージで
 Also on in this preset	هم شغّال بهذا البريست	In diesem Preset auch an	Также включено в этом пресете	此预设中还开启了	このプリセットでオンの効果
+General	عام	Allgemein	Общие	常规	一般
+Sound	الصوت	Ton	Звук	声音	サウンド
+Appearance	الشكل	Aussehen	Внешний вид	外观	外観
+Streaming	البث	Streaming	Стриминг	直播	配信
+Updates	التحديثات	Updates	Обновления	更新	アップデート
+About	عن نبرة	Über Nabra	О программе	关于	Nabra について
+Start and background	التشغيل والخلفية	Start und Hintergrund	Запуск и фоновая работа	启动与后台	起動とバックグラウンド
+Window	النافذة	Fenster	Окно	窗口	ウィンドウ
+The words in Nabra.	لغة الحچي داخل نبرة.	Die Sprache in Nabra.	Язык текста в Nabra.	Nabra 界面使用的语言。	Nabra の表示言語です。
+Keep both of these on. Windows and Discord are set to the Nabra mic, and it only exists while Nabra is running. Without it, your mic can be silent everywhere.	خلّي الاثنين شغّالين. ويندوز وديسكورد مضبوطين على مايك نبرة، وهذا المايك موجود بس ونبرة شغّال. إذا نبرة طافي، ممكن مايكك ما ينسمع بأي مكان.	Lass beides an. Windows und Discord nutzen das Nabra-Mikro, und das gibt es nur, solange Nabra läuft. Ohne Nabra kann dein Mikro überall stumm sein.	Оставь оба включёнными. Windows и Discord используют микрофон Nabra, а он есть, только пока Nabra работает. Без неё микрофон может молчать везде.	请保持这两项开启。Windows 和 Discord 使用的是 Nabra 麦克风，它只在 Nabra 运行时存在。没有它，你的麦克风可能在任何地方都没有声音。	両方オンのままにしてください。Windows と Discord は Nabra のマイクを使っていて、それは Nabra の実行中だけ存在します。止まるとマイクがどこでも無音になることがあります。
+Nabra {0}	نبرة {0}	Nabra {0}	Nabra {0}	Nabra {0}	Nabra {0}
+Look for updates by itself	يدوّر على التحديثات وحده	Selbst nach Updates suchen	Искать обновления самостоятельно	自动查找更新	自動でアップデートを確認
+Once a day Nabra asks its own website if there is a newer version. It sends nothing about you, and nothing installs until you say so.	مرة باليوم نبرة يسأل موقعه إذا أكو نسخة أجدد. ما يدز أي شي عنك، وما يتنصّب شي إلا إذا وافقت.	Einmal am Tag fragt Nabra seine eigene Website nach einer neueren Version. Es sendet nichts über dich, und ohne dein Ja wird nichts installiert.	Раз в день Nabra спрашивает свой сайт, есть ли новая версия. О тебе ничего не отправляется, и без твоего согласия ничего не ставится.	Nabra 每天向自己的网站询问一次是否有新版本。不会发送任何关于你的信息，未经你同意也不会安装任何东西。	1 日 1 回、Nabra が自分のサイトに新しい版があるか確認します。あなたの情報は送らず、許可なくインストールすることもありません。
+Version {0} is ready.	النسخة {0} جاهزة.	Version {0} ist bereit.	Версия {0} готова.	版本 {0} 已就绪。	バージョン {0} の準備ができました。
+Look for a newer version whenever you like.	دوّر على نسخة أجدد بأي وقت.	Such jederzeit nach einer neueren Version.	Проверяй новую версию когда угодно.	随时可以查找新版本。	いつでも新しい版を確認できます。
+Check for updates	دوّر على تحديث	Nach Updates suchen	Проверить обновления	检查更新	アップデートを確認
+Looking…	دا أدوّر…	Suche läuft…	Проверяю…	正在查找…	確認中…
+You have the newest version.	عندك أحدث نسخة.	Du hast die neueste Version.	У тебя самая новая версия.	你用的是最新版本。	最新版です。
+Couldn't reach the website. Check your internet and try again.	ما گدرت أوصل للموقع. شوف النت وجرّب مرة ثانية.	Die Website ist nicht erreichbar. Prüfe dein Internet und versuch es noch mal.	Не удалось открыть сайт. Проверь интернет и попробуй снова.	无法连接网站。请检查网络后重试。	サイトに接続できません。ネット接続を確認してもう一度お試しください。
+A new version of Nabra is ready. It's under Settings, Updates.	أكو نسخة جديدة من نبرة. تلگاها بالإعدادات، التحديثات.	Eine neue Version von Nabra ist bereit. Du findest sie unter Einstellungen, Updates.	Готова новая версия Nabra. Она в разделе «Настройки», «Обновления».	Nabra 有新版本了。请到“设置”的“更新”中查看。	Nabra の新しい版があります。「設定」の「アップデート」にあります。
+Downloading…	دا ينزّل…	Wird geladen…	Скачиваю…	正在下载…	ダウンロード中…
+Downloading: {0}%	دا ينزّل: {0}%	Wird geladen: {0}%	Скачиваю: {0}%	正在下载：{0}%	ダウンロード中: {0}%
+The download didn't work, so nothing was changed. Try again.	التنزيل ما ضبط، وما تغيّر أي شي. جرّب مرة ثانية.	Der Download hat nicht geklappt, es wurde nichts geändert. Versuch es noch mal.	Скачать не вышло, ничего не изменилось. Попробуй снова.	下载没有成功，没有任何改动。请重试。	ダウンロードできませんでした。何も変わっていません。もう一度お試しください。
+Write to us	اكتبلنا	Schreib uns	Написать нам	联系我们	連絡する
+Official website	الموقع الرسمي	Offizielle Website	Официальный сайт	官方网站	公式サイト
+Nabra's only official home. A copy from anywhere else could have a virus hidden in it.	هذا بيت نبرة الرسمي الوحيد. أي نسخة من مكان ثاني ممكن بيها فايروس مخفي.	Nabras einzige offizielle Adresse. In einer Kopie von anderswo kann ein Virus stecken.	Единственный официальный дом Nabra. В копии из другого места может скрываться вирус.	Nabra 唯一的官方网站。其他来源的副本可能藏有病毒。	Nabra の唯一の公式サイトです。他で配られたものにはウイルスが潜んでいるかもしれません。
+Source code	الكود المفتوح	Quellcode	Исходный код	源代码	ソースコード
+Nabra is free and open source. Anyone can read how it works.	نبرة مجاني ومفتوح المصدر. أي واحد يگدر يشوف شلون يشتغل.	Nabra ist kostenlos und quelloffen. Jeder kann nachlesen, wie es funktioniert.	Nabra бесплатна, её код открыт. Любой может посмотреть, как она устроена.	Nabra 免费且开源。任何人都能查看它的工作方式。	Nabra は無料のオープンソースです。仕組みは誰でも読めます。
+Problems and ideas	مشاكل وأفكار	Probleme und Ideen	Проблемы и идеи	问题与建议	不具合とアイデア
+Something broken, or something you wish Nabra could do?	أكو شي خربان، لو شي تتمنى نبرة يسويه؟	Etwas ist kaputt, oder Nabra soll noch etwas können?	Что-то сломалось или чего-то не хватает?	有东西坏了，或者希望 Nabra 增加什么功能？	うまく動かないことや、欲しい機能はありますか？
+No account and no sign-in. Your voice, the AI and your settings stay on this PC. Nabra goes online only to look for a new version, and you can switch that off under Updates.	لا حساب ولا تسجيل دخول. صوتك والذكاء الاصطناعي وإعداداتك كلها تبقى بحاسبتك. نبرة يدخل للنت بس حتى يشوف إذا أكو نسخة جديدة، وتگدر تطفيها من التحديثات.	Kein Konto, keine Anmeldung. Deine Stimme, die KI und deine Einstellungen bleiben auf diesem PC. Nabra geht nur online, um nach einer neuen Version zu sehen, und das kannst du unter Updates abschalten.	Без аккаунта и входа. Твой голос, ИИ и настройки остаются на этом ПК. Nabra выходит в сеть только за новой версией, и это можно отключить в разделе «Обновления».	无需账号，无需登录。你的声音、AI 和设置都留在这台电脑上。Nabra 只在查找新版本时联网，你可以在“更新”中关闭。	アカウントもサインインも不要です。声も AI も設定もこの PC から出ません。Nabra がネットに接続するのは新しい版の確認だけで、「アップデート」でオフにできます。
+Midnight	نص الليل	Mitternacht	Полночь	午夜	真夜中
+First light	أول الضوه	Erstes Licht	Первый свет	晨光	夜明け
+Silk	حرير	Seide	Шёлк	丝绸	シルク
+Pearl	لولو	Perle	Жемчуг	珍珠	パール
+Cardamom	هيل	Kardamom	Кардамон	豆蔻	カルダモン
+Oasis	واحة	Oase	Оазис	绿洲	オアシス
+Late radio: deep, warm and clear	راديو آخر الليل: عميق ودافي وواضح	Spätes Radio: tief, warm und klar	Ночное радио: глубоко, тепло и чётко	深夜电台：低沉、温暖、清晰	深夜ラジオ：深く、温かく、はっきり
+Wakes up a dull mic	يصحّي المايك المكتوم	Weckt ein dumpfes Mikro auf	Оживляет глухой микрофон	唤醒沉闷的麦克风	こもったマイクを目覚めさせる
+Smooth, even when you get loud	ناعم حتى لو علّيت صوتك	Weich, auch wenn du laut wirst	Мягко, даже когда ты громкий	大声时也顺滑	大声でもなめらか
+Light and airy, like an expensive mic	خفيف وصافي مثل المايكات الغالية	Leicht und luftig, wie ein teures Mikro	Легко и воздушно, как дорогой микрофон	轻盈通透，像高价麦克风	高級マイクのように軽やか
+Warm like tea, easy to listen to	دافي مثل الچاي، يريّح الأذن	Warm wie Tee, angenehm zu hören	Тепло, как чай, легко слушать	像茶一样温暖，听着舒服	お茶のように温かく聞きやすい
+Soft on the ears, no harshness	خفيف على الأذن، بدون حدّة	Sanft für die Ohren, ohne Schärfe	Мягко для ушей, без резкости	柔和不刺耳	耳にやさしく、きつさなし
+Just you, clean	صوتك نفسه، بس نظيف	Nur du, sauber	Просто ты, чисто	就是你，干净清晰	あなたのまま、クリアに
+Three notes, your announcement, three notes	ثلاث نوتات، إعلانك، وثلاث نوتات	Drei Töne, deine Durchsage, drei Töne	Три ноты, твоё объявление, три ноты	三声提示音，你的广播，再三声	3つの音、アナウンス、また3つの音
+Type	النوع	Typ	Тип	类型	種類
+USB mic	مايك USB	USB-Mikro	USB-микрофон	USB 麦克风	USB マイク
+Other	غير نوع	Anderes	Другой	其他	その他
+Update now	حدّث هسه	Jetzt aktualisieren	Обновить	立即更新	今すぐ更新
+Installing. Nabra closes for a few seconds and opens again by itself.	دا يتنصّب. نبرة ينسد كم ثانية ويرجع ينفتح وحده.	Wird installiert. Nabra schließt sich kurz und öffnet sich von selbst wieder.	Устанавливаю. Nabra закроется на несколько секунд и откроется сама.	正在安装。Nabra 会关闭几秒，然后自动重新打开。	インストール中です。Nabra は数秒閉じて、自動でまた開きます。
+Nabra is updated. You now have version {0}.	نبرة تحدّث. هسه عندك الإصدار {0}.	Nabra ist aktualisiert. Du hast jetzt Version {0}.	Nabra обновлена. Теперь у тебя версия {0}.	Nabra 已更新，当前版本为 {0}。	Nabra を更新しました。現在のバージョンは {0} です。
+Try again	جرّب مرة ثانية	Nochmal versuchen	Попробовать снова	重试	もう一度試す
+Start over	البداية من جديد	Neu anfangen	Начать заново	重新开始	最初からやり直す
+Reset all settings	رجّع كل الإعدادات	Alle Einstellungen zurücksetzen	Сбросить все настройки	重置所有设置	すべての設定をリセット
+Reset everything? This can't be undone.	ترجّع كل شي؟ ما بيها رجعة.	Alles zurücksetzen? Das lässt sich nicht rückgängig machen.	Сбросить всё? Это нельзя отменить.	要全部重置吗？此操作无法撤销。	すべてリセットしますか？元に戻せません。
+Your presets, effects, favorites, keys, channels, volumes and theme go back to how Nabra came. Your language and sound devices stay.	أصواتك والتأثيرات والمفضلة والأزرار والقنوات والأصوات والثيم ترجع مثل أول ما نزّلت نبرة. لغتك وأجهزة الصوت تبقى مثل ما هي.	Deine Presets, Effekte, Favoriten, Tasten, Kanäle, Lautstärken und das Design werden wieder wie am ersten Tag. Sprache und Audiogeräte bleiben.	Пресеты, эффекты, избранное, клавиши, каналы, громкость и тема станут такими, как при установке. Язык и звуковые устройства останутся.	你的预设、效果、收藏、按键、频道、音量和主题都会恢复到初始状态。语言和声音设备保持不变。	プリセット、エフェクト、お気に入り、キー、チャンネル、音量、テーマが最初の状態に戻ります。言語と音声デバイスはそのままです。
+Yes, reset it all	إي، رجّع كل شي	Ja, alles zurücksetzen	Да, сбросить всё	是的，全部重置	はい、すべてリセット
+Everything is back to how Nabra came.	رجع كل شي مثل أول ما نزّلت نبرة.	Alles ist wieder wie am Anfang.	Всё снова как при установке.	一切已恢复到初始状态。	すべて最初の状態に戻りました。
+E-boy	إي بوي	E-Boy	И-бой	E-boy	イーボーイ
+Deep, close and crisp, like 3 am on Discord	غليظ وقريب وواضح، مثل ديسكورد الساعة 3 الفجر	Tief, nah und klar, wie Discord um 3 Uhr nachts	Низко, близко и чётко, как Discord в 3 часа ночи	低沉、贴近、清脆，像凌晨三点的 Discord	低くて近くてくっきり、深夜3時のDiscordみたいに
+Creator	صانع محتوى	Creator	Блогер	创作者	クリエイター
+Close and bright, for videos and reels	قريب ولامع، للفيديوهات والريلز	Nah und hell, für Videos und Reels	Близко и ярко, для видео и рилс	贴近明亮，适合视频和短片	近くて明るい、動画やリール向け
+Say it, pause, hear it reversed	احچي واسكت، وتسمعه مگلوب	Sprich, warte, hör es rückwärts	Скажи, помолчи, услышь наоборот	说完停一下，听它倒放	話して止まると逆再生
+Set Windows up for me	رتّب الويندوز بدالي	Windows für mich einstellen	Настроить Windows за меня	帮我设置 Windows	Windowsの設定も任せる
+Windows uses the mic and headphones you pick here, and gets them back after an update or restart.	الويندوز يستعمل المايك والسماعة اللي تختارهم هنا، ويرجعون لوحدهم بعد التحديث أو إعادة التشغيل.	Windows nutzt das Mikro und die Kopfhörer, die du hier wählst, auch nach einem Update oder Neustart.	Windows использует микрофон и наушники, выбранные здесь, и вернёт их после обновления или перезапуска.	Windows 会使用你在这里选的麦克风和耳机，更新或重启后也会自动恢复。	ここで選んだマイクとヘッドホンをWindowsも使い、更新や再起動のあとも元に戻します。

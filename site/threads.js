@@ -2,7 +2,7 @@
 (()=>{
 const c=document.createElement("canvas"),g=c.getContext("2d"),slow=matchMedia("(prefers-reduced-motion:reduce)");c.id="threads";c.setAttribute("aria-hidden","true");document.body.prepend(c);
 let W=0,H=0,D=1,t=0,last=0,lift=0,aim=0;
-const RIB=[{n:24,y:.30,a:.17,k:1.25,s:.10,w:.13,p:0,col:["223,169,63","37,144,160"]},{n:20,y:.80,a:.13,k:1.6,s:-.075,w:.11,p:2.4,col:["37,144,160","30,140,92"]}];
+const RIB=[{n:24,y:.30,a:.17,k:1.25,s:.10,w:.13,p:0,col:["143,217,234","37,144,160"]},{n:20,y:.80,a:.13,k:1.6,s:-.075,w:.11,p:2.4,col:["37,144,160","30,140,92"]}];
 function size(){D=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;paint()}
 function paint(){
   g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);g.lineWidth=1;const seg=Math.max(26,Math.min(64,Math.round(W/22))),small=W<700?.62:1;

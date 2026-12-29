@@ -20,7 +20,7 @@ def run(exe):
     if not voices: raise SystemExit("could not read the voices: " + r.stderr[-400:])
     words = {l.split("\t")[0]: l.rstrip("\n").split("\t")[1] for l in open(os.path.join(HERE, "src", "lang.txt"), encoding="utf8") if "\t" in l}
     about = dict(re.findall(r'\{"([^"]+)","([^"]+)"\}', re.search(r"about=new Dictionary<string,string>\{(.*?)\};", open(os.path.join(HERE, "src", "Pages.cs"), encoding="utf8").read(), re.S).group(1)))
-    out = {p["Name"]: {k: rounded(v) for k, v in p.items() if k not in ("Name", "From", "Rows", "Fun")} for p in voices}
+    out = {p["Name"]: {k: rounded(v) for k, v in p.items() if k not in ("Name", "From", "Rows")} for p in voices}
     names = [[p["Name"], about[p["Name"]], words[p["Name"]], words[about[p["Name"]]], 1 if p["Fun"] else 0] for p in voices]
     j = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     put(os.path.join(SITE, "voice.js"), r"const PRESETS=\{.*?\};\n", "const PRESETS=" + j(out) + ";\n")

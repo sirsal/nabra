@@ -4,13 +4,14 @@ namespace Nabra{
 public class Hub{
  public const string MicId="nabra:mic";public static readonly string[] Speakers={"game","chat","mix"},Choices={"game","chat","mix","stream"};public readonly StreamMix Stream;public Hub(){Stream=new StreamMix(Usb["stream"]);}
  public readonly Usb Usb=new Usb();public readonly PrivateBus Bus=new PrivateBus();readonly AutoResetEvent wake=new AutoResetEvent(false);volatile string[] want=new string[0];volatile string ear;volatile bool stop,force;Thread t;DateTime quiet=DateTime.UtcNow;readonly Dictionary<int,float> gain=new Dictionary<int,float>();public volatile bool Ready;
- public string Error{get{return Usb.Error;}}
+ public string Error{get{return Usb.Error;}}public readonly Follow Win=new Follow();int calm;
  public static Dev Mic{get{return new Dev{Id=MicId,Name="Nabra Mic",Desc="Nabra Mic",Adapter="Nabra Mic",Label="Nabra Mic"};}}
  public void Set(IEnumerable<string> devices,bool mic,string headphones){var w=devices.Where(Choices.Contains).ToList();if(mic)w.Add("mic");ear=headphones;if(!w.SequenceEqual(want)){want=w.ToArray();force=true;}wake.Set();}
  public void Start(){if(t!=null)return;foreach(var d in Usb.All)if(!d.Mic)d.Started=()=>wake.Set();Stream.Start();t=new Thread(Run);t.IsBackground=true;t.SetApartmentState(ApartmentState.MTA);t.Start();}
- void Run(){int bad=0;while(!stop){try{if(Usb.Installed){var w=want;bool lost=w.Any(k=>Usb[k].Link==null);if(force||lost&&bad<4){force=false;var def=new Defaults();if(!Usb.Want(w))bad++;else bad=0;Ready=true;/* The new sound cards show up over the next seconds, each trying to become the default. */for(int i=0;i<16&&!stop&&!force&&w.Length>0;i++){Play();def.PutBack();wake.WaitOne(250);}}}
+ void Run(){int bad=0;while(!stop){try{if(Usb.Installed){var w=want;bool lost=w.Any(k=>Usb[k].Link==null);if(force||lost&&bad<4){force=false;Win.Before();if(!Usb.Want(w))bad++;else bad=0;Ready=true;/* The new sound cards show up over the next seconds, each trying to become the default. */for(int i=0,ok=0;i<48&&ok<16&&!stop&&!force&&w.Length>0;i++){Play();if(Win.Settle())ok++;else ok=Math.Min(ok,12);wake.WaitOne(250);}calm=0;}
+    else if(!lost&&++calm%5==0)Win.Watch();}
    Play();}catch(Exception){bad++;}wake.WaitOne(400);}
-  Stream.Stop();Bus.Stop();try{if(Usb.Installed)Usb.Stop();}catch{}}
+  Stream.Stop();Bus.Stop();try{if(Usb.Installed){if(Usb.All.Any(d=>d.Link!=null))try{Win.Leave();}catch{}Usb.Stop();}}catch{}}
  // The headphones are only kept open while something is really playing.
  void Play(){var e=ear;bool on=e!=null&&Usb.All.Any(d=>!d.Mic&&d.Busy);if(on)quiet=DateTime.UtcNow;if(e==null||!on&&(DateTime.UtcNow-quiet).TotalSeconds>4){if(Bus.Device!=null)Bus.Stop();return;}if(!on||Bus.Device==e)return;Bus.Start(e);foreach(var d in Usb.All)if(!d.Mic){Bus.Feed(d.No,d.R);float g;lock(gain)if(!gain.TryGetValue(d.No,out g))g=1;Bus.Gain(d.No,g,g>1.001f?1/g:1);}}
  // Lets a device be louder for you than for the stream: the app plays at the stream's level and this makes up the difference.
