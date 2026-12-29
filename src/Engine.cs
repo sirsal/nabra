@@ -13,7 +13,7 @@ public class Engine{
  // Goes round and round with a short breath in between, so presets can be compared by ear.
  internal bool Replay(float[] b,int n){var c=trial;if(!Playing||c==null)return false;int end=taken;for(int i=0;i<n;i++){b[i]=playAt<end?take[playAt]:0;if(++playAt>=end+24000)playAt=0;}c.Process(b,n);return true;}
 float[] quiet=new float[9600];long tone;float[] own=new float[9600];public volatile bool Monitor;Ring toOut,toEar;int gen;public int Drops{get{return toOut==null?0:toOut.Drops;}}
- public void Start(){Stop();int g=Interlocked.Increment(ref gen);Error=null;MicOk=OutOk=false;direct=Own!=null&&OutId==Hub.MicId;toOut=direct?Own:new Ring();toEar=new Ring();Running=true;string m=MicId,o=OutId,e=EarId;
+ public void Start(){Chain.Hello();Stop();int g=Interlocked.Increment(ref gen);Error=null;MicOk=OutOk=false;direct=Own!=null&&OutId==Hub.MicId;toOut=direct?Own:new Ring();toEar=new Ring();Running=true;string m=MicId,o=OutId,e=EarId;
   Go(g,"mic",()=>Capture(g,m));if(direct)OutOk=true;else Go(g,"virtual mic",()=>Render(g,o,toOut,false));if(e!=null)Go(g,"headphones",()=>Render(g,e,toEar,true));}
  public void Stop(){Interlocked.Increment(ref gen);Running=false;Hush();InPeak=OutPeak=0;MicOk=OutOk=false;Thread.Sleep(30);}
  bool Live(int g){return g==Volatile.Read(ref gen);}

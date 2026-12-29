@@ -39,6 +39,9 @@ public class Wobble{const int N=8192;readonly float[] d=new float[N];int w;doubl
 public class Clones{readonly Pitcher a=new Pitcher(),b=new Pitcher(),c=new Pitcher();readonly float[] d=new float[4096];int w;public float Do(float x,float amt){d[w]=x;float y=a.Do(d[(w-900)&4095],-4.2)+b.Do(d[(w-1900)&4095],3.6)+c.Do(d[(w-3100)&4095],-.6);w=(w+1)&4095;return (x+y*amt)/(1+amt*.8f);}}
 // Backwards: every bit of what you say comes out reversed.
 public class Back{const int N=40000;float[] a=new float[N],b=new float[N];int i,len=16000;public float Do(float x,float amt){a[i]=x;float e=Math.Min(1,Math.Min(i,len-1-i)/240f),y=b[len-1-i]*e;if(++i>=len){i=0;var t=a;a=b;b=t;int n=(int)(8000+amt*24000);if(n!=len){Array.Clear(b,0,N);len=n;}}return y;}}
+// Airport: four notes going up before the announcement, and the same four coming down after it.
+public class Bell{static readonly double[] notes={392,523.25,659.25,783.99};const int Gap=11500,Long=96000;int t=int.MaxValue;bool up;public void Ring(bool begin){up=begin;t=0;}
+ public double Next(){if(t>=Long)return 0;double y=0;for(int k=0;k<4;k++){int n=t-k*Gap;if(n<0)break;double s=n/48000.0,w=2*Math.PI*notes[up?k:3-k]*s;y+=Math.Min(1,n/140.0)*(Math.Sin(w)*Math.Exp(-3.2*s)+.28*Math.Sin(2*w)*Math.Exp(-5*s)+.1*Math.Sin(4.02*w)*Math.Exp(-11*s));}t++;return y*.15*Math.Min(1,(Long-t)/4800.0);}}
 // ---- Another person ----
 // Finds the note you speak at. It always listens, so holding a key sounds right from the first word.
 public class Note{readonly float[] d=new float[400],q=new float[400];readonly double[] r=new double[130],h=new double[150];int w,n,t,i,have;double a,b,s;public double F=130;

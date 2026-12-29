@@ -1,6 +1,6 @@
 // NabraSetup.exe installs Nabra for the current user, with no unzipping. The same program without its payload is Uninstall.exe.
 using System;using System.Collections.Generic;using System.Diagnostics;using System.Globalization;using System.IO;using System.Linq;using System.Reflection;using System.Runtime.InteropServices;using System.Security.Cryptography;using System.Threading;using System.Windows;using System.Windows.Controls;using System.Windows.Documents;using System.Windows.Input;using System.Windows.Interop;using System.Windows.Media;using System.Windows.Media.Imaging;using Microsoft.Win32;
-[assembly:AssemblyTitle("Nabra Setup")][assembly:AssemblyProduct("Nabra")][assembly:AssemblyCompany("Nabra")][assembly:AssemblyCopyright("Copyright \u00a9 2026 Nabra")][assembly:AssemblyVersion("0.5.0.0")]
+[assembly:AssemblyTitle("Nabra Setup")][assembly:AssemblyProduct("Nabra")][assembly:AssemblyCompany("Nabra")][assembly:AssemblyCopyright("Copyright \u00a9 2026 Nabra")][assembly:AssemblyVersion("0.6.0.0")]
 namespace NabraSetup{
 static class Words{
  static readonly string[] Codes={"en","ar","de","ru","zh","ja"};public static int N=Math.Max(0,Array.IndexOf(Codes,CultureInfo.CurrentUICulture.TwoLetterISOLanguageName));public static bool Ar{get{return N==1;}}

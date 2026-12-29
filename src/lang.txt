@@ -439,3 +439,16 @@ Noise reduction	تقليل الضوضاء	Rauschminderung	Снижение шу�
 Compressor	الكمبريسور	Kompressor	Компрессор	压缩器	コンプレッサー
 Turn off AI noise cancellation to use this	طفّي عزل الضوضاء بالذكاء الاصطناعي حتى تستخدم هذا	Schalte die KI-Rauschunterdrückung aus, um das zu nutzen	Выключи ИИ-шумоподавление, чтобы включить это	关闭 AI 降噪后才能使用	AIノイズキャンセルをオフにすると使えます
 A separate stream volume for one app needs Windows 11.	الصوت المنفصل للبث لبرنامج واحد يحتاج ويندوز 11.	Eine eigene Stream-Lautstärke für eine App braucht Windows 11.	Для отдельной громкости приложения в стриме нужна Windows 11.	为单个应用单独设置直播音量需要 Windows 11。	アプリごとの配信音量には Windows 11 が必要です。
+Velvet	مخملي	Samt	Бархат	丝绒	ベルベット
+Smooth, warm and rich	ناعم ودافي وفخم	Weich, warm und voll	Мягко, тепло и насыщенно	柔滑、温暖、饱满	なめらかで温かく豊か
+Podcast	بودكاست	Podcast	Подкаст	播客	ポッドキャスト
+Full and steady, easy to listen to	مليان وثابت، يريّح الأذن	Voll und gleichmäßig, angenehm zu hören	Плотно и ровно, легко слушать	饱满稳定，听着舒服	厚みがあり安定、聞きやすい
+Broadcast	إذاعة	Rundfunk	Радиоэфир	广播	放送
+Dense and bright, like FM radio	قوي ولامع مثل راديو FM	Dicht und hell wie UKW-Radio	Плотно и ярко, как на FM-радио	密实明亮，像调频电台	FMラジオのように濃く明るい
+Storytelling	حچاية	Geschichten	Рассказчик	讲故事	語り
+Soft and close, for a long story	هادي وقريب، لسالفة طويلة	Sanft und nah, für lange Geschichten	Мягко и близко, для долгой истории	柔和贴近，适合讲长故事	やわらかく近い、長い話に
+Airport	المطار	Flughafen	Аэропорт	机场	空港
+A chime, then your announcement	جرس، وبعده إعلانك	Ein Gong, dann deine Durchsage	Сигнал, затем твоё объявление	先响提示音，再播你的广播	チャイムのあとにアナウンス
+One flat metal note	صوت معدني على نغمة وحدة	Ein flacher Metallton	Одна ровная металлическая нота	单一平直的金属音	平らな金属の一音
+On stage in a big hall	على مسرح بقاعة چبيرة	Auf der Bühne in einem großen Saal	На сцене большого зала	站在大厅的舞台上	大ホールのステージで
+Also on in this preset	هم شغّال بهذا البريست	In diesem Preset auch an	Также включено в этом пресете	此预设中还开启了	このプリセットでオンの効果

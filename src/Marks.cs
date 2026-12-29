@@ -1,0 +1,27 @@
+using System;using System.Collections.Generic;using System.Linq;using System.Windows;using System.Windows.Controls;using System.Windows.Media;using System.Windows.Shapes;
+namespace Nabra{
+// One icon and one colour per preset, in the mixer's own style: a thin single line and nothing else.
+// A single character comes from the Windows icon font; the rest are drawn on its 20 x 20 grid with its line weight.
+static class Marks{
+ const string Coral="#F28C6A",Honey="#F2B45A",Sage="#A8CB7A",Sea="#5CCBB0",Sky="#69AEEB",Peri="#9A93F0",Lilac="#D88BE0",Rose="#F07F9E";
+ static readonly Dictionary<string,string[]> all=new Dictionary<string,string[]>{
+  {"Studio",new[]{Sea,"\uE7F5"}},{"Streamer",new[]{Lilac,"\uE714"}},{"Natural",new[]{Sage,"\uE8BE"}},{"Airport",new[]{Sky,"\uE709"}},{"Robot",new[]{Sea,"\uE99A"}},{"Backwards",new[]{Peri,"\uE7A7"}},
+  {"Demon",new[]{Coral,"M5.300 6.300C3.600 5.300 3 3.600 3.300 1.800C4.300 3.300 5.700 4 7.400 4.300 M14.700 6.300C16.400 5.300 17 3.600 16.700 1.800C15.700 3.300 14.300 4 12.600 4.300 M10 3.900c3.700 0 6 2.600 6 6.200c0 3.200-2.300 5.600-6 8.100c-3.700-2.500-6-4.900-6-8.100c0-3.600 2.300-6.200 6-6.200z M6.600 9l2.300 1.100 M13.400 9l-2.300 1.100 M7.600 13.200c1.500 1 3.300 1 4.800 0"}},
+  {"Velvet",new[]{Rose,"M10 1.800c2.800 0 4.500 1.800 4.500 4.300v4c0 2-1.700 3.400-4.500 3.400S5.500 12.100 5.500 10.100v-4c0-2.500 1.700-4.300 4.500-4.300z M5.500 7.700h9 M7.750 4.500v3.200 M10 4v3.700 M12.250 4.500v3.200 M10 7.700v3.500 M10 13.500v2.200 M6 18.200c.300-1.600 1.800-2.500 4-2.500s3.700.900 4 2.500z"}},
+  {"Podcast",new[]{Honey,"M3.200 11.500V9a6.800 6.800 0 0 1 13.600 0v2.500 M3.200 11h.600a1.100 1.100 0 0 1 1.100 1.100v2.800a1.100 1.100 0 0 1-1.100 1.100h-.500a1.500 1.500 0 0 1-1.500-1.500v-2.100a1.400 1.400 0 0 1 1.400-1.400z M16.800 11h-.600a1.100 1.100 0 0 0-1.100 1.100v2.800a1.100 1.100 0 0 0 1.100 1.100h.500a1.500 1.500 0 0 0 1.500-1.500v-2.100a1.400 1.400 0 0 0-1.400-1.400z M8.300 7.700a1.700 1.700 0 0 1 3.400 0v3.600a1.700 1.700 0 0 1-3.400 0z M6.900 11.600a3.100 3.100 0 0 0 6.200 0 M10 14.700v3.300 M8.200 18.200h3.600"}},
+  {"Broadcast",new[]{Honey,"M7.700 4.300a2.300 2.300 0 0 1 4.600 0v5.400a2.300 2.300 0 0 1-4.600 0z M7.700 7h4.600 M10 12v6 M6.800 18.200h6.400 M5.300 4.200a5 5 0 0 0 0 5.600 M14.700 4.200a5 5 0 0 1 0 5.600 M2.800 2.300a8.600 8.600 0 0 0 0 9.400 M17.200 2.300a8.600 8.600 0 0 1 0 9.400"}},
+  {"Cozy",new[]{Coral,"M2.500 8.500h11.500v4.700a4.500 4.500 0 0 1-4.500 4.500H7a4.500 4.500 0 0 1-4.500-4.500z M14 9.700h1a2.600 2.600 0 0 1 0 5.200h-1.300 M5.200 6c-1-1.400 1-2.200 0-3.700 M8.250 6c-1-1.400 1-2.200 0-3.700 M11.300 6c-1-1.400 1-2.200 0-3.700"}},
+  {"Clear",new[]{Sky,"M5.800 3h8.400L18.300 8L10 17.500L1.700 8z M1.700 8h16.600 M10 3L6.700 8L10 17.500L13.300 8z"}},
+  {"Deep",new[]{Sky,"M10 2a1.750 1.750 0 1 0 0 3.500a1.750 1.750 0 1 0 0-3.500z M10 5.500V18 M7 8.500h6 M2.500 11.500C2.800 15.500 6 18 10 18S17.200 15.500 17.500 11.500 M1.500 13.500l1-2l2 1 M18.500 13.500l-1-2l-2 1"}},
+  {"Low and crisp",new[]{Peri,"M1.500 12.500C3 7.500 5.500 7.500 7 12.500C7.600 14.500 8.700 14.500 9.300 12.500L11.500 3.500L14 16.500L16 9L17 12.500h1.500"}},
+  {"Boom arm",new[]{Sage,"M1.800 18h4.400 M4 18V11.200 M4 8.200a1.500 1.500 0 1 0 0 3a1.500 1.500 0 1 0 0-3z M5.200 8.700L13.500 2.500V6.500 M10.700 9.300a2.800 2.800 0 0 1 5.600 0v4.900a2.800 2.800 0 0 1-5.600 0z M10.700 11.700h5.600"}},
+  {"Desk mic",new[]{Coral,"M10 2a5.500 5.500 0 1 0 0 11a5.500 5.500 0 1 0 0-11z M7.500 6h5 M7.500 9h5 M10 13v2.500 M5.500 18c.300-1.600 2-2.500 4.500-2.500s4.200.900 4.500 2.500z"}},
+  {"Storytelling",new[]{Lilac,"M10 5.500C8.500 4 5.500 3.500 2 4v11.500c3.500-.500 6.500 0 8 1.500c1.500-1.500 4.500-2 8-1.500V4c-3.500-.500-6.500 0-8 1.500z M10 5.500V17"}},
+  {"Singer",new[]{Rose,"M13 2a4.700 4.700 0 1 0 0 9.400a4.700 4.700 0 1 0 0-9.400z M9.700 3.400l6.600 6.600 M8.600 8.300L2.500 15.700a1.250 1.250 0 0 0 1.800 1.800L11.700 11.400"}},
+  {"Bad internet",new[]{Honey,"M1.800 8C6.500 3.800 13.500 3.800 18.200 8 M4.600 11C7.800 8.200 12.200 8.200 15.400 11 M7.500 13.900c1.500-1.200 3.500-1.200 5 0 M10 16.300a.250 .250 0 1 0 0 .500a.250 .250 0 1 0 0-.500z M3 2.500l14 15"}}};
+ public static bool Has(string n){return n!=null&&all.ContainsKey(n);}
+ public static FrameworkElement Draw(string n,double size,bool lit){var a=all[n];var b=lit?Ui.OnVoice:Ui.A(Ui.Ch(a[0]),.92);
+  if(a[1].Length==1)return new TextBlock{Text=a[1],FontFamily=new FontFamily("Segoe Fluent Icons, Segoe MDL2 Assets"),FontSize=size,Foreground=b,HorizontalAlignment=HorizontalAlignment.Center,VerticalAlignment=VerticalAlignment.Center};
+  var c=new Canvas{Width=20,Height=20};c.Children.Add(new Path{Data=Geometry.Parse(a[1]),Stroke=b,StrokeThickness=1.12,StrokeStartLineCap=PenLineCap.Round,StrokeEndLineCap=PenLineCap.Round,StrokeLineJoin=PenLineJoin.Round});
+  return new Viewbox{Width=size*1.17,Height=size*1.17,Child=c,HorizontalAlignment=HorizontalAlignment.Center,VerticalAlignment=VerticalAlignment.Center};}
+}}

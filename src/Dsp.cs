@@ -2,7 +2,7 @@ using System;using System.Collections.Generic;using System.Linq;using System.Thr
 namespace Nabra{
 public class Preset{
  public string From,Name="Clean";public float LowCut=80,Noise=0.5f,Gate=-55,Comp=0.35f,DeEss=0.2f,Gain=0,Ai=.8f;public bool NoiseOn=true,AiOn,GateOn=true,CompOn=true,DeEssOn=true,EqOn=true,PitchOn,ReverbOn,EchoOn,WarmOn;
- public bool StudioOn,DryOn,AirOn,LevelOn,RobotOn,GhostOn,CrushOn,LagOn,WobbleOn,ClonesOn,BackOn,OtherOn;public float Other=210,Studio=0.9f,Dry=0.6f,Air=0.5f,Level=0.8f,Robot=1f,Ghost=1f,Crush=0.6f,Lag=0.6f,Wobble=0.6f,Clones=0.8f,Back=0.4f;public bool Fun;
+ public bool StudioOn,DryOn,AirOn,LevelOn,RobotOn,GhostOn,CrushOn,LagOn,WobbleOn,ClonesOn,BackOn,OtherOn,ChimeOn;public float Other=210,Studio=0.9f,Dry=0.6f,Air=0.5f,Level=0.8f,Robot=1f,Ghost=1f,Crush=0.6f,Lag=0.6f,Wobble=0.6f,Clones=0.8f,Back=0.4f;public bool Fun;
  public float Pitch=-3,Reverb=.3f,Echo=.3f,Warm=.4f;public List<string> Rows;
  public const int Bands=9;static readonly float[] five={110,300,1200,3600,9000};public float[] Freq=Spread(five);public float[] Eq=new float[Bands];
  // Older presets have five equalizer points. Four flat ones join them in the widest gaps, so the sound stays exactly the same.
@@ -23,37 +23,35 @@ public class Preset{
  Preset At(params float[] f){Freq=f;return this;}
  Preset Joke(Action<Preset> a){Fun=AiOn=true;a(this);return this;}
  // Voices that were too alike and left; a key bound to one now plays its closest relative.
- public static readonly Dictionary<string,string> Gone=new Dictionary<string,string>{{"Villain","Demon"},{"Giant","Demon"},{"Airport","Big hall"},{"Drive-thru","Phone call"},{"Radio","Phone call"},{"Broken mic","Bad internet"},{"Alien","Chipmunk"},{"Mosquito","Chipmunk"},{"Robot","Chipmunk"},{"Clones","Big hall"},{"Ghost","Demon"},{"Underwater","Big hall"},{"Drunk","Backwards"},{"Old man","Demon"},{"Keyboard killer","Noisy room"},{"Broadcast","Low podcast"},{"Podcast","Low podcast"},{"Commentator","Gaming"}};
+ public static readonly Dictionary<string,string> Gone=new Dictionary<string,string>{{"Rich","Velvet"},{"Low podcast","Podcast"},{"Gaming","Streamer"},{"Commentator","Streamer"},{"Big hall","Singer"},{"Drive-thru","Airport"},{"Phone call","Airport"},{"Radio","Broadcast"},{"Smooth","Cozy"},{"Vintage","Cozy"},{"Noisy room","Desk mic"},{"Keyboard killer","Desk mic"},{"Late night","Storytelling"},{"ASMR","Storytelling"},{"Villain","Demon"},{"Giant","Demon"},{"Ghost","Demon"},{"Old man","Demon"},{"Chipmunk","Robot"},{"Alien","Robot"},{"Mosquito","Robot"},{"Broken mic","Bad internet"},{"Clones","Airport"},{"Underwater","Airport"},{"Drunk","Backwards"}};
+ // These only got a new name or a better version, so whoever had one on is moved over. For the others the sound you had stays.
+ public static readonly string[] Moved={"Rich","Low podcast","Gaming","Big hall"};
  // Still here for people who already use them, but no longer offered.
  public static bool Listed(Preset p){return p.Name!="Man"&&p.Name!="Woman"&&p.Name!="Child"&&p.Name!="Movie trailer"&&p.Name!="Headset rescue";}
  public static Preset[] BuiltIn(){return new[]{
   M("Studio",70,.5f,-60,.5f,.35f,-0.5f, 1,-1,0,1,1.5f).WithAi(.8f).Pro(1,.5f,.45f,.8f,.15f).With(p=>p.StudioOn=true),
-  M("Rich",65,.5f,-60,.6f,.4f,0.5f, 7,3,-4,5,3).At(150,200,710,4850,6500).WithAi(.8f).Pro(.9f,.5f,.25f,.8f,.1f),
-  M("Low podcast",58,.5f,-60,.75f,.35f,4.5f, 4.5f,4,-1,.5f,0).At(150,200,1330,5000,6500).WithAi(.8f).Pro(.9f,.6f,.15f,.9f,.25f).With(p=>p.CompOn=true),
-  M("Deep",60,.5f,-60,.65f,.35f,0, 8.5f,4.5f,-3,-1.5f,0).At(150,235,1050,2200,12000).WithAi(.7f).Pro(.9f,.5f,.15f,.8f,.3f),
-  M("Low and crisp",40,.5f,-60,.5f,.4f,0, -.5f,-3,-6,3.5f,2.5f).At(70,430,1130,5000,6500).WithAi(.8f).Pro(.9f,.5f,.25f,.8f).With(p=>p.StudioOn=true),
-  M("Boom arm",42,.45f,-62,.45f,.4f,1.5f, 1.5f,-1,-2,-1.5f,-3).At(150,430,1280,3170,8000).WithAi(.7f).Pro(.6f,.3f,.1f,.75f,.12f),
-  M("Desk mic",85,.65f,-58,.55f,.35f,0, 0,-2,-2,-1,-2.5f).At(150,430,1100,2200,8650).WithAi(1).Pro(.8f,.85f,.2f,.9f).With(p=>p.DryOn=true),
-  M("Streamer",85,.55f,-60,.8f,.45f,5, 3,-4.5f,0,5,4).At(120,340,1300,3400,9000).WithAi(.9f).Pro(1,.6f,.4f,1,.12f).With(p=>p.CompOn=true),
-  M("Clear",110,.5f,-60,.45f,.45f,0.5f, -5,-4,.5f,4,3).At(130,300,1200,3000,8000).WithAi(.8f).Pro(1,.6f,.6f,.75f).With(p=>p.StudioOn=true),
-  M("Gaming",130,.6f,-60,.75f,.4f,0, -7,-3,4,5,-2).At(150,320,1500,2800,8000).WithAi(.9f).Pro(.9f,.5f,.2f,.9f,.15f),
-  M("Cozy",60,.55f,-62,.55f,.5f,-0.5f, 3,4,0,-4,-5).At(110,240,900,3000,6500).WithAi(.7f).Pro(.85f,.6f,.1f,.9f,.28f),
-  M("Smooth",75,.5f,-60,.5f,1,0.5f, -1,-1,1.5f,-3,-8).At(120,300,1100,4500,6500).WithAi(.7f).Pro(.8f,.5f,0,.8f,.08f).With(p=>p.DeEssOn=true),
+  M("Velvet",55,.5f,-60,.6f,.4f,0, 6,5,-4,-7,6).At(110,280,1000,3300,10500).WithAi(.8f).Pro(.9f,.5f,.25f,.8f,.5f).With(p=>p.WarmOn=true),
+  M("Podcast",75,.5f,-60,.8f,.4f,2, 8,-1,-5,2,-5).At(110,330,800,2700,8500).WithAi(.9f).Pro(.9f,.6f,.15f,.9f,.25f).With(p=>p.CompOn=true),
+  M("Deep",45,.5f,-60,.65f,.35f,-1, 10,6,-4,-6,-7).At(120,220,900,2400,7000).WithAi(.7f).Pro(.9f,.5f,.15f,.8f,.3f),
+  M("Low and crisp",40,.5f,-60,.5f,.4f,-1, 7,-2,-9,6,7).At(100,280,850,3600,8000).WithAi(.8f).Pro(.9f,.5f,.25f,.8f),
+  M("Boom arm",50,.45f,-62,.6f,.4f,1, 10,5,-9,-1,-7).At(170,380,950,2600,8000).WithAi(.8f).Pro(.6f,.5f,.1f,.75f,.12f).With(p=>p.DryOn=true),
+  M("Desk mic",110,.65f,-58,.55f,.35f,0, -4,2,3,1,-4).At(150,430,1100,2400,8000).WithAi(.9f).Pro(.8f,.85f,.2f,.8f).With(p=>{p.ReverbOn=true;p.Reverb=.09f;}),
+  M("Streamer",95,.55f,-60,1,.45f,5, -1,-7,2,9,7).At(120,320,1300,3800,9500).WithAi(.9f).Pro(1,.6f,.4f,1,.12f).With(p=>p.CompOn=true),
+  M("Clear",150,.5f,-60,.45f,.45f,1, -9,-7,2,6,4).At(140,300,1300,3000,8000).WithAi(.8f).Pro(1,.6f,.6f,.75f),
+  M("Cozy",60,.55f,-62,.55f,.5f,-0.5f, 4,6,0,-7,-10).At(110,260,900,3000,6000).WithAi(.7f).Pro(.85f,.6f,.1f,.8f,.28f).With(p=>p.WarmOn=true),
+  M("Natural",70,.35f,-62,.2f,.1f,3, 2,0,-1.5f,1,3).At(150,400,900,3000,10000).Pro(.5f,0,.2f,.5f).With(p=>p.NoiseOn=true),
+  M("Broadcast",100,.5f,-60,1,.5f,3, 4,-3,-4,10,-9).At(190,450,850,2500,8500).WithAi(.9f).Pro(.9f,.6f,.2f,1,.6f).With(p=>p.CompOn=p.WarmOn=true),
+  M("Storytelling",55,.5f,-64,.5f,.45f,1, 2,4,2,-8,5).At(130,480,1200,2900,9000).WithAi(.7f).Pro(.85f,.5f,.3f,.7f,.2f).With(p=>{p.ReverbOn=true;p.Reverb=.16f;}),
+  // The three oldest pranks keep the sound people know: do not touch Demon, Bad internet or Backwards.
+  M("Singer",95,.45f,-62,.5f,.4f,0, 0,-4,-1,3,6).At(120,300,1000,3200,8500).WithAi(.7f).Pro(.8f,.4f,.6f,.7f,.12f).With(p=>{p.Fun=p.ReverbOn=true;p.Reverb=.45f;}),
   M("Headset rescue",70,.6f,-60,.6f,.45f,1, 6,1,-5,-1,5).At(130,240,950,2600,7500).WithAi(.9f).Pro(1,.4f,.9f,.85f,.3f).With(p=>p.AirOn=true),
-  M("Noisy room",115,.9f,-58,.55f,.35f,3, 0,-1.5f,0,2,1).WithAi(1).Pro(.8f,.9f,.3f,.7f).With(p=>p.DryOn=true),
-  M("Late night",75,.6f,-68,.9f,.4f,6, 4,-1,-3,4,-1).At(130,350,900,2300,8000).WithAi(.7f).Pro(.9f,.4f,.3f,1,.15f).With(p=>p.CompOn=true),
-  M("Natural",70,.35f,-62,.2f,.1f,4, 0,0,0,.5f,.5f).Pro(.5f,0,.2f,.5f).With(p=>p.NoiseOn=true),
-  M("Vintage",140,.5f,-60,.75f,.3f,0, -4,1,4,2,-9).At(130,300,850,2400,5500).WithAi(.8f).Pro(.7f,.5f,0,.85f,.6f).With(p=>p.WarmOn=true),
   M("Movie trailer",45,.5f,-60,.75f,.3f,1, 5,1,-1,1,.5f).WithAi(.8f).Pro(.9f,.5f,.35f,.9f,.45f).With(p=>{p.PitchOn=true;p.Pitch=-2.2f;}),
-  M("ASMR",55,.45f,-70,.85f,.45f,-0.5f, 4,1,-5,1,7).At(130,220,1100,4000,7500).WithAi(.6f).Pro(.85f,.5f,.8f,1).With(p=>p.AirOn=true),
-  M("Singer",85,.45f,-62,.5f,.4f,3, 0,-4,-1,2,5).At(120,300,1000,3200,8500).WithAi(.6f).Pro(.8f,.4f,.6f,.7f,.12f).With(p=>{p.ReverbOn=true;p.Reverb=.24f;}),
   M("Man",60,.5f,-60,.55f,.45f,0.5f, 2,0,0,1,0).WithAi(.8f).Pro(.8f,.5f,.2f,.85f,.12f).With(p=>{p.OtherOn=true;p.Other=105;}),
   M("Woman",120,.5f,-60,.55f,.45f,0.5f, -2,0,0,1,1).WithAi(.8f).Pro(.8f,.5f,.3f,.85f).With(p=>{p.OtherOn=true;p.Other=210;}),
   M("Child",170,.5f,-60,.55f,.45f,1, -4,-1,1,1,-1).WithAi(.8f).Pro(.8f,.5f,.2f,.85f).With(p=>{p.OtherOn=true;p.Other=300;}),
   M("Demon",45,.5f,-54,.7f,.1f,2, 6,0,-1,1,0).Joke(p=>{p.PitchOn=p.ReverbOn=p.LevelOn=true;p.EqOn=false;p.Pitch=-8;p.Reverb=.35f;}),
-  M("Big hall",80,.5f,-54,.4f,.3f,-4.5f, 0,-2,0,1,1).Joke(p=>{p.ReverbOn=p.LevelOn=true;p.Reverb=.8f;}),
-  M("Chipmunk",120,.5f,-54,.5f,.3f,2, -3,0,0,1,1).Joke(p=>{p.PitchOn=p.LevelOn=true;p.Pitch=8;}),
-  M("Phone call",400,.4f,-52,.8f,0,1, -12,-3,7,-2,-12).Joke(p=>p.LevelOn=true),
+  M("Airport",260,.5f,-54,.6f,.3f,-2, -10,0,6,3,-10).At(200,450,1500,2600,6000).Joke(p=>{p.ChimeOn=p.ReverbOn=p.WarmOn=p.LevelOn=true;p.Reverb=.5f;p.Warm=.35f;}),
+  M("Robot",110,.5f,-54,.5f,.2f,2, -2,0,2,4,2).Joke(p=>p.RobotOn=p.LevelOn=true),
   M("Bad internet",90,.5f,-56,.6f,.2f,1, 0,0,2,0,-6).Joke(p=>{p.LagOn=p.CrushOn=p.LevelOn=true;p.EqOn=false;p.Lag=.85f;p.Crush=.06f;}),
   M("Backwards",80,.5f,-56,.5f,.2f,1, 0,0,0,1,1).Joke(p=>{p.BackOn=p.LevelOn=true;p.Back=.4f;})}.Select(p=>p.Widen()).ToArray();}}
 public class Biquad{
@@ -100,10 +98,11 @@ public class VoiceChain{
  Pitcher pit;Room room;Repeat rep;Studio stu;Air air;Leveler lev;Spectral robot,ghost;Crush crush;Lag lag;Wobble wob;Clones clones;Back back;Person who;readonly Note note=new Note();public double Heard{get{return note.F;}}public double Tone{get{var x=stu;return x==null?0:x.Moved;}}public double Ride{get{var x=lev;return x==null?0:x.Db;}}
  public readonly Denoise Dn=new Denoise();readonly Biquad hp=new Biquad(),ss=new Biquad();readonly Biquad[] eq=Enumerable.Range(0,Preset.Bands).Select(i=>new Biquad()).ToArray();
  volatile Preset next;Preset p=new Preset();double gateEnv,gateG,ssEnv,cEnv,lim=1;int hold;public volatile bool GateOpen;public float Reduction,SCut;AiNoise ai;public float Voice{get{var a=ai;return a==null?0:a.Voice;}}public bool Talking{get{var a=ai;return a!=null&&a.Open;}}
- public void Set(Preset x){next=x.Copy();}
+ readonly Bell bell=new Bell();
+ public void Set(Preset x){next=x.Copy();} /* the mic was just turned on */public void Hello(){if(p.ChimeOn)bell.Ring(true);}
  static double A(double ms){return 1-Math.Exp(-1/(48.0*ms));}
  static readonly double aF=A(1),aR=A(120),gO=A(4),gC=A(90),sA=A(1),sR=A(40),cA=A(6),cR=A(140),lR=A(80);
- void Apply(){var n=next;if(n==null)return;next=null;p=n.Copy();if(!p.NoiseOn)p.Noise=0;if(!p.GateOn)p.Gate=-80;if(!p.CompOn)p.Comp=0;if(!p.DeEssOn)p.DeEss=0;if(!p.EqOn)p.Eq=new float[Preset.Bands];pit=p.PitchOn?pit??new Pitcher():null;who=p.OtherOn?who??new Person():null;room=p.ReverbOn?room??new Room():null;rep=p.EchoOn?rep??new Repeat():null;stu=p.StudioOn?learned??(learned=new Studio()):null;if(stu!=null)stu.Amount=p.Studio;air=p.AirOn?air??new Air():null;lev=p.LevelOn?riding??(riding=new Leveler()):null;robot=p.RobotOn?robot??new Spectral(false):null;ghost=p.GhostOn?ghost??new Spectral(true):null;crush=p.CrushOn?crush??new Crush():null;lag=p.LagOn?lag??new Lag():null;wob=p.WobbleOn?wob??new Wobble():null;clones=p.ClonesOn?clones??new Clones():null;back=p.BackOn?back??new Back():null;Dn.Dry=p.DryOn?p.Dry:0;if(!p.AiOn){ai=null;Dn.Learn=-1;}else{if(ai==null)ai=new AiNoise();ai.Amount=p.Ai;}hp.HighPass(p.LowCut,.707);ss.HighPass(5200,.707);Biquad.SetEq(eq,p);Dn.Amount=p.Noise;}
+ void Apply(){var n=next;if(n==null)return;next=null;if(n.ChimeOn!=p.ChimeOn)bell.Ring(n.ChimeOn);p=n.Copy();if(!p.NoiseOn)p.Noise=0;if(!p.GateOn)p.Gate=-80;if(!p.CompOn)p.Comp=0;if(!p.DeEssOn)p.DeEss=0;if(!p.EqOn)p.Eq=new float[Preset.Bands];pit=p.PitchOn?pit??new Pitcher():null;who=p.OtherOn?who??new Person():null;room=p.ReverbOn?room??new Room():null;rep=p.EchoOn?rep??new Repeat():null;stu=p.StudioOn?learned??(learned=new Studio()):null;if(stu!=null)stu.Amount=p.Studio;air=p.AirOn?air??new Air():null;lev=p.LevelOn?riding??(riding=new Leveler()):null;robot=p.RobotOn?robot??new Spectral(false):null;ghost=p.GhostOn?ghost??new Spectral(true):null;crush=p.CrushOn?crush??new Crush():null;lag=p.LagOn?lag??new Lag():null;wob=p.WobbleOn?wob??new Wobble():null;clones=p.ClonesOn?clones??new Clones():null;back=p.BackOn?back??new Back():null;Dn.Dry=p.DryOn?p.Dry:0;if(!p.AiOn){ai=null;Dn.Learn=-1;}else{if(ai==null)ai=new AiNoise();ai.Amount=p.Ai;}hp.HighPass(p.LowCut,.707);ss.HighPass(5200,.707);Biquad.SetEq(eq,p);Dn.Amount=p.Noise;}
  // Effects that come or go would click, so the old voice fades out over one block and the new one fades in over the next. Moving a slider doesn't fade.
  static int Parts(Preset q){int m=0,k=0;foreach(bool on in new[]{q.PitchOn,q.ReverbOn,q.EchoOn,q.StudioOn,q.AirOn,q.LevelOn,q.RobotOn,q.GhostOn,q.CrushOn,q.LagOn,q.WobbleOn,q.ClonesOn,q.BackOn,q.AiOn,q.WarmOn,q.OtherOn}){if(on)m|=1<<k;k++;}return m;}
  bool ran,rise;
@@ -117,7 +116,7 @@ public class VoiceChain{
    if(lev!=null)x=lev.Do(x,p.Level,talk);
    double c=Math.Abs(x);cEnv+=(c-cEnv)*(c>cEnv?cA:cR);double g=1;if(p.Comp>.01f){double db=20*Math.Log10(cEnv+1e-9);if(db>cT)g=Math.Pow(10,-(db-cT)*(1-1/ratio)/20);}if(g<minG)minG=g;
    x*=(float)g;if(p.WarmOn){double dr=1+p.Warm*7;x=(float)(Math.Tanh(x*dr+.12*p.Warm)-Math.Tanh(.12*p.Warm))/(float)Math.Pow(dr,.72);}note.Do(x);if(who!=null)x=who.Do(x,p.Other,note.F);if(pit!=null)x=pit.Do(x,p.Pitch);if(robot!=null)x=robot.Do(x,p.Robot);if(ghost!=null)x=ghost.Do(x,p.Ghost);if(clones!=null)x=clones.Do(x,p.Clones);if(wob!=null)x=wob.Do(x,p.Wobble);if(back!=null)x=back.Do(x,p.Back);if(crush!=null)x=crush.Do(x,p.Crush);if(lag!=null)x=lag.Do(x,p.Lag);if(rep!=null)x=rep.Do(x,p.Echo);if(room!=null)x=room.Do(x,p.Reverb);
-   double y=x*mk,pk=Math.Abs(y)*lim;if(pk>.89)lim=.89/Math.Abs(y);else lim+=(1-lim)*lR;y*=lim;b[i]=(float)Math.Max(-.89,Math.Min(.89,y));}
+   double y=x*mk+bell.Next(),pk=Math.Abs(y)*lim;if(pk>.89)lim=.89/Math.Abs(y);else lim+=(1-lim)*lR;y*=lim;b[i]=(float)Math.Max(-.89,Math.Min(.89,y));}
   GateOpen=hold>0||p.Gate<=-79;Reduction=(float)(-20*Math.Log10(minG));SCut=(float)(-20*Math.Log10(minS));}
 }
 // Hands audio between two devices whose clocks are never exactly equal.

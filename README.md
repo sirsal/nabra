@@ -15,7 +15,7 @@
 
 ### What it does
 - **Clean up any mic** — AI noise removal that lets only a human voice through, plus a full studio EQ, warmth, de-ess and auto-volume.
-- **24 voice presets** — from a clean studio voice to a demon, a chipmunk, a bad phone line, a bigger room… each one tweakable, and you can save your own.
+- **19 voice presets** that clearly sound different — from a clean studio voice to a demon, a robot, bad internet and an airport announcement with its own chime. Each one is tweakable, and you can save your own.
 - **A real volume mixer** — set a separate level for every app (game, chat, music), the way Sonar and Wave Link do.
 - **Built for streaming** — one "Nabra Stream" device carries your finished voice plus every app into OBS or Streamlabs, with a separate volume for your viewers.
 - **Voice changer on a key** — hold a key and become someone else, even inside a game.

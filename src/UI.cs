@@ -1,5 +1,5 @@
 using System;using System.Collections.Generic;using System.Globalization;using System.IO;using System.Linq;using System.Reflection;using System.Runtime.InteropServices;using System.Threading;using System.Windows;using System.Windows.Controls;using System.Windows.Controls.Primitives;using System.Windows.Input;using System.Windows.Interop;using System.Windows.Markup;using System.Windows.Media;using System.Windows.Media.Animation;using System.Windows.Media.Imaging;using System.Windows.Threading;
-[assembly:AssemblyTitle("Nabra")][assembly:AssemblyProduct("Nabra")][assembly:AssemblyCompany("Nabra")][assembly:AssemblyCopyright("Copyright © 2026 Nabra")][assembly:AssemblyDescription("Your voice and your PC's sound, in one place")][assembly:AssemblyVersion("0.5.0.0")]
+[assembly:AssemblyTitle("Nabra")][assembly:AssemblyProduct("Nabra")][assembly:AssemblyCompany("Nabra")][assembly:AssemblyCopyright("Copyright © 2026 Nabra")][assembly:AssemblyDescription("Your voice and your PC's sound, in one place")][assembly:AssemblyVersion("0.6.0.0")]
 namespace Nabra{
 static class Icons{
  static readonly Dictionary<string,ImageSource> cache=new Dictionary<string,ImageSource>();
@@ -22,7 +22,7 @@ public partial class Shell{
 
  // demo: draws the window for a screenshot without touching saved settings, apps or devices.
  public Shell(bool demo=false,bool test=false,string lang=null,string theme=null){this.demo=demo;S=demo||test?new Settings{InMemory=true}:Settings.Load();late=new[]{S.Mic,S.Out,S.Ear};Lang.Set(lang??S.Language??"en");if(theme!=null)S.Theme=theme;Mix();Ui.Use(Theme.Get(S.Theme));
-  if(S.Current==null)S.Current=Preset.BuiltIn()[0].Copy();else if(!S.Dirty&&Own()==null){/* Built-in presets improve between versions. */var bi=Preset.BuiltIn().FirstOrDefault(p=>p.Name==S.PresetName);if(bi!=null)S.Current=bi.Copy();else S.Dirty=true;}if(S.PresetName==null)S.Dirty=true;foreach(var c in S.Channels.Values)c.Apart|=c.Split;E.Level=S.MicLevel;E.EarLevel=S.EarLevel;E.Set(S.Current);
+  if(S.Current==null)S.Current=Preset.BuiltIn()[0].Copy();else if(!S.Dirty&&Own()==null){/* Built-in presets improve between versions. */var bi=S.Tuned.FirstOrDefault(p=>p.Name==S.PresetName)??Preset.BuiltIn().FirstOrDefault(p=>p.Name==S.PresetName);if(bi!=null)S.Current=bi.Copy();else S.Dirty=true;}if(S.PresetName==null)S.Dirty=true;foreach(var c in S.Channels.Values)c.Apart|=c.Split;E.Level=S.MicLevel;E.EarLevel=S.EarLevel;E.Set(S.Current);
   // Drawn by the CPU: with graphics-card drawing the real window stayed blank on some PCs, and this also uses less memory.
   RenderOptions.ProcessRenderMode=Gpu?RenderMode.Default:RenderMode.SoftwareOnly;Build();Ids();saver.Tick+=(a,b)=>{saver.Stop();S.Save();};var t=new DispatcherTimer{Interval=TimeSpan.FromMilliseconds(50)};t.Tick+=(a,b)=>{if(!small)Tick();};t.Start();
   W.Icon=Logo(256);W.Topmost=S.Top;W.StateChanged+=(a,b)=>{Awake();Find<Grid>("Body").Margin=new Thickness(W.WindowState==WindowState.Maximized?7:0);};W.IsVisibleChanged+=(a,b)=>Awake();W.SourceInitialized+=(a,b)=>Glass();beat.Tick+=Frame;beat.Start();W.KeyDown+=(a,e)=>{if(e.Key==Key.Escape)DropWire(true);};
