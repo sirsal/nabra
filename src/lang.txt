@@ -503,3 +503,85 @@ Close and bright, for videos and reels	قريب ولامع، للفيديوها�
 Say it, pause, hear it reversed	احچي واسكت، وتسمعه مگلوب	Sprich, warte, hör es rückwärts	Скажи, помолчи, услышь наоборот	说完停一下，听它倒放	話して止まると逆再生
 Set Windows up for me	رتّب الويندوز بدالي	Windows für mich einstellen	Настроить Windows за меня	帮我设置 Windows	Windowsの設定も任せる
 Windows uses the mic and headphones you pick here, and gets them back after an update or restart.	الويندوز يستعمل المايك والسماعة اللي تختارهم هنا، ويرجعون لوحدهم بعد التحديث أو إعادة التشغيل.	Windows nutzt das Mikro und die Kopfhörer, die du hier wählst, auch nach einem Update oder Neustart.	Windows использует микрофон и наушники, выбранные здесь, и вернёт их после обновления или перезапуска.	Windows 会使用你在这里选的麦克风和耳机，更新或重启后也会自动恢复。	ここで選んだマイクとヘッドホンをWindowsも使い、更新や再起動のあとも元に戻します。
+Side effects	المؤثرات الجانبية	Zusatzeffekte	Побочные эффекты	附加效果	サイドエフェクト
+Paste	الصق	Einfügen	Вставить	粘贴	貼り付け
+Reads settings you copied: Voicemeeter, Equalizer APO, a Nabra code or plain text	يقرا الإعدادات اللي نسختها: فويس ميتر، أو Equalizer APO، أو كود نبرة، أو كلام عادي	Liest kopierte Einstellungen: Voicemeeter, Equalizer APO, einen Nabra-Code oder einfachen Text	Читает скопированные настройки: Voicemeeter, Equalizer APO, код Nabra или обычный текст	读取你复制的设置：Voicemeeter、Equalizer APO、Nabra 代码或纯文本	コピーした設定を読み込みます。Voicemeeter、Equalizer APO、Nabraのコード、普通の文章に対応
+Open a file	افتح ملف	Datei öffnen	Открыть файл	打开文件	ファイルを開く
+Got a Voicemeeter file from someone? Drop it anywhere on Nabra.	أحد دزلك ملف فويس ميتر؟ اسحبه وذبه بأي مكان بنبرة.	Hat dir jemand eine Voicemeeter-Datei geschickt? Zieh sie einfach auf Nabra.	Тебе прислали файл Voicemeeter? Перетащи его в любое место Nabra.	收到别人的 Voicemeeter 文件？拖到 Nabra 任意位置即可。	Voicemeeterのファイルをもらったら、Nabraのどこにでもドロップしてください。
+Full equalizer	إيكولايزر كامل	Voller Equalizer	Полный эквалайзер	完整均衡器	フルイコライザー
+Every point with its own Hz, dB and Q	كل نقطة إلها هرتز و dB و Q	Jeder Punkt mit eigenem Hz, dB und Q	У каждой точки свои Гц, дБ и Q	每个点都有自己的 Hz、dB 和 Q	点ごとにHz、dB、Qを設定
+Double-click an empty spot to add a point, and a point to flatten it. The mouse wheel makes it wider or narrower. Or type the exact numbers below.	اضغط مرتين بمكان فارغ حتى تضيف نقطة، ومرتين على النقطة حتى ترجع للصفر. عجلة الماوس توسعها أو تضيقها. أو اكتب الأرقام بنفسك جوا.	Doppelklick auf eine leere Stelle fügt einen Punkt hinzu, auf einen Punkt setzt ihn auf null. Das Mausrad macht ihn breiter oder schmaler. Oder tippe unten die genauen Zahlen.	Двойной щелчок по пустому месту добавляет точку, по точке — обнуляет её. Колесо мыши меняет ширину. Или впиши точные числа ниже.	双击空白处添加点，双击某个点将其归零。滚轮调整宽窄，也可以在下面输入精确数值。	空いた所をダブルクリックで点を追加、点をダブルクリックで0に戻ります。ホイールで幅を変更。下に数値を直接入力もできます。
+Full compressor	كومبريسر كامل	Voller Kompressor	Полный компрессор	完整压缩器	フルコンプレッサー
+Evens out loud and quiet words	يساوي بين الكلمة العالية والناصية	Gleicht laute und leise Worte aus	Выравнивает громкие и тихие слова	让大声和小声的字更平均	大きい声と小さい声をそろえる
+Everything above the threshold gets pulled down by the ratio. Make-up raises the result again. How much Voicemeeter adds there is not published, so if it is too loud, turn the output down.	كل صوت يعبر الحد ينزل حسب النسبة، والتعويض يرجع يعلي الصوت. فويس ميتر ما معلن شكد يعلي هنا، فإذا طلع عالي نزّل الخرج.	Alles über der Schwelle wird im Verhältnis leiser. Der Ausgleich hebt das Ergebnis wieder an. Wie viel Voicemeeter dort zugibt, ist nicht bekannt. Ist es zu laut, dreh den Ausgang herunter.	Всё, что выше порога, ослабляется по коэффициенту, а компенсация снова поднимает громкость. Сколько добавляет Voicemeeter, не опубликовано, поэтому если слишком громко, убавь выход.	超过阈值的声音按比例压低，补偿再把整体提高。Voicemeeter 没有公布补偿多少，如果太响就把输出调低。	しきい値を超えた音を比率で下げ、補正で全体を持ち上げます。Voicemeeterの補正量は非公開なので、大きすぎる時は出力を下げてください。
+Input	الدخل	Eingang	Вход	输入	入力
+Ratio	النسبة	Verhältnis	Коэффициент	比率	比率
+Attack	سرعة البداية	Attack	Атака	启动	アタック
+Release	سرعة الرجوع	Release	Спад	释放	リリース
+Knee	النعومة	Knie	Мягкость	拐点	ニー
+Output	الخرج	Ausgang	Выход	输出	出力
+Automatic make-up	تعويض تلقائي	Automatischer Ausgleich	Автокомпенсация	自动补偿	自動補正
+Full gate	بوابة كاملة	Volles Gate	Полный гейт	完整噪声门	フルゲート
+Silence while you don't talk	سكوت من ما تحچي	Stille, wenn du nicht sprichst	Тишина, пока ты молчишь	不说话时保持安静	話していない間は無音
+Below the threshold the mic closes. Damping is how quiet it gets, and -60 means completely silent. The listening point tells it which sound opens it, and 100 Hz means all of it.	جوا الحد ينسد المايك. الكتم يعني شكد ينصى، و -60 يعني سكوت تام. نقطة السمع تحدد يا صوت يفتحه، و 100 هرتز يعني كل الصوت.	Unter der Schwelle schließt das Mikro. Dämpfung ist, wie leise es wird, -60 heißt ganz still. Der Hörpunkt bestimmt, welcher Ton es öffnet, 100 Hz heißt alles.	Ниже порога микрофон закрывается. Подавление — насколько тихо, -60 значит полная тишина. Точка слуха решает, какой звук его открывает, 100 Гц — любой.	低于阈值时麦克风关闭。衰减是变多安静，-60 表示完全静音。监听点决定什么声音会打开它，100 Hz 表示全部声音。	しきい値より小さいとマイクが閉じます。減衰はどれだけ静かにするかで、-60は完全な無音。検出点はどの音で開くかを決め、100 Hzは全体です。
+Damping	الكتم	Dämpfung	Подавление	衰减	減衰
+Listening point	نقطة السمع	Hörpunkt	Точка слуха	监听点	検出点
+Hold	الانتظار	Halten	Удержание	保持	ホールド
+Voice shape	شكل الصوت	Stimmform	Форма голоса	声音形状	声の形
+Another note, another mouth	طبقة ثانية وحلگ ثاني	Andere Tonhöhe, anderer Mund	Другая высота, другой рот	换个音高，换张嘴	違う高さ、違う口
+Pitch moves the note. The three shapes below it make the mouth behind the voice bigger or smaller, for its low, middle and high part. Mix goes from only your voice to only the changed one.	الطبقة تصعد الصوت أو تنزله. والأشكال الثلاثة جواها تكبر الحلگ أو تصغره، للجزء الثخين والوسط والحاد. والمزج من صوتك بس، للصوت المتغير بس.	Tonhöhe verschiebt den Ton. Die drei Formen darunter machen den Mund dahinter größer oder kleiner, für den tiefen, mittleren und hohen Teil. Mischung geht von nur deiner Stimme bis nur der veränderten.	Высота сдвигает тон. Три формы ниже делают рот больше или меньше для низа, середины и верха. Смесь — от только твоего голоса до только изменённого.	音高改变音调。下面三个形状让发声的嘴变大或变小，分别对应低、中、高。混合从只有原声到只有变声。	ピッチは音の高さ。下の3つの形は口の大きさを低・中・高ごとに変えます。ミックスは元の声だけから変えた声だけまで。
+Low shape	شكل الثخين	Form tief	Форма низа	低部形状	低い形
+Middle shape	شكل الوسط	Form Mitte	Форма середины	中部形状	中の形
+High shape	شكل الحاد	Form hoch	Форма верха	高部形状	高い形
+Mix	المزج	Mischung	Смесь	混合	ミックス
+Bass, mid, treble	ثخين، وسط، حاد	Bass, Mitte, Höhen	Низ, середина, верх	低音、中音、高音	低音・中音・高音
+Three simple tone controls	ثلاث ضبطات سهلة	Drei einfache Klangregler	Три простых регулятора тона	三个简单的音色旋钮	シンプルな3つの音質調整
+The three knobs of a Voicemeeter strip. It doesn't say which frequencies it uses, so this is very close, not identical.	الأزرار الثلاثة مال فويس ميتر. هو ما معلن يا هرتز يستعمل، فهاي قريبة عليه مو طبق الأصل.	Die drei Regler eines Voicemeeter-Kanals. Welche Frequenzen er nutzt, ist nicht bekannt, also sehr nah, nicht identisch.	Три ручки канала Voicemeeter. Какие частоты он использует, неизвестно, поэтому очень близко, но не один в один.	Voicemeeter 通道上的三个旋钮。它没有公布使用的频率，所以很接近，但不完全相同。	Voicemeeterの3つのつまみです。使っている周波数は非公開なので、とても近いですが同一ではありません。
+Bass	الثخين	Bass	Низ	低音	低音
+Treble	الحاد	Höhen	Верх	高音	高音
+Color panel	لوحة اللون	Farbfeld	Цветовая панель	音色面板	カラーパネル
+Darker or brighter, with a little room	أغمق لو أفتح، ويا شوية صدى غرفة	Dunkler oder heller, mit etwas Raum	Темнее или ярче, с каплей помещения	更暗或更亮，带一点空间感	暗く、明るく、少しの部屋鳴り
+The little square on a Voicemeeter strip: sideways is dark to bright, up adds a touch of room. How it works inside is not published, so this is close, not identical.	المربع الصغير بفويس ميتر: يمين ويسار من الغامق للفاتح، وفوگ يضيف شوية غرفة. طريقة شغله مو معلنة، فهاي قريبة عليه مو طبق الأصل.	Das kleine Quadrat eines Voicemeeter-Kanals: seitlich dunkel bis hell, nach oben etwas Raum. Wie es innen arbeitet, ist nicht bekannt, also nah, nicht identisch.	Маленький квадрат канала Voicemeeter: вбок — от тёмного к яркому, вверх — немного помещения. Как он устроен, не опубликовано, поэтому близко, но не один в один.	Voicemeeter 通道上的小方块：左右是暗到亮，向上加一点空间感。内部原理未公布，所以接近但不完全相同。	Voicemeeterの小さな四角です。横は暗い〜明るい、上は少し部屋の響き。仕組みは非公開なので、近いですが同一ではありません。
+Dark to bright	من الغامق للفاتح	Dunkel bis hell	От тёмного к яркому	由暗到亮	暗い〜明るい
+Mid to room	من الوسط للغرفة	Mitte bis Raum	От середины к помещению	中音到空间	中音〜部屋
+Volume and limit	الصوت والسقف	Lautstärke und Grenze	Громкость и предел	音量与上限	音量と上限
+The fader, and a ceiling above it	مستوى الصوت، وفوگه سقف	Der Regler und eine Decke darüber	Фейдер и потолок над ним	推子，以及上方的天花板	フェーダーとその天井
+The limit is the loudest your voice can ever get. 12 dB means no limit.	السقف هو أعلى شي يوصله صوتك. 12 dB يعني بدون سقف.	Die Grenze ist das Lauteste, was deine Stimme je erreicht. 12 dB heißt keine Grenze.	Предел — самая большая громкость голоса. 12 дБ — без предела.	上限是你的声音能达到的最大音量。12 dB 表示没有上限。	上限は声が届く最大の大きさ。12 dBは上限なしです。
+Limit	السقف	Grenze	Предел	上限	上限
+Point on or off	شغّل أو طفّي النقطة	Punkt an oder aus	Точка вкл или выкл	开关此点	点のオン・オフ
+Kind	النوع	Art	Вид	类型	種類
+Bell	جرس	Glocke	Колокол	钟形	ベル
+Notch	قص رفيع	Kerbe	Вырез	陷波	ノッチ
+Band pass	يمرر جزء	Bandpass	Полосовой	带通	バンドパス
+Low pass	يمرر الثخين	Tiefpass	Нижний проход	低通	ローパス
+High pass	يمرر الحاد	Hochpass	Верхний проход	高通	ハイパス
+Low shelf	رف الثخين	Tiefen-Shelf	Полка низа	低架	ローシェルフ
+High shelf	رف الحاد	Höhen-Shelf	Полка верха	高架	ハイシェルフ
+Frequency	التردد	Frequenz	Частота	频率	周波数
+Width (Q)	العرض (Q)	Breite (Q)	Ширина (Q)	宽度 (Q)	幅 (Q)
+Remove this point	شيل هاي النقطة	Diesen Punkt entfernen	Убрать эту точку	删除此点	この点を削除
+Add a point	ضيف نقطة	Punkt hinzufügen	Добавить точку	添加点	点を追加
+Trim	الموازنة	Trim	Подстройка	微调	トリム
+Let go and it becomes a preset	هدّه هنا ويصير بريسيت	Loslassen, und es wird ein Preset	Отпусти, и это станет пресетом	松开即可变成预设	離すとプリセットになります
+Sound settings	إعدادات صوت	Klangeinstellungen	Настройки звука	声音设置	音の設定
+All files	كل الملفات	Alle Dateien	Все файлы	所有文件	すべてのファイル
+Copy the settings or their file first, then paste here.	انسخ الإعدادات أو ملفها أول، وبعدين الصق هنا.	Kopiere zuerst die Einstellungen oder ihre Datei, dann füge sie hier ein.	Сначала скопируй настройки или их файл, потом вставь сюда.	先复制设置或文件，再粘贴到这里。	先に設定かファイルをコピーしてから、ここに貼り付けてください。
+No sound settings found in there. Nabra reads Voicemeeter, Equalizer APO and Nabra presets.	ما لگيت بيه إعدادات صوت. نبرة يقرا فويس ميتر و Equalizer APO وبريسيتات نبرة.	Darin sind keine Klangeinstellungen. Nabra liest Voicemeeter, Equalizer APO und Nabra-Presets.	Там нет настроек звука. Nabra читает Voicemeeter, Equalizer APO и пресеты Nabra.	里面没有声音设置。Nabra 可读取 Voicemeeter、Equalizer APO 和 Nabra 预设。	音の設定が見つかりません。NabraはVoicemeeter、Equalizer APO、Nabraのプリセットを読めます。
+Nothing was changed in those settings, so there is nothing to bring over.	هالإعدادات ما متغير بيها شي، فما كو شي أنقله.	In diesen Einstellungen wurde nichts geändert, also gibt es nichts zu übernehmen.	В этих настройках ничего не менялось, переносить нечего.	这些设置没有任何改动，所以没有可导入的内容。	この設定は何も変更されていないので、取り込むものがありません。
+Pasted	ملصوق	Eingefügt	Вставленный	已粘贴	貼り付け済み
+“{0}” is ready and switched on.	«{0}» جاهز وشغال.	„{0}“ ist bereit und eingeschaltet.	«{0}» готов и включён.	“{0}”已就绪并启用。	「{0}」を追加してオンにしました。
+“{0}” is on. Brought over: {1}. Only its Modulation effect is missing.	«{0}» اشتغل. انتقل: {1}. بس مؤثر Modulation ما موجود بنبرة.	„{0}“ ist an. Übernommen: {1}. Nur der Modulation-Effekt fehlt.	«{0}» включён. Перенесено: {1}. Нет только эффекта Modulation.	“{0}”已启用。已导入：{1}。只缺少 Modulation 效果。	「{0}」をオンにしました。取り込み：{1}。Modulation効果だけありません。
+“{0}” is on. Brought over: {1}.	«{0}» اشتغل. انتقل: {1}.	„{0}“ ist an. Übernommen: {1}.	«{0}» включён. Перенесено: {1}.	“{0}”已启用。已导入：{1}。	「{0}」をオンにしました。取り込み：{1}。
+Copied. Whoever pastes it into Nabra gets exactly this sound.	انتسخ. أي واحد يلصقه بنبرة يطلعله نفس هالصوت بالضبط.	Kopiert. Wer es in Nabra einfügt, bekommt genau diesen Klang.	Скопировано. Кто вставит это в Nabra, получит точно такой звук.	已复制。谁粘贴到 Nabra，就能得到一样的声音。	コピーしました。Nabraに貼り付けた人は同じ音になります。
+Windows didn't let Nabra copy. Try again.	الويندوز ما خله نبرة ينسخ. جرب مرة ثانية.	Windows hat das Kopieren nicht erlaubt. Versuch es noch einmal.	Windows не дал скопировать. Попробуй ещё раз.	Windows 没有允许复制。请再试一次。	Windowsがコピーを許可しませんでした。もう一度お試しください。
+Saved. Send it to a friend, and they drop it on their Nabra.	انحفظ. دزه لصاحبك وهو يسحبه على نبرة مالته.	Gespeichert. Schick es einem Freund, der zieht es auf sein Nabra.	Сохранено. Отправь другу, он перетащит файл в свою Nabra.	已保存。发给朋友，拖到他的 Nabra 上即可。	保存しました。友だちに送り、Nabraにドロップしてもらってください。
+That file could not be saved there.	ما گدرت أحفظ الملف بهالمكان.	Die Datei konnte dort nicht gespeichert werden.	Не удалось сохранить файл в этом месте.	无法保存到该位置。	その場所には保存できませんでした。
+Start with a clean sound	ابدي بصوت نظيف	Mit sauberem Klang beginnen	Начать с чистого звука	从干净的声音开始	クリーンな音から始める
+Keep the sound I have now	احفظ الصوت اللي عندي هسه	Den jetzigen Klang behalten	Сохранить текущий звук	保留现在的声音	今の音を保存
+Paste copied settings	الصق إعدادات منسوخة	Kopierte Einstellungen einfügen	Вставить скопированные настройки	粘贴已复制的设置	コピーした設定を貼り付け
+Open a settings file	افتح ملف إعدادات	Einstellungsdatei öffnen	Открыть файл настроек	打开设置文件	設定ファイルを開く
+Copy to share	انسخه حتى تشاركه	Kopieren zum Teilen	Скопировать, чтобы поделиться	复制以分享	コピーして共有
+Save as a file	احفظه كملف	Als Datei speichern	Сохранить как файл	另存为文件	ファイルに保存
+Make a preset of your own	سوّي بريسيت إلك	Mach dein eigenes Preset	Сделай свой пресет	制作你自己的预设	自分のプリセットを作る
+Crispy	كرسبي	Knackig	Хрустящий	清脆	クリスピー
+Light in the middle, crisp on top	خفيف بالوسط وحاد من فوگ	Leicht in der Mitte, knackig oben	Лёгкая середина, чёткий верх	中频轻盈，高频清脆	中音は軽く、高音はくっきり

@@ -23,6 +23,8 @@ def run(exe):
     out = {p["Name"]: {k: rounded(v) for k, v in p.items() if k not in ("Name", "From", "Rows")} for p in voices}
     names = [[p["Name"], about[p["Name"]], words[p["Name"]], words[about[p["Name"]]], 1 if p["Fun"] else 0] for p in voices]
     j = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+    icons = open(os.path.join(SITE, "main.js"), encoding="utf8").read(); lost = [n[0] for n in names if '"%s":["#' % n[0] not in icons]
+    if lost: raise SystemExit("no icon in site/main.js for: " + ", ".join(lost))
     put(os.path.join(SITE, "voice.js"), r"const PRESETS=\{.*?\};\n", "const PRESETS=" + j(out) + ";\n")
     put(os.path.join(SITE, "main.js"), r"VOICES=\[\[.*?\]\];", "VOICES=" + j(names) + ";")
     shutil.copyfile(os.path.join(HERE, "src", "voice.bin"), os.path.join(SITE, "voice.bin"))

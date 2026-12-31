@@ -24,7 +24,7 @@ public class AiNoise{
  public AiNoise(){double s=0;for(int i=0;i<48;i++){double x=i-23.5,w=.42-.5*Math.Cos(2*Math.PI*(i+.5)/48)+.08*Math.Cos(4*Math.PI*(i+.5)/48);fir[i]=(float)(Math.Sin(Math.PI*x*.31)/(Math.PI*x)*w);s+=fir[i];}for(int i=0;i<48;i++)fir[i]/=(float)s;}
  static readonly double up=1-Math.Exp(-1/(48.0*4)),down=1-Math.Exp(-1/(48.0*60));
  public float Do(float x){hist[hp]=x;hp=hp==47?0:hp+1;if(++ph==3){ph=0;float v=0;for(int i=0,j=hp;i<48;i++){v+=fir[i]*hist[j];if(++j==48)j=0;}chunk[n]=v;if(++n==512){n=0;Decide();}}float y=delay[dp];delay[dp]=x;dp=dp==Late-1?0:dp+1;return y;}
- void Decide(){Voice=net.Run(chunk);if(Voice>.35f+.2f*Amount)hold=9;else if(hold>0&&Voice<.25f)hold--;Open=hold>0;}
+ void Decide(){Voice=net.Run(chunk);if(Voice>.35f+.2f*Amount)hold=11;else if(hold>0&&Voice<.25f)hold--;Open=hold>0;}
  public double Gain(){double want=Open?1:Math.Pow(10,-(12+38*Amount)/20);g+=(want-g)*(want>g?up:down);return g;}
 }
 }
